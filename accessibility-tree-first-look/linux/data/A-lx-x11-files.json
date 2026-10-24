@@ -1,0 +1,4378 @@
+{
+  "snapshot_id": "A-lx-x11-files-10",
+  "window": {
+    "process": "nautilus",
+    "title": "Documents",
+    "pid": 16762,
+    "toolkit": "GTK 4.22.4",
+    "active": true
+  },
+  "node_count": 174,
+  "max_depth": 27,
+  "walk_ms": 94.62989400000001,
+  "calls": 1396,
+  "failed_calls": 0,
+  "nodes": [
+    {
+      "idx": 0,
+      "parent_idx": null,
+      "depth": 0,
+      "role": "frame",
+      "role_norm": "window",
+      "name": "Documents",
+      "automation_id": "NautilusWindow",
+      "value": null,
+      "states": [
+        "active",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "slot.backspaceup",
+        "slot.reload",
+        "view.create-link-shortcut",
+        "view.properties",
+        "default.activate",
+        "slot.bookmark-current-directory",
+        "view.open-scripts-folder",
+        "slot.files-view-mode-toggle",
+        "win.restore-tab",
+        "view.show-hidden-files",
+        "view.zoom-in",
+        "view.select-all",
+        "view.popup-menu",
+        "view.visible-captions",
+        "view.select-pattern",
+        "slot.star-current-directory",
+        "window.toggle-maximized",
+        "slot.search-visible",
+        "view.open-current-directory-with-other-application",
+        "view.invert-selection",
+        "view.current-directory-xdg-terminal",
+        "view.current-directory-properties",
+        "win.tab-move-new-window",
+        "slot.up",
+        "win.close-other-tabs",
+        "window.minimize",
+        "slot.search-global",
+        "view.send-email",
+        "view.zoom-out",
+        "win.current-location-menu",
+        "win.go-home",
+        "view.new-folder",
+        "view.paste_accel",
+        "win.tab-move-right",
+        "win.close-current-view",
+        "window.close",
+        "win.tab-move-left",
+        "win.new-tab",
+        "slot.down",
+        "view.copy-current-location",
+        "slot.focus-search"
+      ],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 890,
+        "h": 550
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 1,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 880,
+        "h": 540
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 2,
+      "parent_idx": 1,
+      "depth": 2,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 880,
+        "h": 540
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 3,
+      "parent_idx": 2,
+      "depth": 3,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 880,
+        "h": 540
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 4,
+      "parent_idx": 3,
+      "depth": 4,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_1___",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 880,
+        "h": 540
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 5,
+      "parent_idx": 4,
+      "depth": 5,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "toast_overlay",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 880,
+        "h": 540
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 6,
+      "parent_idx": 5,
+      "depth": 6,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "split_view",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 880,
+        "h": 540
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 7,
+      "parent_idx": 6,
+      "depth": 7,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": -5,
+        "w": 700,
+        "h": 540
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 8,
+      "parent_idx": 7,
+      "depth": 8,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_8___",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": -5,
+        "w": 700,
+        "h": 540
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 9,
+      "parent_idx": 8,
+      "depth": 9,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "tab_view",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 10,
+      "parent_idx": 9,
+      "depth": 10,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "Documents",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 11,
+      "parent_idx": 10,
+      "depth": 11,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 12,
+      "parent_idx": 11,
+      "depth": 12,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "slot.focus-search",
+        "slot.up",
+        "slot.files-view-mode-toggle",
+        "slot.bookmark-current-directory",
+        "slot.search-visible",
+        "slot.down",
+        "slot.star-current-directory",
+        "slot.backspaceup",
+        "slot.reload",
+        "slot.search-global"
+      ],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 13,
+      "parent_idx": 12,
+      "depth": 13,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 14,
+      "parent_idx": 13,
+      "depth": 14,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 15,
+      "parent_idx": 14,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "vertical",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 16,
+      "parent_idx": 15,
+      "depth": 16,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "vertical",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 17,
+      "parent_idx": 15,
+      "depth": 16,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "AdwBanner",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 18,
+      "parent_idx": 17,
+      "depth": 17,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "revealer",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 19,
+      "parent_idx": 15,
+      "depth": 16,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "NautilusFilesView",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "view.create-link-shortcut",
+        "view.properties",
+        "view.open-scripts-folder",
+        "view.show-hidden-files",
+        "view.select-pattern",
+        "view.zoom-in",
+        "view.select-all",
+        "view.popup-menu",
+        "view.visible-captions",
+        "view.zoom-out",
+        "view.current-directory-xdg-terminal",
+        "view.open-current-directory-with-other-application",
+        "view.invert-selection",
+        "view.current-directory-properties",
+        "view.send-email",
+        "view.new-folder",
+        "view.paste_accel",
+        "view.copy-current-location"
+      ],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 20,
+      "parent_idx": 19,
+      "depth": 17,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "overlay",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 21,
+      "parent_idx": 20,
+      "depth": 18,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 22,
+      "parent_idx": 21,
+      "depth": 19,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 23,
+      "parent_idx": 22,
+      "depth": 20,
+      "role": "scroll pane",
+      "role_norm": "scroll",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 24,
+      "parent_idx": 23,
+      "depth": 21,
+      "role": "table",
+      "role_norm": "table",
+      "name": "Content View",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "focused",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "list.unselect-all",
+        "list.select-all"
+      ],
+      "bounds": {
+        "x": 175,
+        "y": 41,
+        "w": 700,
+        "h": 494
+      },
+      "child_count": 15
+    },
+    {
+      "idx": 25,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "Invoices. Folder",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 183,
+        "y": 41,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 26,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "Photos. Folder",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 350,
+        "y": 41,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 27,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "Projects. Folder",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 517,
+        "y": 41,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 28,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-01.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 684,
+        "y": 41,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 29,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-02.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 183,
+        "y": 180,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 30,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-03.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 350,
+        "y": 180,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 31,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-04.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 517,
+        "y": 180,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 32,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-05.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 684,
+        "y": 180,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 33,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-06.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 183,
+        "y": 319,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 34,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-07.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 350,
+        "y": 319,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 35,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-08.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 517,
+        "y": 319,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 36,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-09.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 684,
+        "y": 319,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 37,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-10.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 183,
+        "y": 458,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 38,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-11.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 350,
+        "y": 458,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 39,
+      "parent_idx": 24,
+      "depth": 22,
+      "role": "table cell",
+      "role_norm": "table_cell",
+      "name": "report-12.txt. File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "listitem.scroll-to"
+      ],
+      "bounds": {
+        "x": 517,
+        "y": 458,
+        "w": 144,
+        "h": 133
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 40,
+      "parent_idx": 23,
+      "depth": 21,
+      "role": "scroll bar",
+      "role_norm": "scroll",
+      "name": "",
+      "automation_id": null,
+      "value": "0",
+      "states": [
+        "sensitive",
+        "showing",
+        "vertical",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 864,
+        "y": 41,
+        "w": 11,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 41,
+      "parent_idx": 40,
+      "depth": 22,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": "0",
+      "states": [
+        "sensitive",
+        "showing",
+        "vertical",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 864,
+        "y": 41,
+        "w": 11,
+        "h": 494
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 42,
+      "parent_idx": 13,
+      "depth": 14,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": -454961104,
+        "h": 31437
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 43,
+      "parent_idx": 8,
+      "depth": 9,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": -5,
+        "w": 700,
+        "h": 46
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 44,
+      "parent_idx": 43,
+      "depth": 10,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": -5,
+        "w": 700,
+        "h": 46
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 45,
+      "parent_idx": 44,
+      "depth": 11,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "vertical",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": -5,
+        "w": 700,
+        "h": 46
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 46,
+      "parent_idx": 45,
+      "depth": 12,
+      "role": "tool bar",
+      "role_norm": "toolbar",
+      "name": "",
+      "automation_id": "toolbar",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "toolbar.prompt-root-location",
+        "toolbar.prompt-home-location",
+        "toolbar.edit-location"
+      ],
+      "bounds": {
+        "x": 175,
+        "y": -5,
+        "w": 700,
+        "h": 40
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 47,
+      "parent_idx": 46,
+      "depth": 13,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_1___",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 174,
+        "y": -5,
+        "w": 702,
+        "h": 40
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 48,
+      "parent_idx": 47,
+      "depth": 14,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 174,
+        "y": -5,
+        "w": 702,
+        "h": 40
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 49,
+      "parent_idx": 48,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 174,
+        "y": -5,
+        "w": 702,
+        "h": 40
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 50,
+      "parent_idx": 49,
+      "depth": 16,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 174,
+        "y": -5,
+        "w": 80,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 51,
+      "parent_idx": 50,
+      "depth": 17,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 174,
+        "y": -5,
+        "w": 74,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 52,
+      "parent_idx": 51,
+      "depth": 18,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "history_controls_stack",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 174,
+        "y": -5,
+        "w": 74,
+        "h": 34
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 53,
+      "parent_idx": 52,
+      "depth": 19,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 174,
+        "y": -5,
+        "w": 74,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 54,
+      "parent_idx": 53,
+      "depth": 20,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "history_controls",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 174,
+        "y": -5,
+        "w": 74,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 55,
+      "parent_idx": 54,
+      "depth": 21,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_1___",
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 174,
+        "y": -5,
+        "w": 74,
+        "h": 34
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 56,
+      "parent_idx": 55,
+      "depth": 22,
+      "role": "button",
+      "role_norm": "button",
+      "name": "Back",
+      "automation_id": "back_button",
+      "value": null,
+      "states": [
+        "focusable",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 174,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 57,
+      "parent_idx": 55,
+      "depth": 22,
+      "role": "button",
+      "role_norm": "button",
+      "name": "Forward",
+      "automation_id": "forward_button",
+      "value": null,
+      "states": [
+        "focusable",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 214,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 58,
+      "parent_idx": 52,
+      "depth": 19,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": -454961104,
+        "h": 31437
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 59,
+      "parent_idx": 49,
+      "depth": 16,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 254,
+        "y": -5,
+        "w": 431,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 60,
+      "parent_idx": 59,
+      "depth": 17,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "header_toolbar",
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 254,
+        "y": -5,
+        "w": 431,
+        "h": 34
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 61,
+      "parent_idx": 60,
+      "depth": 18,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "toolbar_switcher",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 254,
+        "y": -5,
+        "w": 391,
+        "h": 34
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 62,
+      "parent_idx": 61,
+      "depth": 19,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 254,
+        "y": -5,
+        "w": 391,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 63,
+      "parent_idx": 62,
+      "depth": 20,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "path_bar",
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "pathbar.open-item-new-tab",
+        "pathbar.open-item-new-window",
+        "pathbar.properties"
+      ],
+      "bounds": {
+        "x": 254,
+        "y": -5,
+        "w": 391,
+        "h": 34
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 64,
+      "parent_idx": 63,
+      "depth": 21,
+      "role": "scroll pane",
+      "role_norm": "scroll",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 254,
+        "y": -5,
+        "w": 356,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 65,
+      "parent_idx": 64,
+      "depth": 22,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 254,
+        "y": -5,
+        "w": 356,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 66,
+      "parent_idx": 65,
+      "depth": 23,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 254,
+        "y": -5,
+        "w": 356,
+        "h": 34
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 67,
+      "parent_idx": 66,
+      "depth": 24,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 254,
+        "y": -5,
+        "w": 88,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 68,
+      "parent_idx": 67,
+      "depth": 25,
+      "role": "button",
+      "role_norm": "button",
+      "name": "Home Home",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 257,
+        "y": -2,
+        "w": 82,
+        "h": 28
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 69,
+      "parent_idx": 68,
+      "depth": 26,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 257,
+        "y": -2,
+        "w": 62,
+        "h": 28
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 70,
+      "parent_idx": 69,
+      "depth": 27,
+      "role": "image",
+      "role_norm": "image",
+      "name": "Home",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 257,
+        "y": -2,
+        "w": 16,
+        "h": 28
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 71,
+      "parent_idx": 69,
+      "depth": 27,
+      "role": "label",
+      "role_norm": "label",
+      "name": "Home",
+      "automation_id": null,
+      "value": "Home",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 279,
+        "y": -2,
+        "w": 40,
+        "h": 28
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 72,
+      "parent_idx": 66,
+      "depth": 24,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 342,
+        "y": -5,
+        "w": 268,
+        "h": 34
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 73,
+      "parent_idx": 72,
+      "depth": 25,
+      "role": "label",
+      "role_norm": "label",
+      "name": "/",
+      "automation_id": null,
+      "value": "/",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 342,
+        "y": -5,
+        "w": 5,
+        "h": 34
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 74,
+      "parent_idx": 72,
+      "depth": 25,
+      "role": "button",
+      "role_norm": "button",
+      "name": "Documents",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 350,
+        "y": -2,
+        "w": 257,
+        "h": 28
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 75,
+      "parent_idx": 74,
+      "depth": 26,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 350,
+        "y": -2,
+        "w": 237,
+        "h": 28
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 76,
+      "parent_idx": 75,
+      "depth": 27,
+      "role": "label",
+      "role_norm": "label",
+      "name": "Documents",
+      "automation_id": null,
+      "value": "Documents",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 350,
+        "y": -2,
+        "w": 76,
+        "h": 28
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 77,
+      "parent_idx": 63,
+      "depth": 21,
+      "role": "button",
+      "role_norm": "button",
+      "name": "Current Folder Menu",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 610,
+        "y": -5,
+        "w": 35,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 78,
+      "parent_idx": 77,
+      "depth": 22,
+      "role": "toggle button",
+      "role_norm": "toggle_button",
+      "name": "Current Folder Menu",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible",
+        "haspopup"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 609,
+        "y": -5,
+        "w": 36,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 79,
+      "parent_idx": 78,
+      "depth": 23,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 609,
+        "y": -5,
+        "w": 16,
+        "h": 24
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 80,
+      "parent_idx": 79,
+      "depth": 24,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 609,
+        "y": -5,
+        "w": 16,
+        "h": 24
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 81,
+      "parent_idx": 80,
+      "depth": 25,
+      "role": "image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 609,
+        "y": -5,
+        "w": 16,
+        "h": 24
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 82,
+      "parent_idx": 61,
+      "depth": 19,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": -454961104,
+        "h": 31437
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 83,
+      "parent_idx": 61,
+      "depth": 19,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": -454961104,
+        "h": 31437
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 84,
+      "parent_idx": 60,
+      "depth": 18,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "search_button_stack",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 651,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 85,
+      "parent_idx": 84,
+      "depth": 19,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 651,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 86,
+      "parent_idx": 85,
+      "depth": 20,
+      "role": "toggle button",
+      "role_norm": "toggle_button",
+      "name": "Search Current Folder",
+      "automation_id": "search_button",
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 651,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 87,
+      "parent_idx": 84,
+      "depth": 19,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": -454961104,
+        "h": 31437
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 88,
+      "parent_idx": 49,
+      "depth": 16,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 685,
+        "y": -5,
+        "w": 177,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 89,
+      "parent_idx": 88,
+      "depth": 17,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 691,
+        "y": -5,
+        "w": 171,
+        "h": 34
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 90,
+      "parent_idx": 89,
+      "depth": 18,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_7___",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 691,
+        "y": -5,
+        "w": 57,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 91,
+      "parent_idx": 90,
+      "depth": 19,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "List View",
+      "automation_id": "view_split_button",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 691,
+        "y": -5,
+        "w": 57,
+        "h": 34
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 92,
+      "parent_idx": 91,
+      "depth": 20,
+      "role": "button",
+      "role_norm": "button",
+      "name": "View Options",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 691,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 93,
+      "parent_idx": 91,
+      "depth": 20,
+      "role": "separator",
+      "role_norm": "separator",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "vertical",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 724,
+        "y": 1,
+        "w": 1,
+        "h": 22
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 94,
+      "parent_idx": 91,
+      "depth": 20,
+      "role": "button",
+      "role_norm": "button",
+      "name": "View Options",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 725,
+        "y": -5,
+        "w": 23,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 95,
+      "parent_idx": 94,
+      "depth": 21,
+      "role": "toggle button",
+      "role_norm": "toggle_button",
+      "name": "View Options",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible",
+        "haspopup"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 724,
+        "y": -5,
+        "w": 24,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 96,
+      "parent_idx": 95,
+      "depth": 22,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 724,
+        "y": -5,
+        "w": 16,
+        "h": 24
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 97,
+      "parent_idx": 89,
+      "depth": 18,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 754,
+        "y": -5,
+        "w": 108,
+        "h": 34
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 98,
+      "parent_idx": 97,
+      "depth": 19,
+      "role": "button",
+      "role_norm": "button",
+      "name": "Minimize",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 754,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 99,
+      "parent_idx": 97,
+      "depth": 19,
+      "role": "button",
+      "role_norm": "button",
+      "name": "Maximize",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 791,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 100,
+      "parent_idx": 97,
+      "depth": 19,
+      "role": "button",
+      "role_norm": "button",
+      "name": "Close",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 828,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 101,
+      "parent_idx": 45,
+      "depth": 12,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "tab_bar",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 35,
+        "w": 700,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 102,
+      "parent_idx": 101,
+      "depth": 13,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "revealer",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 35,
+        "w": 700,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 103,
+      "parent_idx": 8,
+      "depth": 9,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 535,
+        "w": 700,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 104,
+      "parent_idx": 103,
+      "depth": 10,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 535,
+        "w": 700,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 105,
+      "parent_idx": 104,
+      "depth": 11,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "vertical",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 535,
+        "w": 700,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 106,
+      "parent_idx": 105,
+      "depth": 12,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "action_bar",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 535,
+        "w": 700,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 107,
+      "parent_idx": 106,
+      "depth": 13,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 175,
+        "y": 535,
+        "w": 700,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 108,
+      "parent_idx": 6,
+      "depth": 7,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 180,
+        "h": 540
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 109,
+      "parent_idx": 108,
+      "depth": 8,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_2___",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 180,
+        "h": 540
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 110,
+      "parent_idx": 109,
+      "depth": 9,
+      "role": "list",
+      "role_norm": "list",
+      "name": "Sidebar",
+      "automation_id": "places_sidebar",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "row.properties",
+        "row.stop",
+        "row.mount",
+        "row.rename",
+        "row.start",
+        "row.eject",
+        "row.format",
+        "row.unmount",
+        "row.empty-trash",
+        "row.remove",
+        "row.rescan",
+        "row.history-trash-settings"
+      ],
+      "bounds": {
+        "x": -5,
+        "y": 41,
+        "w": 180,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 111,
+      "parent_idx": 110,
+      "depth": 10,
+      "role": "scroll pane",
+      "role_norm": "scroll",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": 41,
+        "w": 180,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 112,
+      "parent_idx": 111,
+      "depth": 11,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": 41,
+        "w": 180,
+        "h": 494
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 113,
+      "parent_idx": 112,
+      "depth": 12,
+      "role": "list",
+      "role_norm": "list",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": 41,
+        "w": 180,
+        "h": 494
+      },
+      "child_count": 9
+    },
+    {
+      "idx": 114,
+      "parent_idx": 113,
+      "depth": 13,
+      "role": "list item",
+      "role_norm": "list_item",
+      "name": "Open Personal Folder",
+      "automation_id": "NautilusSidebarRow",
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 41,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 115,
+      "parent_idx": 114,
+      "depth": 14,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "revealer",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 41,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 116,
+      "parent_idx": 115,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_1___",
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 41,
+        "w": 140,
+        "h": 36
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 117,
+      "parent_idx": 116,
+      "depth": 16,
+      "role": "image",
+      "role_norm": "image",
+      "name": "Home",
+      "automation_id": "start_icon_widget",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 41,
+        "w": 16,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 118,
+      "parent_idx": 116,
+      "depth": 16,
+      "role": "label",
+      "role_norm": "label",
+      "name": "Home",
+      "automation_id": "label_widget",
+      "value": "Home",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 25,
+        "y": 41,
+        "w": 114,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 119,
+      "parent_idx": 113,
+      "depth": 13,
+      "role": "list item",
+      "role_norm": "list_item",
+      "name": "Recent Files",
+      "automation_id": "NautilusSidebarRow",
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 79,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 120,
+      "parent_idx": 119,
+      "depth": 14,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "revealer",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 79,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 121,
+      "parent_idx": 120,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_1___",
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 79,
+        "w": 140,
+        "h": 36
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 122,
+      "parent_idx": 121,
+      "depth": 16,
+      "role": "image",
+      "role_norm": "image",
+      "name": "Recent",
+      "automation_id": "start_icon_widget",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 79,
+        "w": 16,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 123,
+      "parent_idx": 121,
+      "depth": 16,
+      "role": "label",
+      "role_norm": "label",
+      "name": "Recent",
+      "automation_id": "label_widget",
+      "value": "Recent",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 25,
+        "y": 79,
+        "w": 114,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 124,
+      "parent_idx": 113,
+      "depth": 13,
+      "role": "list item",
+      "role_norm": "list_item",
+      "name": "Starred Files",
+      "automation_id": "NautilusSidebarRow",
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 117,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 125,
+      "parent_idx": 124,
+      "depth": 14,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "revealer",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 117,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 126,
+      "parent_idx": 125,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_1___",
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 117,
+        "w": 140,
+        "h": 36
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 127,
+      "parent_idx": 126,
+      "depth": 16,
+      "role": "image",
+      "role_norm": "image",
+      "name": "Starred",
+      "automation_id": "start_icon_widget",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 117,
+        "w": 16,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 128,
+      "parent_idx": 126,
+      "depth": 16,
+      "role": "label",
+      "role_norm": "label",
+      "name": "Starred",
+      "automation_id": "label_widget",
+      "value": "Starred",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 25,
+        "y": 117,
+        "w": 114,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 129,
+      "parent_idx": 113,
+      "depth": 13,
+      "role": "list item",
+      "role_norm": "list_item",
+      "name": "Open the contents of your desktop in a folder",
+      "automation_id": "NautilusSidebarRow",
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 155,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 130,
+      "parent_idx": 129,
+      "depth": 14,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "revealer",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 155,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 131,
+      "parent_idx": 130,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_1___",
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 155,
+        "w": 140,
+        "h": 36
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 132,
+      "parent_idx": 131,
+      "depth": 16,
+      "role": "image",
+      "role_norm": "image",
+      "name": "Desktop",
+      "automation_id": "start_icon_widget",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 155,
+        "w": 16,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 133,
+      "parent_idx": 131,
+      "depth": 16,
+      "role": "label",
+      "role_norm": "label",
+      "name": "Desktop",
+      "automation_id": "label_widget",
+      "value": "Desktop",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 25,
+        "y": 155,
+        "w": 114,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 134,
+      "parent_idx": 113,
+      "depth": 13,
+      "role": "list item",
+      "role_norm": "list_item",
+      "name": "Open Network Locations",
+      "automation_id": "NautilusSidebarRow",
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 193,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 135,
+      "parent_idx": 134,
+      "depth": 14,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "revealer",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 193,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 136,
+      "parent_idx": 135,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_1___",
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 193,
+        "w": 140,
+        "h": 36
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 137,
+      "parent_idx": 136,
+      "depth": 16,
+      "role": "image",
+      "role_norm": "image",
+      "name": "Network",
+      "automation_id": "start_icon_widget",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 193,
+        "w": 16,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 138,
+      "parent_idx": 136,
+      "depth": 16,
+      "role": "label",
+      "role_norm": "label",
+      "name": "Network",
+      "automation_id": "label_widget",
+      "value": "Network",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 25,
+        "y": 193,
+        "w": 114,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 139,
+      "parent_idx": 113,
+      "depth": 13,
+      "role": "list item",
+      "role_norm": "list_item",
+      "name": "Open Trash",
+      "automation_id": "NautilusSidebarRow",
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 231,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 140,
+      "parent_idx": 139,
+      "depth": 14,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "revealer",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 231,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 141,
+      "parent_idx": 140,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_1___",
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 231,
+        "w": 140,
+        "h": 36
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 142,
+      "parent_idx": 141,
+      "depth": 16,
+      "role": "image",
+      "role_norm": "image",
+      "name": "Trash",
+      "automation_id": "start_icon_widget",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 231,
+        "w": 16,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 143,
+      "parent_idx": 141,
+      "depth": 16,
+      "role": "label",
+      "role_norm": "label",
+      "name": "Trash",
+      "automation_id": "label_widget",
+      "value": "Trash",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 25,
+        "y": 231,
+        "w": 114,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 144,
+      "parent_idx": 113,
+      "depth": 13,
+      "role": "list item",
+      "role_norm": "list_item",
+      "name": "Mount and Open “395 GB Volume”",
+      "automation_id": "NautilusSidebarRow",
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 282,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 145,
+      "parent_idx": 144,
+      "depth": 14,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "revealer",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 282,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 146,
+      "parent_idx": 145,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_1___",
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 282,
+        "w": 140,
+        "h": 36
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 147,
+      "parent_idx": 146,
+      "depth": 16,
+      "role": "image",
+      "role_norm": "image",
+      "name": "395 GB Volume",
+      "automation_id": "start_icon_widget",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 282,
+        "w": 16,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 148,
+      "parent_idx": 146,
+      "depth": 16,
+      "role": "label",
+      "role_norm": "label",
+      "name": "395 GB Volume",
+      "automation_id": "label_widget",
+      "value": "395 GB Volume",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 25,
+        "y": 282,
+        "w": 114,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 149,
+      "parent_idx": 113,
+      "depth": 13,
+      "role": "list item",
+      "role_norm": "list_item",
+      "name": "Mount and Open “UBUNTU”",
+      "automation_id": "NautilusSidebarRow",
+      "value": null,
+      "states": [
+        "focusable",
+        "selectable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 320,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 150,
+      "parent_idx": 149,
+      "depth": 14,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "revealer",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 320,
+        "w": 168,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 151,
+      "parent_idx": 150,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_1___",
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 320,
+        "w": 140,
+        "h": 36
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 152,
+      "parent_idx": 151,
+      "depth": 16,
+      "role": "image",
+      "role_norm": "image",
+      "name": "UBUNTU",
+      "automation_id": "start_icon_widget",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 320,
+        "w": 16,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 153,
+      "parent_idx": 151,
+      "depth": 16,
+      "role": "label",
+      "role_norm": "label",
+      "name": "UBUNTU",
+      "automation_id": "label_widget",
+      "value": "UBUNTU",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 25,
+        "y": 320,
+        "w": 114,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 154,
+      "parent_idx": 113,
+      "depth": 13,
+      "role": "separator",
+      "role_norm": "separator",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 1,
+        "y": 275,
+        "w": 168,
+        "h": 1
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 155,
+      "parent_idx": 109,
+      "depth": 9,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 180,
+        "h": 46
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 156,
+      "parent_idx": 155,
+      "depth": 10,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 180,
+        "h": 46
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 157,
+      "parent_idx": 156,
+      "depth": 11,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "vertical",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": -5,
+        "w": 180,
+        "h": 46
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 158,
+      "parent_idx": 157,
+      "depth": 12,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_3___",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -6,
+        "y": -5,
+        "w": 182,
+        "h": 46
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 159,
+      "parent_idx": 158,
+      "depth": 13,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -6,
+        "y": -5,
+        "w": 182,
+        "h": 46
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 160,
+      "parent_idx": 159,
+      "depth": 14,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -6,
+        "y": -5,
+        "w": 182,
+        "h": 46
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 161,
+      "parent_idx": 160,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -6,
+        "y": -5,
+        "w": 40,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 162,
+      "parent_idx": 161,
+      "depth": 16,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -6,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 163,
+      "parent_idx": 162,
+      "depth": 17,
+      "role": "toggle button",
+      "role_norm": "toggle_button",
+      "name": "Search Everywhere",
+      "automation_id": "___object_4___",
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": -6,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 164,
+      "parent_idx": 160,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 46,
+        "y": -5,
+        "w": 64,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 165,
+      "parent_idx": 164,
+      "depth": 16,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "___object_5___",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 46,
+        "y": -11,
+        "w": 64,
+        "h": 46
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 166,
+      "parent_idx": 165,
+      "depth": 17,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "box",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "vertical",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 46,
+        "y": 2,
+        "w": 64,
+        "h": 19
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 167,
+      "parent_idx": 166,
+      "depth": 18,
+      "role": "label",
+      "role_norm": "label",
+      "name": "Files",
+      "automation_id": "title_label",
+      "value": "Files",
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [
+        "clipboard.copy",
+        "selection.delete",
+        "clipboard.paste",
+        "link.open",
+        "clipboard.cut",
+        "link.copy",
+        "menu.popup",
+        "selection.select-all"
+      ],
+      "bounds": {
+        "x": 46,
+        "y": 2,
+        "w": 64,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 168,
+      "parent_idx": 160,
+      "depth": 15,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 122,
+        "y": -5,
+        "w": 40,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 169,
+      "parent_idx": 168,
+      "depth": 16,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 128,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 170,
+      "parent_idx": 169,
+      "depth": 17,
+      "role": "button",
+      "role_norm": "button",
+      "name": "Main Menu",
+      "automation_id": "___object_6___",
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 128,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 171,
+      "parent_idx": 170,
+      "depth": 18,
+      "role": "toggle button",
+      "role_norm": "toggle_button",
+      "name": "Main Menu",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focusable",
+        "sensitive",
+        "showing",
+        "visible",
+        "haspopup"
+      ],
+      "actions": [
+        "Click"
+      ],
+      "bounds": {
+        "x": 128,
+        "y": -5,
+        "w": 34,
+        "h": 34
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 172,
+      "parent_idx": 171,
+      "depth": 19,
+      "role": "panel",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "horizontal",
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 132,
+        "y": -5,
+        "w": 16,
+        "h": 24
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 173,
+      "parent_idx": 109,
+      "depth": 9,
+      "role": "grouping",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "sensitive",
+        "showing",
+        "visible"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -5,
+        "y": 535,
+        "w": 180,
+        "h": 0
+      },
+      "child_count": 0
+    }
+  ]
+}

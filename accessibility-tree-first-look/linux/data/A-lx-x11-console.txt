@@ -1,0 +1,99 @@
+label: A-lx-x11
+2026-10-24T13:38:58+05:30
+Ubuntu 26.04.1 LTS
+7.0.0-38-generic
+session: x11 desktop: none wm: 
+CPU(s):                                  18
+Model name:                              Intel(R) Core(TM) Ultra 5 125H
+CPU(s) scaling MHz:                      34%
+               total        used        free      shared  buff/cache   available
+Mem:            6928        2638        1081         664        4154        4289
+power: AC=1 profile=balanced
+eDP-1 connected primary 1920x1080+0+0 (normal left inverted right x axis y axis) 309mm x 174mm
+   1920x1080     60.00*+  60.00 +  60.00    40.00  
+scaling: 1.0 text, uint32 0 ui
+libreoffice: LibreOffice 26.8.1.1 bf6ef2662401c7d6dce671ab4deb26ee0af3a7c1
+gtk4: 4.22.4+ds-0ubuntu0.1  at-spi2-core: 2.60.4-0ubuntu0.1
+dumper: 7668b8ade61b124a
+
+=== calc: gnome-calculator --mode=basic
+waiting 0 s: click the window to read
+reading "Calculator" (process gnome-calculator, pid 16650)
+A-lx-x11-calc #0 (warm-up): 106 nodes, depth 15, walk 69.5 ms, json 0.1 ms, 30131 B -> gzip 2651 B (9%), 0 failed calls
+A-lx-x11-calc #1: 106 nodes, depth 15, walk 78.0 ms, json 0.0 ms, 30131 B -> gzip 2651 B (9%), 0 failed calls
+A-lx-x11-calc #2: 106 nodes, depth 15, walk 72.0 ms, json 0.0 ms, 30139 B -> gzip 2654 B (9%), 0 failed calls
+A-lx-x11-calc #3: 106 nodes, depth 15, walk 63.2 ms, json 0.0 ms, 30140 B -> gzip 2654 B (9%), 0 failed calls
+A-lx-x11-calc #4: 106 nodes, depth 15, walk 59.1 ms, json 0.0 ms, 30131 B -> gzip 2650 B (9%), 0 failed calls
+A-lx-x11-calc #5: 106 nodes, depth 15, walk 62.1 ms, json 0.0 ms, 30131 B -> gzip 2651 B (9%), 0 failed calls
+A-lx-x11-calc #6: 106 nodes, depth 15, walk 63.9 ms, json 0.0 ms, 30140 B -> gzip 2654 B (9%), 0 failed calls
+A-lx-x11-calc #7: 106 nodes, depth 15, walk 60.2 ms, json 0.0 ms, 30131 B -> gzip 2651 B (9%), 0 failed calls
+A-lx-x11-calc #8: 106 nodes, depth 15, walk 65.3 ms, json 0.0 ms, 30131 B -> gzip 2650 B (9%), 0 failed calls
+A-lx-x11-calc #9: 106 nodes, depth 15, walk 66.1 ms, json 0.0 ms, 30131 B -> gzip 2650 B (9%), 0 failed calls
+A-lx-x11-calc #10: 106 nodes, depth 15, walk 66.8 ms, json 0.0 ms, 30139 B -> gzip 2655 B (9%), 0 failed calls
+tree written in 0.2 ms
+
+=== editor: gnome-text-editor --standalone /home/habit-test/ax-work/editor-lines.txt
+waiting 0 s: click the window to read
+reading "editor-lines.txt (~/ax-work) - Text Editor" (process gnome-text-editor, pid 16711)
+A-lx-x11-editor #0 (warm-up): 109 nodes, depth 24, walk 65.0 ms, json 0.0 ms, 28664 B -> gzip 2922 B (10%), 0 failed calls
+A-lx-x11-editor #1: 109 nodes, depth 24, walk 67.7 ms, json 0.0 ms, 28673 B -> gzip 2926 B (10%), 0 failed calls
+A-lx-x11-editor #2: 109 nodes, depth 24, walk 66.9 ms, json 0.0 ms, 28673 B -> gzip 2926 B (10%), 0 failed calls
+A-lx-x11-editor #3: 109 nodes, depth 24, walk 62.2 ms, json 0.0 ms, 28665 B -> gzip 2922 B (10%), 0 failed calls
+A-lx-x11-editor #4: 109 nodes, depth 24, walk 60.4 ms, json 0.0 ms, 28674 B -> gzip 2926 B (10%), 0 failed calls
+A-lx-x11-editor #5: 109 nodes, depth 24, walk 60.4 ms, json 0.0 ms, 28665 B -> gzip 2922 B (10%), 0 failed calls
+A-lx-x11-editor #6: 109 nodes, depth 24, walk 61.5 ms, json 0.0 ms, 28674 B -> gzip 2927 B (10%), 0 failed calls
+A-lx-x11-editor #7: 109 nodes, depth 24, walk 62.9 ms, json 0.0 ms, 28665 B -> gzip 2922 B (10%), 0 failed calls
+A-lx-x11-editor #8: 109 nodes, depth 24, walk 65.3 ms, json 0.0 ms, 28665 B -> gzip 2922 B (10%), 0 failed calls
+A-lx-x11-editor #9: 109 nodes, depth 24, walk 66.1 ms, json 0.0 ms, 28665 B -> gzip 2922 B (10%), 0 failed calls
+A-lx-x11-editor #10: 109 nodes, depth 24, walk 65.8 ms, json 0.0 ms, 28665 B -> gzip 2922 B (10%), 0 failed calls
+tree written in 0.1 ms
+
+=== files: nautilus --new-window /home/habit-test/Documents
+waiting 0 s: click the window to read
+reading "Documents" (process nautilus, pid 16762)
+A-lx-x11-files #0 (warm-up): 174 nodes, depth 27, walk 121.7 ms, json 0.1 ms, 47578 B -> gzip 4134 B (9%), 0 failed calls
+A-lx-x11-files #1: 174 nodes, depth 27, walk 104.6 ms, json 0.1 ms, 47578 B -> gzip 4134 B (9%), 0 failed calls
+A-lx-x11-files #2: 174 nodes, depth 27, walk 99.4 ms, json 0.1 ms, 47585 B -> gzip 4138 B (9%), 0 failed calls
+A-lx-x11-files #3: 174 nodes, depth 27, walk 96.2 ms, json 0.1 ms, 47577 B -> gzip 4132 B (9%), 0 failed calls
+A-lx-x11-files #4: 174 nodes, depth 27, walk 96.0 ms, json 0.0 ms, 47577 B -> gzip 4133 B (9%), 0 failed calls
+A-lx-x11-files #5: 174 nodes, depth 27, walk 103.1 ms, json 0.0 ms, 47578 B -> gzip 4135 B (9%), 0 failed calls
+A-lx-x11-files #6: 174 nodes, depth 27, walk 102.5 ms, json 0.0 ms, 47578 B -> gzip 4132 B (9%), 0 failed calls
+A-lx-x11-files #7: 174 nodes, depth 27, walk 103.1 ms, json 0.0 ms, 47577 B -> gzip 4132 B (9%), 0 failed calls
+A-lx-x11-files #8: 174 nodes, depth 27, walk 99.1 ms, json 0.0 ms, 47577 B -> gzip 4133 B (9%), 0 failed calls
+A-lx-x11-files #9: 174 nodes, depth 27, walk 102.6 ms, json 0.0 ms, 47578 B -> gzip 4133 B (9%), 0 failed calls
+A-lx-x11-files #10: 174 nodes, depth 27, walk 94.6 ms, json 0.0 ms, 47585 B -> gzip 4139 B (9%), 0 failed calls
+tree written in 0.2 ms
+
+=== settings: env XDG_CURRENT_DESKTOP=GNOME gnome-control-center display
+waiting 0 s: click the window to read
+reading "Settings" (process gnome-control-center, pid 16802)
+A-lx-x11-settings #0 (warm-up): 173 nodes, depth 25, walk 117.0 ms, json 0.1 ms, 47254 B -> gzip 3758 B (8%), 0 failed calls
+A-lx-x11-settings #1: 173 nodes, depth 25, walk 100.1 ms, json 0.1 ms, 47263 B -> gzip 3762 B (8%), 0 failed calls
+A-lx-x11-settings #2: 173 nodes, depth 25, walk 103.8 ms, json 0.1 ms, 47255 B -> gzip 3758 B (8%), 0 failed calls
+A-lx-x11-settings #3: 173 nodes, depth 25, walk 101.2 ms, json 0.1 ms, 47263 B -> gzip 3762 B (8%), 0 failed calls
+A-lx-x11-settings #4: 173 nodes, depth 25, walk 101.9 ms, json 0.1 ms, 47263 B -> gzip 3762 B (8%), 0 failed calls
+A-lx-x11-settings #5: 173 nodes, depth 25, walk 92.0 ms, json 0.0 ms, 47254 B -> gzip 3758 B (8%), 0 failed calls
+A-lx-x11-settings #6: 173 nodes, depth 25, walk 94.5 ms, json 0.0 ms, 47253 B -> gzip 3757 B (8%), 0 failed calls
+A-lx-x11-settings #7: 173 nodes, depth 25, walk 94.6 ms, json 0.0 ms, 47262 B -> gzip 3762 B (8%), 0 failed calls
+A-lx-x11-settings #8: 173 nodes, depth 25, walk 96.8 ms, json 0.1 ms, 47254 B -> gzip 3758 B (8%), 0 failed calls
+A-lx-x11-settings #9: 173 nodes, depth 25, walk 99.4 ms, json 0.0 ms, 47254 B -> gzip 3758 B (8%), 0 failed calls
+A-lx-x11-settings #10: 173 nodes, depth 25, walk 99.0 ms, json 0.0 ms, 47254 B -> gzip 3758 B (8%), 0 failed calls
+tree written in 0.2 ms
+
+=== sheet: libreoffice26.8 --calc --norestore /home/habit-test/ax-work/sheet-1000x10.ods
+waiting 0 s: click the window to read
+reading "sheet-1000x10.ods — LibreOffice Calc" (process soffice.bin, pid 16885)
+A-lx-x11-sheet #0 (warm-up): 2025 nodes, depth 17, walk 932.2 ms, json 0.8 ms, 551837 B -> gzip 26828 B (5%), 0 failed calls
+A-lx-x11-sheet #1: 2025 nodes, depth 17, walk 907.5 ms, json 0.7 ms, 551837 B -> gzip 26827 B (5%), 0 failed calls
+A-lx-x11-sheet #2: 2025 nodes, depth 17, walk 912.4 ms, json 0.7 ms, 551844 B -> gzip 26835 B (5%), 0 failed calls
+A-lx-x11-sheet #3: 2025 nodes, depth 17, walk 926.4 ms, json 0.6 ms, 551837 B -> gzip 26828 B (5%), 0 failed calls
+A-lx-x11-sheet #4: 2025 nodes, depth 17, walk 931.1 ms, json 0.5 ms, 551836 B -> gzip 26830 B (5%), 0 failed calls
+A-lx-x11-sheet #5: 2025 nodes, depth 17, walk 865.7 ms, json 0.5 ms, 551837 B -> gzip 26829 B (5%), 0 failed calls
+A-lx-x11-sheet #6: 2025 nodes, depth 17, walk 866.8 ms, json 0.6 ms, 551837 B -> gzip 26829 B (5%), 0 failed calls
+A-lx-x11-sheet #7: 2025 nodes, depth 17, walk 898.0 ms, json 0.6 ms, 551836 B -> gzip 26828 B (5%), 0 failed calls
+A-lx-x11-sheet #8: 2025 nodes, depth 17, walk 857.1 ms, json 0.6 ms, 551837 B -> gzip 26828 B (5%), 0 failed calls
+A-lx-x11-sheet #9: 2025 nodes, depth 17, walk 873.5 ms, json 0.5 ms, 551837 B -> gzip 26829 B (5%), 0 failed calls
+A-lx-x11-sheet #10: 2025 nodes, depth 17, walk 890.9 ms, json 0.6 ms, 551837 B -> gzip 26827 B (5%), 0 failed calls
+tree written in 1.1 ms
+
+done: 12 files in /var/tmp/ax-run/out

@@ -1,0 +1,17 @@
+label: A-lx-x11
+2026-10-24T13:38:58+05:30
+Ubuntu 26.04.1 LTS
+7.0.0-38-generic
+session: x11 desktop: none wm: 
+CPU(s):                                  18
+Model name:                              Intel(R) Core(TM) Ultra 5 125H
+CPU(s) scaling MHz:                      34%
+               total        used        free      shared  buff/cache   available
+Mem:            6928        2638        1081         664        4154        4289
+power: AC=1 profile=balanced
+eDP-1 connected primary 1920x1080+0+0 (normal left inverted right x axis y axis) 309mm x 174mm
+   1920x1080     60.00*+  60.00 +  60.00    40.00  
+scaling: 1.0 text, uint32 0 ui
+libreoffice: LibreOffice 26.8.1.1 bf6ef2662401c7d6dce671ab4deb26ee0af3a7c1
+gtk4: 4.22.4+ds-0ubuntu0.1  at-spi2-core: 2.60.4-0ubuntu0.1
+dumper: 7668b8ade61b124a
