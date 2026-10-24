@@ -1,0 +1,243 @@
+label: A-win
+2026-10-24T13:05:48.2276596+05:30
+windows: Windows 10 Home Single Language 25H2 build 26200.9711
+cpu: Intel(R) Core(TM) Ultra 5 125H (18 logical)
+ram MB: 7697
+power: AC; plan: Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+screen: 1920x1080, scaling: 150%
+antivirus: Windows Defender, Quick Heal Internet Security
+libreoffice: 26.8.1.1
+dumper: 3ea5c2a06e0c77e4
+
+=== calc
+waiting 0 s: click the window to read
+reading "Calculator" (process ApplicationFrameHost.exe, pid 15948)
+A-win-calc #0 (warm-up): 54 nodes, depth 5, walk 89.6 ms, json 0.1 ms, 12787 B -> gzip 1687 B (13%), 0 failed calls
+A-win-calc #1: 54 nodes, depth 5, walk 66.8 ms, json 0.0 ms, 12787 B -> gzip 1686 B (13%), 0 failed calls
+A-win-calc #2: 54 nodes, depth 5, walk 68.0 ms, json 0.0 ms, 12797 B -> gzip 1692 B (13%), 0 failed calls
+A-win-calc #3: 54 nodes, depth 5, walk 65.8 ms, json 0.0 ms, 12787 B -> gzip 1686 B (13%), 0 failed calls
+A-win-calc #4: 54 nodes, depth 5, walk 63.7 ms, json 0.0 ms, 12787 B -> gzip 1686 B (13%), 0 failed calls
+A-win-calc #5: 54 nodes, depth 5, walk 64.2 ms, json 0.0 ms, 12797 B -> gzip 1691 B (13%), 0 failed calls
+A-win-calc #6: 54 nodes, depth 5, walk 64.7 ms, json 0.0 ms, 12787 B -> gzip 1687 B (13%), 0 failed calls
+A-win-calc #7: 54 nodes, depth 5, walk 65.1 ms, json 0.0 ms, 12787 B -> gzip 1685 B (13%), 0 failed calls
+A-win-calc #8: 54 nodes, depth 5, walk 62.7 ms, json 0.1 ms, 12798 B -> gzip 1692 B (13%), 0 failed calls
+A-win-calc #9: 54 nodes, depth 5, walk 65.4 ms, json 0.0 ms, 12787 B -> gzip 1686 B (13%), 0 failed calls
+A-win-calc #10: 54 nodes, depth 5, walk 67.0 ms, json 0.1 ms, 12787 B -> gzip 1686 B (13%), 0 failed calls
+tree written in 0.7 ms
+waiting 0 s: click the window to read
+reading "Calculator" (process ApplicationFrameHost.exe, pid 15948)
+A-win-cache-calc #0 (warm-up): 54 nodes, depth 5, walk 29.1 ms, json 0.1 ms, 12791 B -> gzip 1686 B (13%), 0 failed calls
+A-win-cache-calc #1: 54 nodes, depth 5, walk 24.3 ms, json 0.0 ms, 12803 B -> gzip 1693 B (13%), 0 failed calls
+A-win-cache-calc #2: 54 nodes, depth 5, walk 25.1 ms, json 0.0 ms, 12792 B -> gzip 1687 B (13%), 0 failed calls
+A-win-cache-calc #3: 54 nodes, depth 5, walk 24.4 ms, json 0.0 ms, 12792 B -> gzip 1688 B (13%), 0 failed calls
+A-win-cache-calc #4: 54 nodes, depth 5, walk 25.8 ms, json 0.0 ms, 12791 B -> gzip 1687 B (13%), 0 failed calls
+A-win-cache-calc #5: 54 nodes, depth 5, walk 25.3 ms, json 0.0 ms, 12803 B -> gzip 1693 B (13%), 0 failed calls
+A-win-cache-calc #6: 54 nodes, depth 5, walk 30.8 ms, json 0.0 ms, 12803 B -> gzip 1694 B (13%), 0 failed calls
+A-win-cache-calc #7: 54 nodes, depth 5, walk 25.1 ms, json 0.0 ms, 12792 B -> gzip 1686 B (13%), 0 failed calls
+A-win-cache-calc #8: 54 nodes, depth 5, walk 24.6 ms, json 0.0 ms, 12792 B -> gzip 1687 B (13%), 0 failed calls
+A-win-cache-calc #9: 54 nodes, depth 5, walk 24.5 ms, json 0.1 ms, 12803 B -> gzip 1694 B (13%), 0 failed calls
+A-win-cache-calc #10: 54 nodes, depth 5, walk 24.6 ms, json 0.1 ms, 12803 B -> gzip 1693 B (13%), 0 failed calls
+tree written in 1.3 ms
+waiting 0 s: click the window to read
+reading "Calculator" (process ApplicationFrameHost.exe, pid 15948)
+A-win-cachetree-calc #0 (warm-up): 54 nodes, depth 5, walk 20.4 ms, json 0.0 ms, 12795 B -> gzip 1693 B (13%), 0 failed calls
+A-win-cachetree-calc #1: 54 nodes, depth 5, walk 16.6 ms, json 0.0 ms, 12795 B -> gzip 1691 B (13%), 0 failed calls
+A-win-cachetree-calc #2: 54 nodes, depth 5, walk 16.7 ms, json 0.0 ms, 12795 B -> gzip 1693 B (13%), 0 failed calls
+A-win-cachetree-calc #3: 54 nodes, depth 5, walk 16.3 ms, json 0.0 ms, 12806 B -> gzip 1697 B (13%), 0 failed calls
+A-win-cachetree-calc #4: 54 nodes, depth 5, walk 15.8 ms, json 0.0 ms, 12795 B -> gzip 1692 B (13%), 0 failed calls
+A-win-cachetree-calc #5: 54 nodes, depth 5, walk 15.8 ms, json 0.0 ms, 12795 B -> gzip 1691 B (13%), 0 failed calls
+A-win-cachetree-calc #6: 54 nodes, depth 5, walk 16.8 ms, json 0.0 ms, 12806 B -> gzip 1697 B (13%), 0 failed calls
+A-win-cachetree-calc #7: 54 nodes, depth 5, walk 16.1 ms, json 0.0 ms, 12795 B -> gzip 1692 B (13%), 0 failed calls
+A-win-cachetree-calc #8: 54 nodes, depth 5, walk 15.8 ms, json 0.2 ms, 12795 B -> gzip 1692 B (13%), 0 failed calls
+A-win-cachetree-calc #9: 54 nodes, depth 5, walk 16.0 ms, json 0.0 ms, 12795 B -> gzip 1693 B (13%), 0 failed calls
+A-win-cachetree-calc #10: 54 nodes, depth 5, walk 16.4 ms, json 0.0 ms, 12806 B -> gzip 1697 B (13%), 0 failed calls
+tree written in 1.0 ms
+waiting 0 s: click the window to read
+reading "Calculator" (process ApplicationFrameHost.exe, pid 15948)
+A-win-raw-calc #0 (warm-up): 89 nodes, depth 6, walk 117.0 ms, json 0.1 ms, 20089 B -> gzip 2381 B (12%), 0 failed calls
+A-win-raw-calc #1: 89 nodes, depth 6, walk 111.2 ms, json 0.1 ms, 20090 B -> gzip 2382 B (12%), 0 failed calls
+tree written in 0.8 ms
+
+=== editor
+waiting 0 s: click the window to read
+reading "editor-lines.txt - Notepad" (process Notepad.exe, pid 6696)
+A-win-editor #0 (warm-up): 46 nodes, depth 6, walk 96.5 ms, json 0.0 ms, 10959 B -> gzip 1609 B (15%), 0 failed calls
+A-win-editor #1: 46 nodes, depth 6, walk 67.3 ms, json 0.0 ms, 10959 B -> gzip 1609 B (15%), 0 failed calls
+A-win-editor #2: 46 nodes, depth 6, walk 66.3 ms, json 0.0 ms, 10959 B -> gzip 1609 B (15%), 0 failed calls
+A-win-editor #3: 46 nodes, depth 6, walk 66.9 ms, json 0.0 ms, 10959 B -> gzip 1608 B (15%), 0 failed calls
+A-win-editor #4: 46 nodes, depth 6, walk 65.3 ms, json 0.0 ms, 10959 B -> gzip 1610 B (15%), 0 failed calls
+A-win-editor #5: 46 nodes, depth 6, walk 65.4 ms, json 0.0 ms, 10959 B -> gzip 1611 B (15%), 0 failed calls
+A-win-editor #6: 46 nodes, depth 6, walk 64.6 ms, json 0.0 ms, 10959 B -> gzip 1608 B (15%), 0 failed calls
+A-win-editor #7: 46 nodes, depth 6, walk 65.8 ms, json 0.0 ms, 10959 B -> gzip 1610 B (15%), 0 failed calls
+A-win-editor #8: 46 nodes, depth 6, walk 67.7 ms, json 0.0 ms, 10959 B -> gzip 1608 B (15%), 0 failed calls
+A-win-editor #9: 46 nodes, depth 6, walk 66.4 ms, json 0.0 ms, 10959 B -> gzip 1610 B (15%), 0 failed calls
+A-win-editor #10: 46 nodes, depth 6, walk 67.7 ms, json 0.0 ms, 10959 B -> gzip 1609 B (15%), 0 failed calls
+tree written in 0.6 ms
+waiting 0 s: click the window to read
+reading "editor-lines.txt - Notepad" (process Notepad.exe, pid 6696)
+A-win-cache-editor #0 (warm-up): 46 nodes, depth 6, walk 35.3 ms, json 0.0 ms, 10975 B -> gzip 1616 B (15%), 0 failed calls
+A-win-cache-editor #1: 46 nodes, depth 6, walk 36.1 ms, json 0.0 ms, 10964 B -> gzip 1612 B (15%), 0 failed calls
+A-win-cache-editor #2: 46 nodes, depth 6, walk 31.1 ms, json 0.0 ms, 10964 B -> gzip 1612 B (15%), 0 failed calls
+A-win-cache-editor #3: 46 nodes, depth 6, walk 31.5 ms, json 0.0 ms, 10975 B -> gzip 1616 B (15%), 0 failed calls
+A-win-cache-editor #4: 46 nodes, depth 6, walk 33.2 ms, json 0.1 ms, 10975 B -> gzip 1616 B (15%), 0 failed calls
+A-win-cache-editor #5: 46 nodes, depth 6, walk 31.2 ms, json 0.1 ms, 10964 B -> gzip 1612 B (15%), 0 failed calls
+A-win-cache-editor #6: 46 nodes, depth 6, walk 31.1 ms, json 0.1 ms, 10964 B -> gzip 1612 B (15%), 0 failed calls
+A-win-cache-editor #7: 46 nodes, depth 6, walk 31.2 ms, json 0.1 ms, 10964 B -> gzip 1612 B (15%), 0 failed calls
+A-win-cache-editor #8: 46 nodes, depth 6, walk 31.2 ms, json 0.1 ms, 10964 B -> gzip 1612 B (15%), 0 failed calls
+A-win-cache-editor #9: 46 nodes, depth 6, walk 31.3 ms, json 0.0 ms, 10975 B -> gzip 1616 B (15%), 0 failed calls
+A-win-cache-editor #10: 46 nodes, depth 6, walk 32.0 ms, json 0.1 ms, 10964 B -> gzip 1611 B (15%), 0 failed calls
+tree written in 1.9 ms
+waiting 0 s: click the window to read
+reading "editor-lines.txt - Notepad" (process Notepad.exe, pid 6696)
+A-win-cachetree-editor #0 (warm-up): 46 nodes, depth 6, walk 29.9 ms, json 0.0 ms, 10966 B -> gzip 1615 B (15%), 0 failed calls
+A-win-cachetree-editor #1: 46 nodes, depth 6, walk 26.9 ms, json 0.0 ms, 10967 B -> gzip 1616 B (15%), 0 failed calls
+A-win-cachetree-editor #2: 46 nodes, depth 6, walk 25.8 ms, json 0.0 ms, 10967 B -> gzip 1616 B (15%), 0 failed calls
+A-win-cachetree-editor #3: 46 nodes, depth 6, walk 27.7 ms, json 0.0 ms, 10967 B -> gzip 1616 B (15%), 0 failed calls
+A-win-cachetree-editor #4: 46 nodes, depth 6, walk 26.0 ms, json 0.0 ms, 10978 B -> gzip 1620 B (15%), 0 failed calls
+A-win-cachetree-editor #5: 46 nodes, depth 6, walk 27.1 ms, json 0.0 ms, 10967 B -> gzip 1616 B (15%), 0 failed calls
+A-win-cachetree-editor #6: 46 nodes, depth 6, walk 27.2 ms, json 0.0 ms, 10967 B -> gzip 1616 B (15%), 0 failed calls
+A-win-cachetree-editor #7: 46 nodes, depth 6, walk 26.3 ms, json 0.1 ms, 10978 B -> gzip 1620 B (15%), 0 failed calls
+A-win-cachetree-editor #8: 46 nodes, depth 6, walk 26.6 ms, json 0.0 ms, 10967 B -> gzip 1616 B (15%), 0 failed calls
+A-win-cachetree-editor #9: 46 nodes, depth 6, walk 25.8 ms, json 0.1 ms, 10967 B -> gzip 1616 B (15%), 0 failed calls
+A-win-cachetree-editor #10: 46 nodes, depth 6, walk 27.1 ms, json 0.1 ms, 10978 B -> gzip 1620 B (15%), 0 failed calls
+tree written in 1.4 ms
+waiting 0 s: click the window to read
+reading "editor-lines.txt - Notepad" (process Notepad.exe, pid 6696)
+A-win-raw-editor #0 (warm-up): 68 nodes, depth 7, walk 90.3 ms, json 0.0 ms, 15664 B -> gzip 2098 B (13%), 0 failed calls
+A-win-raw-editor #1: 68 nodes, depth 7, walk 81.6 ms, json 0.0 ms, 15664 B -> gzip 2098 B (13%), 0 failed calls
+tree written in 1.9 ms
+
+=== files
+waiting 0 s: click the window to read
+reading "Documents - File Explorer" (process explorer.exe, pid 22060)
+A-win-files #0 (warm-up): 184 nodes, depth 7, walk 688.9 ms, json 0.3 ms, 44951 B -> gzip 4370 B (10%), 0 failed calls
+A-win-files #1: 184 nodes, depth 7, walk 598.3 ms, json 0.1 ms, 44951 B -> gzip 4371 B (10%), 0 failed calls
+A-win-files #2: 184 nodes, depth 7, walk 606.4 ms, json 0.3 ms, 44942 B -> gzip 4363 B (10%), 0 failed calls
+A-win-files #3: 184 nodes, depth 7, walk 676.2 ms, json 0.2 ms, 44942 B -> gzip 4365 B (10%), 0 failed calls
+A-win-files #4: 184 nodes, depth 7, walk 584.5 ms, json 0.2 ms, 44941 B -> gzip 4363 B (10%), 0 failed calls
+A-win-files #5: 184 nodes, depth 7, walk 537.2 ms, json 0.2 ms, 44942 B -> gzip 4365 B (10%), 0 failed calls
+A-win-files #6: 184 nodes, depth 7, walk 481.1 ms, json 0.2 ms, 44952 B -> gzip 4369 B (10%), 0 failed calls
+A-win-files #7: 184 nodes, depth 7, walk 485.4 ms, json 0.2 ms, 44952 B -> gzip 4370 B (10%), 0 failed calls
+A-win-files #8: 184 nodes, depth 7, walk 469.4 ms, json 0.1 ms, 44941 B -> gzip 4364 B (10%), 0 failed calls
+A-win-files #9: 184 nodes, depth 7, walk 464.0 ms, json 0.1 ms, 44942 B -> gzip 4363 B (10%), 0 failed calls
+A-win-files #10: 184 nodes, depth 7, walk 476.7 ms, json 0.1 ms, 44942 B -> gzip 4363 B (10%), 0 failed calls
+tree written in 1.5 ms
+waiting 0 s: click the window to read
+reading "Documents - File Explorer" (process explorer.exe, pid 22060)
+A-win-cache-files #0 (warm-up): 184 nodes, depth 7, walk 211.8 ms, json 0.2 ms, 44957 B -> gzip 4371 B (10%), 0 failed calls
+A-win-cache-files #1: 184 nodes, depth 7, walk 194.2 ms, json 0.1 ms, 44957 B -> gzip 4370 B (10%), 0 failed calls
+A-win-cache-files #2: 184 nodes, depth 7, walk 193.6 ms, json 0.1 ms, 44957 B -> gzip 4370 B (10%), 0 failed calls
+A-win-cache-files #3: 184 nodes, depth 7, walk 208.6 ms, json 0.1 ms, 44957 B -> gzip 4370 B (10%), 0 failed calls
+A-win-cache-files #4: 184 nodes, depth 7, walk 207.8 ms, json 0.2 ms, 44957 B -> gzip 4370 B (10%), 0 failed calls
+A-win-cache-files #5: 184 nodes, depth 7, walk 221.7 ms, json 0.3 ms, 44947 B -> gzip 4366 B (10%), 0 failed calls
+A-win-cache-files #6: 184 nodes, depth 7, walk 242.5 ms, json 0.3 ms, 44947 B -> gzip 4365 B (10%), 0 failed calls
+A-win-cache-files #7: 184 nodes, depth 7, walk 221.8 ms, json 0.3 ms, 44947 B -> gzip 4365 B (10%), 0 failed calls
+A-win-cache-files #8: 184 nodes, depth 7, walk 197.8 ms, json 0.2 ms, 44947 B -> gzip 4366 B (10%), 0 failed calls
+A-win-cache-files #9: 184 nodes, depth 7, walk 205.1 ms, json 0.2 ms, 44947 B -> gzip 4366 B (10%), 0 failed calls
+A-win-cache-files #10: 184 nodes, depth 7, walk 206.2 ms, json 0.1 ms, 44947 B -> gzip 4366 B (10%), 0 failed calls
+tree written in 1.6 ms
+waiting 0 s: click the window to read
+reading "Documents - File Explorer" (process explorer.exe, pid 22060)
+A-win-cachetree-files #0 (warm-up): 184 nodes, depth 7, walk 101.8 ms, json 0.1 ms, 44959 B -> gzip 4374 B (10%), 0 failed calls
+A-win-cachetree-files #1: 184 nodes, depth 7, walk 97.4 ms, json 0.1 ms, 44958 B -> gzip 4374 B (10%), 0 failed calls
+A-win-cachetree-files #2: 184 nodes, depth 7, walk 92.1 ms, json 0.1 ms, 44948 B -> gzip 4369 B (10%), 0 failed calls
+A-win-cachetree-files #3: 184 nodes, depth 7, walk 92.8 ms, json 0.2 ms, 44947 B -> gzip 4369 B (10%), 0 failed calls
+A-win-cachetree-files #4: 184 nodes, depth 7, walk 91.8 ms, json 0.1 ms, 44958 B -> gzip 4375 B (10%), 0 failed calls
+A-win-cachetree-files #5: 184 nodes, depth 7, walk 94.5 ms, json 0.1 ms, 44958 B -> gzip 4373 B (10%), 0 failed calls
+A-win-cachetree-files #6: 184 nodes, depth 7, walk 95.6 ms, json 0.1 ms, 44948 B -> gzip 4369 B (10%), 0 failed calls
+A-win-cachetree-files #7: 184 nodes, depth 7, walk 93.8 ms, json 0.1 ms, 44948 B -> gzip 4370 B (10%), 0 failed calls
+A-win-cachetree-files #8: 184 nodes, depth 7, walk 92.5 ms, json 0.1 ms, 44958 B -> gzip 4375 B (10%), 0 failed calls
+A-win-cachetree-files #9: 184 nodes, depth 7, walk 91.9 ms, json 0.1 ms, 44948 B -> gzip 4371 B (10%), 0 failed calls
+A-win-cachetree-files #10: 184 nodes, depth 7, walk 91.5 ms, json 0.1 ms, 44948 B -> gzip 4370 B (10%), 0 failed calls
+tree written in 0.8 ms
+waiting 0 s: click the window to read
+reading "Documents - File Explorer" (process explorer.exe, pid 22060)
+A-win-raw-files #0 (warm-up): 237 nodes, depth 9, walk 423.3 ms, json 0.1 ms, 57249 B -> gzip 5308 B (9%), 0 failed calls
+A-win-raw-files #1: 237 nodes, depth 9, walk 384.9 ms, json 0.1 ms, 57249 B -> gzip 5307 B (9%), 0 failed calls
+tree written in 0.8 ms
+
+=== settings
+waiting 0 s: click the window to read
+reading "Settings" (process ApplicationFrameHost.exe, pid 15948)
+A-win-settings #0 (warm-up): 132 nodes, depth 10, walk 212.3 ms, json 0.1 ms, 31958 B -> gzip 3566 B (11%), 0 failed calls
+A-win-settings #1: 132 nodes, depth 10, walk 155.5 ms, json 0.1 ms, 31948 B -> gzip 3560 B (11%), 0 failed calls
+A-win-settings #2: 132 nodes, depth 10, walk 157.6 ms, json 0.1 ms, 31958 B -> gzip 3561 B (11%), 0 failed calls
+A-win-settings #3: 132 nodes, depth 10, walk 154.4 ms, json 0.1 ms, 31947 B -> gzip 3559 B (11%), 0 failed calls
+A-win-settings #4: 132 nodes, depth 10, walk 149.7 ms, json 0.1 ms, 31948 B -> gzip 3561 B (11%), 0 failed calls
+A-win-settings #5: 132 nodes, depth 10, walk 149.4 ms, json 0.1 ms, 31958 B -> gzip 3564 B (11%), 0 failed calls
+A-win-settings #6: 132 nodes, depth 10, walk 167.2 ms, json 0.1 ms, 31958 B -> gzip 3564 B (11%), 0 failed calls
+A-win-settings #7: 132 nodes, depth 10, walk 175.0 ms, json 0.1 ms, 31958 B -> gzip 3564 B (11%), 0 failed calls
+A-win-settings #8: 132 nodes, depth 10, walk 161.4 ms, json 0.1 ms, 31948 B -> gzip 3561 B (11%), 0 failed calls
+A-win-settings #9: 132 nodes, depth 10, walk 155.9 ms, json 0.1 ms, 31948 B -> gzip 3560 B (11%), 0 failed calls
+A-win-settings #10: 132 nodes, depth 10, walk 158.6 ms, json 0.1 ms, 31958 B -> gzip 3564 B (11%), 0 failed calls
+tree written in 0.7 ms
+waiting 0 s: click the window to read
+reading "Settings" (process ApplicationFrameHost.exe, pid 15948)
+A-win-cache-settings #0 (warm-up): 132 nodes, depth 10, walk 54.9 ms, json 0.1 ms, 31963 B -> gzip 3569 B (11%), 0 failed calls
+A-win-cache-settings #1: 132 nodes, depth 10, walk 52.7 ms, json 0.1 ms, 31952 B -> gzip 3562 B (11%), 0 failed calls
+A-win-cache-settings #2: 132 nodes, depth 10, walk 53.2 ms, json 0.1 ms, 31952 B -> gzip 3562 B (11%), 0 failed calls
+A-win-cache-settings #3: 132 nodes, depth 10, walk 53.9 ms, json 0.1 ms, 31963 B -> gzip 3566 B (11%), 0 failed calls
+A-win-cache-settings #4: 132 nodes, depth 10, walk 54.4 ms, json 0.1 ms, 31952 B -> gzip 3563 B (11%), 0 failed calls
+A-win-cache-settings #5: 132 nodes, depth 10, walk 52.5 ms, json 0.0 ms, 31963 B -> gzip 3566 B (11%), 0 failed calls
+A-win-cache-settings #6: 132 nodes, depth 10, walk 55.5 ms, json 0.1 ms, 31952 B -> gzip 3564 B (11%), 0 failed calls
+A-win-cache-settings #7: 132 nodes, depth 10, walk 52.8 ms, json 0.1 ms, 31952 B -> gzip 3562 B (11%), 0 failed calls
+A-win-cache-settings #8: 132 nodes, depth 10, walk 51.8 ms, json 0.1 ms, 31952 B -> gzip 3562 B (11%), 0 failed calls
+A-win-cache-settings #9: 132 nodes, depth 10, walk 51.4 ms, json 0.1 ms, 31952 B -> gzip 3563 B (11%), 0 failed calls
+A-win-cache-settings #10: 132 nodes, depth 10, walk 50.9 ms, json 0.0 ms, 31952 B -> gzip 3564 B (11%), 0 failed calls
+tree written in 0.9 ms
+waiting 0 s: click the window to read
+reading "Settings" (process ApplicationFrameHost.exe, pid 15948)
+A-win-cachetree-settings #0 (warm-up): 132 nodes, depth 10, walk 34.6 ms, json 0.1 ms, 31954 B -> gzip 3568 B (11%), 0 failed calls
+A-win-cachetree-settings #1: 132 nodes, depth 10, walk 28.9 ms, json 0.1 ms, 31954 B -> gzip 3566 B (11%), 0 failed calls
+A-win-cachetree-settings #2: 132 nodes, depth 10, walk 29.9 ms, json 0.1 ms, 31965 B -> gzip 3570 B (11%), 0 failed calls
+A-win-cachetree-settings #3: 132 nodes, depth 10, walk 29.5 ms, json 0.1 ms, 31954 B -> gzip 3566 B (11%), 0 failed calls
+A-win-cachetree-settings #4: 132 nodes, depth 10, walk 29.5 ms, json 0.0 ms, 31954 B -> gzip 3568 B (11%), 0 failed calls
+A-win-cachetree-settings #5: 132 nodes, depth 10, walk 29.0 ms, json 0.1 ms, 31965 B -> gzip 3570 B (11%), 0 failed calls
+A-win-cachetree-settings #6: 132 nodes, depth 10, walk 31.4 ms, json 0.1 ms, 31954 B -> gzip 3565 B (11%), 0 failed calls
+A-win-cachetree-settings #7: 132 nodes, depth 10, walk 29.9 ms, json 0.1 ms, 31954 B -> gzip 3567 B (11%), 0 failed calls
+A-win-cachetree-settings #8: 132 nodes, depth 10, walk 29.8 ms, json 0.1 ms, 31954 B -> gzip 3567 B (11%), 0 failed calls
+A-win-cachetree-settings #9: 132 nodes, depth 10, walk 29.1 ms, json 0.1 ms, 31954 B -> gzip 3566 B (11%), 0 failed calls
+A-win-cachetree-settings #10: 132 nodes, depth 10, walk 30.2 ms, json 0.1 ms, 31954 B -> gzip 3568 B (11%), 0 failed calls
+tree written in 0.8 ms
+waiting 0 s: click the window to read
+reading "Settings" (process ApplicationFrameHost.exe, pid 15948)
+A-win-raw-settings #0 (warm-up): 213 nodes, depth 12, walk 242.2 ms, json 0.1 ms, 50455 B -> gzip 4892 B (10%), 0 failed calls
+A-win-raw-settings #1: 213 nodes, depth 12, walk 232.0 ms, json 0.1 ms, 50465 B -> gzip 4894 B (10%), 0 failed calls
+tree written in 1.1 ms
+
+=== sheet
+waiting 0 s: click the window to read
+reading "sheet-1000x10.ods GÇö LibreOffice Calc" (process soffice.bin, pid 27052)
+A-win-sheet #0 (warm-up): 198 nodes, depth 10, walk 506.7 ms, json 0.1 ms, 45054 B -> gzip 3660 B (8%), 0 failed calls
+A-win-sheet #1: 198 nodes, depth 10, walk 454.2 ms, json 0.1 ms, 45044 B -> gzip 3654 B (8%), 0 failed calls
+A-win-sheet #2: 198 nodes, depth 10, walk 432.0 ms, json 0.1 ms, 45044 B -> gzip 3655 B (8%), 0 failed calls
+A-win-sheet #3: 198 nodes, depth 10, walk 432.1 ms, json 0.1 ms, 45044 B -> gzip 3655 B (8%), 0 failed calls
+A-win-sheet #4: 198 nodes, depth 10, walk 500.8 ms, json 0.1 ms, 45054 B -> gzip 3662 B (8%), 0 failed calls
+A-win-sheet #5: 198 nodes, depth 10, walk 451.8 ms, json 0.1 ms, 45044 B -> gzip 3655 B (8%), 0 failed calls
+A-win-sheet #6: 198 nodes, depth 10, walk 458.1 ms, json 0.1 ms, 45044 B -> gzip 3655 B (8%), 0 failed calls
+A-win-sheet #7: 198 nodes, depth 10, walk 457.1 ms, json 0.1 ms, 45044 B -> gzip 3655 B (8%), 0 failed calls
+A-win-sheet #8: 198 nodes, depth 10, walk 453.8 ms, json 0.1 ms, 45054 B -> gzip 3660 B (8%), 0 failed calls
+A-win-sheet #9: 198 nodes, depth 10, walk 422.9 ms, json 0.1 ms, 45044 B -> gzip 3655 B (8%), 0 failed calls
+A-win-sheet #10: 198 nodes, depth 10, walk 425.2 ms, json 0.1 ms, 45044 B -> gzip 3654 B (8%), 0 failed calls
+tree written in 1.3 ms
+waiting 0 s: click the window to read
+reading "sheet-1000x10.ods GÇö LibreOffice Calc" (process soffice.bin, pid 27052)
+A-win-cache-sheet #0 (warm-up): 198 nodes, depth 10, walk 74.9 ms, json 0.1 ms, 45058 B -> gzip 3661 B (8%), 0 failed calls
+A-win-cache-sheet #1: 198 nodes, depth 10, walk 71.4 ms, json 0.1 ms, 45047 B -> gzip 3656 B (8%), 0 failed calls
+A-win-cache-sheet #2: 198 nodes, depth 10, walk 70.6 ms, json 0.1 ms, 45048 B -> gzip 3657 B (8%), 0 failed calls
+A-win-cache-sheet #3: 198 nodes, depth 10, walk 77.0 ms, json 0.2 ms, 45058 B -> gzip 3660 B (8%), 0 failed calls
+A-win-cache-sheet #4: 198 nodes, depth 10, walk 73.5 ms, json 0.1 ms, 45048 B -> gzip 3658 B (8%), 0 failed calls
+A-win-cache-sheet #5: 198 nodes, depth 10, walk 71.7 ms, json 0.1 ms, 45048 B -> gzip 3656 B (8%), 0 failed calls
+A-win-cache-sheet #6: 198 nodes, depth 10, walk 71.6 ms, json 0.1 ms, 45048 B -> gzip 3656 B (8%), 0 failed calls
+A-win-cache-sheet #7: 198 nodes, depth 10, walk 69.9 ms, json 0.1 ms, 45048 B -> gzip 3656 B (8%), 0 failed calls
+A-win-cache-sheet #8: 198 nodes, depth 10, walk 72.7 ms, json 0.2 ms, 45048 B -> gzip 3656 B (8%), 0 failed calls
+A-win-cache-sheet #9: 198 nodes, depth 10, walk 70.9 ms, json 0.2 ms, 45058 B -> gzip 3661 B (8%), 0 failed calls
+A-win-cache-sheet #10: 198 nodes, depth 10, walk 70.9 ms, json 0.1 ms, 45048 B -> gzip 3655 B (8%), 0 failed calls
+tree written in 2.0 ms
+waiting 0 s: click the window to read
+reading "sheet-1000x10.ods GÇö LibreOffice Calc" (process soffice.bin, pid 27052)
+A-win-raw-sheet #0 (warm-up): 198 nodes, depth 10, walk 452.9 ms, json 0.1 ms, 45048 B -> gzip 3659 B (8%), 0 failed calls
+A-win-raw-sheet #1: 198 nodes, depth 10, walk 436.9 ms, json 0.1 ms, 45048 B -> gzip 3661 B (8%), 0 failed calls
+tree written in 1.4 ms
+
+FINISHED. Results: C:\ax-run\A-win-results.zip  (send it as a WhatsApp DOCUMENT)

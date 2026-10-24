@@ -1,0 +1,1225 @@
+{
+  "snapshot_id": "A-win-calc-10",
+  "window": {
+    "process": "ApplicationFrameHost.exe",
+    "title": "Calculator",
+    "pid": 15948,
+    "toolkit": "Win32",
+    "active": true
+  },
+  "node_count": 54,
+  "max_depth": 5,
+  "walk_ms": 66.9502,
+  "calls": 757,
+  "failed_calls": 0,
+  "nodes": [
+    {
+      "idx": 0,
+      "parent_idx": null,
+      "depth": 0,
+      "role": "Window",
+      "role_norm": "window",
+      "name": "Calculator",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 335,
+        "h": 540
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 1,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Window",
+      "role_norm": "window",
+      "name": "Calculator",
+      "automation_id": "TitleBar",
+      "value": "Calculator",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 140,
+        "y": 1,
+        "w": 188,
+        "h": 32
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 2,
+      "parent_idx": 1,
+      "depth": 2,
+      "role": "MenuBar",
+      "role_norm": "menu_bar",
+      "name": "System",
+      "automation_id": "SystemMenuBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -39,
+        "y": -32,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 3,
+      "parent_idx": 2,
+      "depth": 3,
+      "role": "MenuItem",
+      "role_norm": "menu_item",
+      "name": "System",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": -39,
+        "y": -32,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 4,
+      "parent_idx": 1,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Minimize Calculator",
+      "automation_id": "Minimize",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 190,
+        "y": 1,
+        "w": 46,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 5,
+      "parent_idx": 1,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Maximize Calculator",
+      "automation_id": "Maximize",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 236,
+        "y": 1,
+        "w": 46,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 6,
+      "parent_idx": 1,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Close Calculator",
+      "automation_id": "Close",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 282,
+        "y": 1,
+        "w": 46,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 7,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Window",
+      "role_norm": "window",
+      "name": "Calculator",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "focused"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 8,
+        "y": 1,
+        "w": 320,
+        "h": 532
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 8,
+      "parent_idx": 7,
+      "depth": 2,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Calculator",
+      "automation_id": "AppName",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 56,
+        "y": 9,
+        "w": 55,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 9,
+      "parent_idx": 7,
+      "depth": 2,
+      "role": "Custom",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "NavView",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 8,
+        "y": 33,
+        "w": 320,
+        "h": 500
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 10,
+      "parent_idx": 9,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Open Navigation",
+      "automation_id": "TogglePaneButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 12,
+        "y": 39,
+        "w": 40,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 11,
+      "parent_idx": 10,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": "PaneTitleTextBlock",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -39,
+        "y": -32,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 12,
+      "parent_idx": 9,
+      "depth": 3,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 8,
+        "y": 41,
+        "w": 320,
+        "h": 487
+      },
+      "child_count": 9
+    },
+    {
+      "idx": 13,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Expression is ",
+      "automation_id": "CalculatorExpression",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -39,
+        "y": -32,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 14,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Display is 0",
+      "automation_id": "CalculatorResults",
+      "value": null,
+      "states": [
+        "enabled",
+        "focused"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 8,
+        "y": 103,
+        "w": 320,
+        "h": 75
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 15,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Open history flyout",
+      "automation_id": "HistoryButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 288,
+        "y": 41,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 16,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Memory controls",
+      "automation_id": "MemoryPanel",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 12,
+        "y": 180,
+        "w": 312,
+        "h": 31
+      },
+      "child_count": 6
+    },
+    {
+      "idx": 17,
+      "parent_idx": 16,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Clear all memory",
+      "automation_id": "ClearMemoryButton",
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 12,
+        "y": 180,
+        "w": 50,
+        "h": 31
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 18,
+      "parent_idx": 16,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Memory recall",
+      "automation_id": "MemRecall",
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 64,
+        "y": 180,
+        "w": 50,
+        "h": 31
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 19,
+      "parent_idx": 16,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Memory add",
+      "automation_id": "MemPlus",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 116,
+        "y": 180,
+        "w": 51,
+        "h": 31
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 20,
+      "parent_idx": 16,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Memory subtract",
+      "automation_id": "MemMinus",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 169,
+        "y": 180,
+        "w": 50,
+        "h": 31
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 21,
+      "parent_idx": 16,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Memory store",
+      "automation_id": "memButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 221,
+        "y": 180,
+        "w": 51,
+        "h": 31
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 22,
+      "parent_idx": 16,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Open memory flyout",
+      "automation_id": "MemoryButton",
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 274,
+        "y": 180,
+        "w": 50,
+        "h": 31
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 23,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Display controls",
+      "automation_id": "DisplayControls",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 12,
+        "y": 213,
+        "w": 312,
+        "h": 50
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 24,
+      "parent_idx": 23,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Percent",
+      "automation_id": "percentButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 12,
+        "y": 213,
+        "w": 77,
+        "h": 50
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 25,
+      "parent_idx": 23,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Clear entry",
+      "automation_id": "clearEntryButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 90,
+        "y": 213,
+        "w": 76,
+        "h": 50
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 26,
+      "parent_idx": 23,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Clear",
+      "automation_id": "clearButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 169,
+        "y": 213,
+        "w": 76,
+        "h": 50
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 27,
+      "parent_idx": 23,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Backspace",
+      "automation_id": "backSpaceButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 248,
+        "y": 213,
+        "w": 76,
+        "h": 50
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 28,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Standard functions",
+      "automation_id": "StandardFunctions",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 12,
+        "y": 265,
+        "w": 233,
+        "h": 51
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 29,
+      "parent_idx": 28,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Reciprocal",
+      "automation_id": "invertButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 12,
+        "y": 265,
+        "w": 77,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 30,
+      "parent_idx": 28,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Square",
+      "automation_id": "xpower2Button",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 90,
+        "y": 265,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 31,
+      "parent_idx": 28,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Square root",
+      "automation_id": "squareRootButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 169,
+        "y": 265,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 32,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Standard operators",
+      "automation_id": "StandardOperators",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 248,
+        "y": 265,
+        "w": 76,
+        "h": 262
+      },
+      "child_count": 5
+    },
+    {
+      "idx": 33,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Divide by",
+      "automation_id": "divideButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 248,
+        "y": 265,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 34,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Multiply by",
+      "automation_id": "multiplyButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 248,
+        "y": 319,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 35,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Minus",
+      "automation_id": "minusButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 248,
+        "y": 371,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 36,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Plus",
+      "automation_id": "plusButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 248,
+        "y": 425,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 37,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Equals",
+      "automation_id": "equalButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 248,
+        "y": 477,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 38,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Number pad",
+      "automation_id": "NumberPad",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 12,
+        "y": 319,
+        "w": 233,
+        "h": 209
+      },
+      "child_count": 11
+    },
+    {
+      "idx": 39,
+      "parent_idx": 38,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Zero",
+      "automation_id": "num0Button",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 90,
+        "y": 477,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 40,
+      "parent_idx": 38,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "One",
+      "automation_id": "num1Button",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 12,
+        "y": 425,
+        "w": 77,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 41,
+      "parent_idx": 38,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Two",
+      "automation_id": "num2Button",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 90,
+        "y": 425,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 42,
+      "parent_idx": 38,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Three",
+      "automation_id": "num3Button",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 169,
+        "y": 425,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 43,
+      "parent_idx": 38,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Four",
+      "automation_id": "num4Button",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 12,
+        "y": 371,
+        "w": 77,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 44,
+      "parent_idx": 38,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Five",
+      "automation_id": "num5Button",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 90,
+        "y": 371,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 45,
+      "parent_idx": 38,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Six",
+      "automation_id": "num6Button",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 169,
+        "y": 371,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 46,
+      "parent_idx": 38,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Seven",
+      "automation_id": "num7Button",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 12,
+        "y": 319,
+        "w": 77,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 47,
+      "parent_idx": 38,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Eight",
+      "automation_id": "num8Button",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 90,
+        "y": 319,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 48,
+      "parent_idx": 38,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Nine",
+      "automation_id": "num9Button",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 169,
+        "y": 319,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 49,
+      "parent_idx": 38,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Decimal separator",
+      "automation_id": "decimalSeparatorButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 169,
+        "y": 477,
+        "w": 76,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 50,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Positive negative",
+      "automation_id": "negateButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 12,
+        "y": 477,
+        "w": 77,
+        "h": 51
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 51,
+      "parent_idx": 9,
+      "depth": 3,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Standard Calculator mode",
+      "automation_id": "Header",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 56,
+        "y": 42,
+        "w": 82,
+        "h": 27
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 52,
+      "parent_idx": 9,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Keep on top",
+      "automation_id": "NormalAlwaysOnTopButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 148,
+        "y": 41,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 53,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 8,
+        "y": 33,
+        "w": 320,
+        "h": 500
+      },
+      "child_count": 0
+    }
+  ]
+}

@@ -1,0 +1,2933 @@
+{
+  "snapshot_id": "A-win-cache-settings-10",
+  "window": {
+    "process": "ApplicationFrameHost.exe",
+    "title": "Settings",
+    "pid": 15948,
+    "toolkit": "Win32",
+    "active": true
+  },
+  "node_count": 132,
+  "max_depth": 10,
+  "walk_ms": 50.8666,
+  "calls": 132,
+  "failed_calls": 0,
+  "nodes": [
+    {
+      "idx": 0,
+      "parent_idx": null,
+      "depth": 0,
+      "role": "Window",
+      "role_norm": "window",
+      "name": "Settings",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 815,
+        "h": 640
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 1,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Window",
+      "role_norm": "window",
+      "name": "Settings",
+      "automation_id": "TitleBar",
+      "value": "Settings",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 619,
+        "y": 1,
+        "w": 188,
+        "h": 32
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 2,
+      "parent_idx": 1,
+      "depth": 2,
+      "role": "MenuBar",
+      "role_norm": "menu_bar",
+      "name": "System",
+      "automation_id": "SystemMenuBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 3,
+      "parent_idx": 2,
+      "depth": 3,
+      "role": "MenuItem",
+      "role_norm": "menu_item",
+      "name": "System",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 4,
+      "parent_idx": 1,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Minimize Settings",
+      "automation_id": "Minimize",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 669,
+        "y": 1,
+        "w": 46,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 5,
+      "parent_idx": 1,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Maximize Settings",
+      "automation_id": "Maximize",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 715,
+        "y": 1,
+        "w": 46,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 6,
+      "parent_idx": 1,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Close Settings",
+      "automation_id": "Close",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 761,
+        "y": 1,
+        "w": 46,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 7,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Window",
+      "role_norm": "window",
+      "name": "Settings",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "focused"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 1,
+        "w": 800,
+        "h": 632
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 8,
+      "parent_idx": 7,
+      "depth": 2,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Settings",
+      "automation_id": "SettingsLabel",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 57,
+        "y": 17,
+        "w": 562,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 9,
+      "parent_idx": 7,
+      "depth": 2,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Search box, Find a setting",
+      "automation_id": "CommandSearchTextBox",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 195,
+        "y": 9,
+        "w": 424,
+        "h": 33
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 10,
+      "parent_idx": 7,
+      "depth": 2,
+      "role": "Custom",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "PermanentNavigationView",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 1,
+        "w": 800,
+        "h": 632
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 11,
+      "parent_idx": 10,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Back",
+      "automation_id": "NavigationViewBackButton",
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 11,
+        "y": 7,
+        "w": 40,
+        "h": 36
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 12,
+      "parent_idx": 10,
+      "depth": 3,
+      "role": "Window",
+      "role_norm": "window",
+      "name": "",
+      "automation_id": "PaneRoot",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 1,
+        "w": 300,
+        "h": 632
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 13,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "habit-test Local Account",
+      "automation_id": "UserProfileControlButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 13,
+        "y": 50,
+        "w": 289,
+        "h": 75
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 14,
+      "parent_idx": 13,
+      "depth": 5,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "User profile picture",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 24,
+        "y": 59,
+        "w": 60,
+        "h": 60
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 15,
+      "parent_idx": 13,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "habit-test",
+      "automation_id": "UserName",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 96,
+        "y": 71,
+        "w": 75,
+        "h": 18
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 16,
+      "parent_idx": 13,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Local Account",
+      "automation_id": "UserAccount",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 96,
+        "y": 90,
+        "w": 75,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 17,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "MenuItemsScrollViewer",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 8,
+        "y": 142,
+        "w": 299,
+        "h": 481
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 18,
+      "parent_idx": 17,
+      "depth": 5,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "MenuItemsHost",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 24,
+        "y": 144,
+        "w": 279,
+        "h": 475
+      },
+      "child_count": 12
+    },
+    {
+      "idx": 19,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Home",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 144,
+        "w": 279,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 20,
+      "parent_idx": 19,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 152,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 21,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "System",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 184,
+        "w": 279,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 22,
+      "parent_idx": 21,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 192,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 23,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Bluetooth & devices",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 224,
+        "w": 279,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 24,
+      "parent_idx": 23,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 232,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 25,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Network & internet",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 265,
+        "w": 279,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 26,
+      "parent_idx": 25,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 273,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 27,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Personalization",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 305,
+        "w": 279,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 28,
+      "parent_idx": 27,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 313,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 29,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Apps",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 345,
+        "w": 279,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 30,
+      "parent_idx": 29,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 353,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 31,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Accounts",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 385,
+        "w": 279,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 32,
+      "parent_idx": 31,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 393,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 33,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Time & language",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 425,
+        "w": 279,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 34,
+      "parent_idx": 33,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 433,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 35,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Gaming",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 465,
+        "w": 279,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 36,
+      "parent_idx": 35,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 473,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 37,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Accessibility",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 505,
+        "w": 279,
+        "h": 35
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 38,
+      "parent_idx": 37,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 513,
+        "w": 20,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 39,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Privacy & security",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 544,
+        "w": 279,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 40,
+      "parent_idx": 39,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 552,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 41,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Windows Update",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 24,
+        "y": 584,
+        "w": 279,
+        "h": 36
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 42,
+      "parent_idx": 41,
+      "depth": 7,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 34,
+        "y": 592,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 43,
+      "parent_idx": 12,
+      "depth": 4,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "FooterItemsScrollViewer",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 44,
+      "parent_idx": 43,
+      "depth": 5,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "FooterMenuItemsHost",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 45,
+      "parent_idx": 10,
+      "depth": 3,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "PermanentNavigationViewBreadcrumbBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 331,
+        "y": 52,
+        "w": 227,
+        "h": 43
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 46,
+      "parent_idx": 45,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "System",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 331,
+        "y": 52,
+        "w": 133,
+        "h": 43
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 47,
+      "parent_idx": 46,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "System",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 332,
+        "y": 55,
+        "w": 92,
+        "h": 37
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 48,
+      "parent_idx": 45,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Display",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 466,
+        "y": 55,
+        "w": 93,
+        "h": 37
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 49,
+      "parent_idx": 48,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Display",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 466,
+        "y": 55,
+        "w": 93,
+        "h": 37
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 50,
+      "parent_idx": 10,
+      "depth": 3,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 106,
+        "w": 474,
+        "h": 527
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 51,
+      "parent_idx": 50,
+      "depth": 4,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "ItemsControlScrollViewer",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 106,
+        "w": 474,
+        "h": 527
+      },
+      "child_count": 7
+    },
+    {
+      "idx": 52,
+      "parent_idx": 51,
+      "depth": 5,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Brightness & color",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 111,
+        "w": 450,
+        "h": 355
+      },
+      "child_count": 5
+    },
+    {
+      "idx": 53,
+      "parent_idx": 52,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Brightness & color",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 111,
+        "w": 450,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 54,
+      "parent_idx": 52,
+      "depth": 6,
+      "role": "List",
+      "role_norm": "list",
+      "name": "",
+      "automation_id": "SystemSettings_Display_Multimon_Brightness_ListView",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 138,
+        "w": 450,
+        "h": 109
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 55,
+      "parent_idx": 54,
+      "depth": 7,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Brightness, Brightness",
+      "automation_id": "SystemSettings_Display_Multimon_Brightness_SettingsExpander",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 138,
+        "w": 450,
+        "h": 109
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 56,
+      "parent_idx": 55,
+      "depth": 8,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Show more settings",
+      "automation_id": "EntityItemButton",
+      "value": null,
+      "states": [
+        "enabled",
+        "focused"
+      ],
+      "actions": [
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 742,
+        "y": 177,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 57,
+      "parent_idx": 56,
+      "depth": 9,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Brightness",
+      "automation_id": "SystemSettings_Display_Multimon_Brightness_EntityItem",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 334,
+        "y": 139,
+        "w": 403,
+        "h": 107
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 58,
+      "parent_idx": 57,
+      "depth": 10,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Brightness",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 392,
+        "y": 153,
+        "w": 65,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 59,
+      "parent_idx": 57,
+      "depth": 10,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Change brightness for the built-in display",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 392,
+        "y": 172,
+        "w": 225,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 60,
+      "parent_idx": 57,
+      "depth": 10,
+      "role": "Slider",
+      "role_norm": "slider",
+      "name": "Brightness",
+      "automation_id": "SystemSettings_Display_Multimon_Brightness_Slider",
+      "value": "60",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 557,
+        "y": 200,
+        "w": 180,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 61,
+      "parent_idx": 52,
+      "depth": 6,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Night light",
+      "automation_id": "SystemSettings_Display_BlueLight_AutomaticOnScheduleWithTime_ButtonEntityItem",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 251,
+        "w": 450,
+        "h": 71
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 62,
+      "parent_idx": 61,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Night light",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 392,
+        "y": 269,
+        "w": 67,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 63,
+      "parent_idx": 61,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Use warmer colors to help block blue light",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 392,
+        "y": 287,
+        "w": 229,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 64,
+      "parent_idx": 61,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Night light",
+      "automation_id": "SystemSettings_Display_BlueLight_AutomaticOnScheduleWithTime_ToggleSwitch",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "toggle"
+      ],
+      "bounds": {
+        "x": 666,
+        "y": 266,
+        "w": 71,
+        "h": 40
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 65,
+      "parent_idx": 61,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Night light",
+      "automation_id": "EntityItemButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 742,
+        "y": 270,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 66,
+      "parent_idx": 52,
+      "depth": 6,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Color profile",
+      "automation_id": "SystemSettings_Display_ColorProfileSetting_EntityItem",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 324,
+        "w": 450,
+        "h": 69
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 67,
+      "parent_idx": 66,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Color profile",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 392,
+        "y": 341,
+        "w": 77,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 68,
+      "parent_idx": 66,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Determine how colors appear on your screen",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 392,
+        "y": 360,
+        "w": 244,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 69,
+      "parent_idx": 66,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Color profile",
+      "automation_id": "EntityItemButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 742,
+        "y": 343,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 70,
+      "parent_idx": 52,
+      "depth": 6,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "HDR",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 397,
+        "w": 450,
+        "h": 69
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 71,
+      "parent_idx": 70,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "HDR",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 392,
+        "y": 414,
+        "w": 325,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 72,
+      "parent_idx": 70,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "More about HDR ",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 392,
+        "y": 433,
+        "w": 325,
+        "h": 16
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 73,
+      "parent_idx": 72,
+      "depth": 8,
+      "role": "Hyperlink",
+      "role_norm": "link",
+      "name": "More about HDR",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 392,
+        "y": 433,
+        "w": 94,
+        "h": 15
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 74,
+      "parent_idx": 70,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "HDR",
+      "automation_id": "EntityItemButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 742,
+        "y": 415,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 75,
+      "parent_idx": 51,
+      "depth": 5,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Scale & layout",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 498,
+        "w": 450,
+        "h": 135
+      },
+      "child_count": 8
+    },
+    {
+      "idx": 76,
+      "parent_idx": 75,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Scale & layout",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 498,
+        "w": 450,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 77,
+      "parent_idx": 75,
+      "depth": 6,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Scale",
+      "automation_id": "SystemSettings_Display_Scaling_ItemSizeOverride_EntityItem",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 333,
+        "y": 525,
+        "w": 450,
+        "h": 108
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 78,
+      "parent_idx": 77,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Scale",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 392,
+        "y": 540,
+        "w": 32,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 79,
+      "parent_idx": 77,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Change the size of text, apps, and other items",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 392,
+        "y": 559,
+        "w": 345,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 80,
+      "parent_idx": 77,
+      "depth": 7,
+      "role": "ComboBox",
+      "role_norm": "combo_box",
+      "name": "Scale",
+      "automation_id": "SystemSettings_Display_Scaling_ItemSizeOverride_ComboBox",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 388,
+        "y": 583,
+        "w": 195,
+        "h": 39
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 81,
+      "parent_idx": 80,
+      "depth": 8,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "150% (Recommended)",
+      "automation_id": "ContentPresenter",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 404,
+        "y": 593,
+        "w": 137,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 82,
+      "parent_idx": 77,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Scale",
+      "automation_id": "EntityItemButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 742,
+        "y": 563,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 83,
+      "parent_idx": 75,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Display resolution",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 84,
+      "parent_idx": 75,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Adjust the resolution to fit your connected display",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 85,
+      "parent_idx": 75,
+      "depth": 6,
+      "role": "ComboBox",
+      "role_norm": "combo_box",
+      "name": "Display resolution",
+      "automation_id": "SystemSettings_Display_Resolution_ComboBox",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 86,
+      "parent_idx": 85,
+      "depth": 7,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "1920 × 1080 (Recommended)",
+      "automation_id": "ContentPresenter",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 87,
+      "parent_idx": 75,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Display orientation",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 88,
+      "parent_idx": 75,
+      "depth": 6,
+      "role": "ComboBox",
+      "role_norm": "combo_box",
+      "name": "Display orientation",
+      "automation_id": "SystemSettings_Display_Orientation_ComboBox",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 89,
+      "parent_idx": 88,
+      "depth": 7,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Landscape",
+      "automation_id": "ContentPresenter",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 90,
+      "parent_idx": 75,
+      "depth": 6,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Multiple displays",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 91,
+      "parent_idx": 90,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Multiple displays",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 92,
+      "parent_idx": 90,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Choose the presentation mode for your displays",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 93,
+      "parent_idx": 90,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Show more settings",
+      "automation_id": "EntityItemButton",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 94,
+      "parent_idx": 51,
+      "depth": 5,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Related settings",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 5
+    },
+    {
+      "idx": 95,
+      "parent_idx": 94,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Related settings",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 96,
+      "parent_idx": 94,
+      "depth": 6,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Advanced display",
+      "automation_id": "SystemSettings_Display_AdvancedDisplaySettings_ButtonEntityItem",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 97,
+      "parent_idx": 96,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Advanced display",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 98,
+      "parent_idx": 96,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Display information, refresh rate",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 99,
+      "parent_idx": 96,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Advanced display",
+      "automation_id": "EntityItemButton",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 100,
+      "parent_idx": 94,
+      "depth": 6,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Graphics",
+      "automation_id": "SettingsPageGpuPreferenceView2_ButtonEntityItem",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 101,
+      "parent_idx": 100,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Graphics",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 102,
+      "parent_idx": 100,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Graphics",
+      "automation_id": "EntityItemButton",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 103,
+      "parent_idx": 94,
+      "depth": 6,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Screen tint",
+      "automation_id": "SystemSettings_Display_ScreenTint_ButtonEntityItem",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 104,
+      "parent_idx": 103,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Screen tint",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 105,
+      "parent_idx": 103,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Add a subtle color overlay to make your screen more comfortable to view",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 106,
+      "parent_idx": 103,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Screen tint",
+      "automation_id": "EntityItemButton",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 107,
+      "parent_idx": 94,
+      "depth": 6,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Position of on-screen indicators",
+      "automation_id": "SystemSettings_Display_HardwareConfirmatorsReposition_ButtonEntityItem",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 108,
+      "parent_idx": 107,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Position of on-screen indicators",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 109,
+      "parent_idx": 107,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Volume, brightness and other controls will appear in this location",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 110,
+      "parent_idx": 107,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Position of on-screen indicators",
+      "automation_id": "EntityItemButton",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 111,
+      "parent_idx": 51,
+      "depth": 5,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Related support",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 112,
+      "parent_idx": 111,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Related support",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 113,
+      "parent_idx": 111,
+      "depth": 6,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Help with Display",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 6
+    },
+    {
+      "idx": 114,
+      "parent_idx": 113,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Help with Display",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 115,
+      "parent_idx": 113,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Show more settings",
+      "automation_id": "EntityItemButton",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 116,
+      "parent_idx": 113,
+      "depth": 7,
+      "role": "Hyperlink",
+      "role_norm": "link",
+      "name": "Adjusting display brightness settings easily",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 117,
+      "parent_idx": 116,
+      "depth": 8,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Adjusting display brightness settings easily",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 118,
+      "parent_idx": 113,
+      "depth": 7,
+      "role": "Hyperlink",
+      "role_norm": "link",
+      "name": "Syncing refresh rates for smooth playback",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 119,
+      "parent_idx": 118,
+      "depth": 8,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Syncing refresh rates for smooth playback",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 120,
+      "parent_idx": 113,
+      "depth": 7,
+      "role": "Hyperlink",
+      "role_norm": "link",
+      "name": "Setting up dual monitors easily",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 121,
+      "parent_idx": 120,
+      "depth": 8,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Setting up dual monitors easily",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 122,
+      "parent_idx": 113,
+      "depth": 7,
+      "role": "Hyperlink",
+      "role_norm": "link",
+      "name": "Setting up multiple monitors",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 123,
+      "parent_idx": 122,
+      "depth": 8,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Setting up multiple monitors",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 124,
+      "parent_idx": 51,
+      "depth": 5,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Get help",
+      "automation_id": "BonusBarEntityContactSupportGroup",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 125,
+      "parent_idx": 124,
+      "depth": 6,
+      "role": "Hyperlink",
+      "role_norm": "link",
+      "name": "Get help",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 126,
+      "parent_idx": 125,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Get help",
+      "automation_id": "BonusBarContactSupportLink",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 127,
+      "parent_idx": 51,
+      "depth": 5,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Give feedback",
+      "automation_id": "BonusBarEntityGiveFeedbackGroup",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 128,
+      "parent_idx": 127,
+      "depth": 6,
+      "role": "Hyperlink",
+      "role_norm": "link",
+      "name": "Give feedback",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 129,
+      "parent_idx": 128,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Give feedback",
+      "automation_id": "BonusBarWindowsInsiderLink",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 130,
+      "parent_idx": 51,
+      "depth": 5,
+      "role": "ScrollBar",
+      "role_norm": "scroll",
+      "name": "Vertical",
+      "automation_id": "VerticalScrollBar",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -79,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 131,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 33,
+        "w": 800,
+        "h": 600
+      },
+      "child_count": 0
+    }
+  ]
+}

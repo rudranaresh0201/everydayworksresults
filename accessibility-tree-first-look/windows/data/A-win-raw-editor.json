@@ -1,0 +1,1512 @@
+{
+  "snapshot_id": "A-win-raw-editor-01",
+  "window": {
+    "process": "Notepad.exe",
+    "title": "editor-lines.txt - Notepad",
+    "pid": 6696,
+    "toolkit": "Win32",
+    "active": true
+  },
+  "node_count": 68,
+  "max_depth": 7,
+  "walk_ms": 81.61659999999999,
+  "calls": 957,
+  "failed_calls": 0,
+  "nodes": [
+    {
+      "idx": 0,
+      "parent_idx": null,
+      "depth": 0,
+      "role": "Window",
+      "role_norm": "window",
+      "name": "editor-lines.txt - Notepad",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 485
+      },
+      "child_count": 5
+    },
+    {
+      "idx": 1,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 6,
+        "y": 74,
+        "w": 948,
+        "h": 372
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 2,
+      "parent_idx": 1,
+      "depth": 2,
+      "role": "Document",
+      "role_norm": "document",
+      "name": "Text editor",
+      "automation_id": null,
+      "value": "First line of the test document.\rSecond line, a little longer than the first.\rThird and last line.\r",
+      "states": [
+        "enabled",
+        "focused"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 6,
+        "y": 74,
+        "w": 948,
+        "h": 372
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 3,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 46,
+        "y": 9,
+        "w": 287,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 4,
+      "parent_idx": 3,
+      "depth": 2,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "focused"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 46,
+        "y": 9,
+        "w": 287,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 5,
+      "parent_idx": 4,
+      "depth": 3,
+      "role": "Tab",
+      "role_norm": "tab_list",
+      "name": "",
+      "automation_id": "Tabs",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 46,
+        "y": 9,
+        "w": 287,
+        "h": 32
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 6,
+      "parent_idx": 5,
+      "depth": 4,
+      "role": "List",
+      "role_norm": "list",
+      "name": "",
+      "automation_id": "TabListView",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 48,
+        "y": 9,
+        "w": 248,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 7,
+      "parent_idx": 6,
+      "depth": 5,
+      "role": "TabItem",
+      "role_norm": "tab",
+      "name": "editor-lines.txt. Unmodified.",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 50,
+        "y": 9,
+        "w": 246,
+        "h": 32
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 8,
+      "parent_idx": 7,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "editor-lines.txt",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 62,
+        "y": 17,
+        "w": 83,
+        "h": 15
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 9,
+      "parent_idx": 7,
+      "depth": 6,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Close Tab",
+      "automation_id": "CloseButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 255,
+        "y": 13,
+        "w": 32,
+        "h": 24
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 10,
+      "parent_idx": 9,
+      "depth": 7,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 265,
+        "y": 19,
+        "w": 12,
+        "h": 12
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 11,
+      "parent_idx": 5,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Add New Tab",
+      "automation_id": "AddButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 299,
+        "y": 15,
+        "w": 32,
+        "h": 24
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 12,
+      "parent_idx": 11,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 309,
+        "y": 21,
+        "w": 12,
+        "h": 12
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 13,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 6,
+        "y": 41,
+        "w": 948,
+        "h": 33
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 14,
+      "parent_idx": 13,
+      "depth": 2,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "focused"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 6,
+        "y": 41,
+        "w": 948,
+        "h": 33
+      },
+      "child_count": 17
+    },
+    {
+      "idx": 15,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "MenuBar",
+      "role_norm": "menu_bar",
+      "name": "",
+      "automation_id": "MenuBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 6,
+        "y": 41,
+        "w": 159,
+        "h": 32
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 16,
+      "parent_idx": 15,
+      "depth": 4,
+      "role": "MenuItem",
+      "role_norm": "menu_item",
+      "name": "File",
+      "automation_id": "File",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 10,
+        "y": 41,
+        "w": 41,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 17,
+      "parent_idx": 16,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "File",
+      "automation_id": "ContentButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 10,
+        "y": 41,
+        "w": 41,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 18,
+      "parent_idx": 17,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "File",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 20,
+        "y": 48,
+        "w": 21,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 19,
+      "parent_idx": 15,
+      "depth": 4,
+      "role": "MenuItem",
+      "role_norm": "menu_item",
+      "name": "Edit",
+      "automation_id": "Edit",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 41,
+        "w": 44,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 20,
+      "parent_idx": 19,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Edit",
+      "automation_id": "ContentButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 41,
+        "w": 44,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 21,
+      "parent_idx": 20,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Edit",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 69,
+        "y": 48,
+        "w": 24,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 22,
+      "parent_idx": 15,
+      "depth": 4,
+      "role": "MenuItem",
+      "role_norm": "menu_item",
+      "name": "View",
+      "automation_id": "View",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 111,
+        "y": 41,
+        "w": 50,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 23,
+      "parent_idx": 22,
+      "depth": 5,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "View",
+      "automation_id": "ContentButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 111,
+        "y": 41,
+        "w": 50,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 24,
+      "parent_idx": 23,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "View",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 121,
+        "y": 48,
+        "w": 30,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 25,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Headings",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 316,
+        "y": 41,
+        "w": 56,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 26,
+      "parent_idx": 25,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 326,
+        "y": 50,
+        "w": 14,
+        "h": 14
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 27,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Lists",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 372,
+        "y": 41,
+        "w": 56,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 28,
+      "parent_idx": 27,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 383,
+        "y": 50,
+        "w": 14,
+        "h": 14
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 29,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Bold (Ctrl+B)",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "toggle"
+      ],
+      "bounds": {
+        "x": 428,
+        "y": 41,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 30,
+      "parent_idx": 29,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 437,
+        "y": 50,
+        "w": 14,
+        "h": 14
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 31,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Italic (Ctrl+I)",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "toggle"
+      ],
+      "bounds": {
+        "x": 460,
+        "y": 41,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 32,
+      "parent_idx": 31,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 469,
+        "y": 50,
+        "w": 14,
+        "h": 14
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 33,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Strikethrough (Ctrl+Shift+X)",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "toggle"
+      ],
+      "bounds": {
+        "x": 492,
+        "y": 41,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 34,
+      "parent_idx": 33,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 501,
+        "y": 50,
+        "w": 14,
+        "h": 14
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 35,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Link (Ctrl+K)",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "toggle"
+      ],
+      "bounds": {
+        "x": 524,
+        "y": 41,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 36,
+      "parent_idx": 35,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 533,
+        "y": 50,
+        "w": 14,
+        "h": 14
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 37,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Table",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 556,
+        "y": 41,
+        "w": 56,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 38,
+      "parent_idx": 37,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 567,
+        "y": 50,
+        "w": 14,
+        "h": 14
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 39,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Clear formatting (Ctrl+Space)",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "toggle"
+      ],
+      "bounds": {
+        "x": 612,
+        "y": 41,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 40,
+      "parent_idx": 39,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 621,
+        "y": 50,
+        "w": 14,
+        "h": 14
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 41,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Writing tools",
+      "automation_id": "RewriteDropDownButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 788,
+        "y": 41,
+        "w": 56,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 42,
+      "parent_idx": 41,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 799,
+        "y": 50,
+        "w": 14,
+        "h": 14
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 43,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "What's new",
+      "automation_id": "FREButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 848,
+        "y": 42,
+        "w": 30,
+        "h": 30
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 44,
+      "parent_idx": 43,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 856,
+        "y": 50,
+        "w": 14,
+        "h": 14
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 45,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "User avatar",
+      "automation_id": "AvatarButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 882,
+        "y": 41,
+        "w": 30,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 46,
+      "parent_idx": 45,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Person",
+      "automation_id": "Avatar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 887,
+        "y": 47,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 47,
+      "parent_idx": 46,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "",
+      "automation_id": "InitialsTextBlock",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 892,
+        "y": 52,
+        "w": 9,
+        "h": 9
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 48,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "ProgressBar",
+      "role_norm": "progress_bar",
+      "name": "",
+      "automation_id": "LoadingRing",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 887,
+        "y": 47,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 49,
+      "parent_idx": 48,
+      "depth": 4,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": "LottiePlayer",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 887,
+        "y": 47,
+        "w": 20,
+        "h": 20
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 50,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Settings",
+      "automation_id": "SettingsButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 916,
+        "y": 41,
+        "w": 30,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 51,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Window",
+      "role_norm": "window",
+      "name": "",
+      "automation_id": "PrivacyTeachingTip",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -51,
+        "y": -51,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 52,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "PsDownloadDetailTeachingTip",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -51,
+        "y": -51,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 53,
+      "parent_idx": 14,
+      "depth": 3,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "Local AI model must complete downloading to use this feature while signed out.",
+      "automation_id": "PsDownloadLightTeachingTip",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -51,
+        "y": -51,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 54,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [],
+      "actions": [],
+      "bounds": {
+        "x": 6,
+        "y": 446,
+        "w": 948,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 55,
+      "parent_idx": 54,
+      "depth": 2,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "focused"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 6,
+        "y": 446,
+        "w": 948,
+        "h": 32
+      },
+      "child_count": 6
+    },
+    {
+      "idx": 56,
+      "parent_idx": 55,
+      "depth": 3,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Line 1,\nColumn 1",
+      "automation_id": "ContentTextBlock",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 22,
+        "y": 454,
+        "w": 59,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 57,
+      "parent_idx": 55,
+      "depth": 3,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "99 characters",
+      "automation_id": "ContentTextBlock",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 111,
+        "y": 454,
+        "w": 72,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 58,
+      "parent_idx": 55,
+      "depth": 3,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Plain text",
+      "automation_id": "ContentTextBlock",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 313,
+        "y": 446,
+        "w": 62,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 59,
+      "parent_idx": 55,
+      "depth": 3,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Zoom",
+      "automation_id": "ContentTextBlock",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 583,
+        "y": 454,
+        "w": 31,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 60,
+      "parent_idx": 55,
+      "depth": 3,
+      "role": "Text",
+      "role_norm": "label",
+      "name": " Unix (LF)",
+      "automation_id": "ContentTextBlock",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 651,
+        "y": 454,
+        "w": 50,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 61,
+      "parent_idx": 55,
+      "depth": 3,
+      "role": "Text",
+      "role_norm": "label",
+      "name": " UTF-8",
+      "automation_id": "ContentTextBlock",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 819,
+        "y": 454,
+        "w": 36,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 62,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "TitleBar",
+      "role_norm": "heading",
+      "name": "",
+      "automation_id": null,
+      "value": "editor-lines.txt - Notepad",
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": -51,
+        "y": -51,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 63,
+      "parent_idx": 62,
+      "depth": 2,
+      "role": "MenuBar",
+      "role_norm": "menu_bar",
+      "name": "System",
+      "automation_id": "MenuBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 7,
+        "w": 22,
+        "h": 22
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 64,
+      "parent_idx": 63,
+      "depth": 3,
+      "role": "MenuItem",
+      "role_norm": "menu_item",
+      "name": "System",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 7,
+        "y": 7,
+        "w": 22,
+        "h": 22
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 65,
+      "parent_idx": 62,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Minimize",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 813,
+        "y": 0,
+        "w": 47,
+        "h": 29
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 66,
+      "parent_idx": 62,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Maximize",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 860,
+        "y": 0,
+        "w": 47,
+        "h": 29
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 67,
+      "parent_idx": 62,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Close",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 907,
+        "y": 0,
+        "w": 47,
+        "h": 29
+      },
+      "child_count": 0
+    }
+  ]
+}

@@ -1,0 +1,4144 @@
+{
+  "snapshot_id": "A-win-cachetree-files-10",
+  "window": {
+    "process": "explorer.exe",
+    "title": "Documents - File Explorer",
+    "pid": 22060,
+    "toolkit": "Win32",
+    "active": true
+  },
+  "node_count": 184,
+  "max_depth": 7,
+  "walk_ms": 91.4832,
+  "calls": 1,
+  "failed_calls": 0,
+  "nodes": [
+    {
+      "idx": 0,
+      "parent_idx": null,
+      "depth": 0,
+      "role": "Window",
+      "role_norm": "window",
+      "name": "Documents - File Explorer",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "w": 800,
+        "h": 600
+      },
+      "child_count": 5
+    },
+    {
+      "idx": 1,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "ToolTip",
+      "role_norm": "tooltip",
+      "name": "Type: Text Document\nSize: 19 bytes\nDate modified: ‎10/‎24/‎2026 ‏‎12:40 PM",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 294,
+        "y": 422,
+        "w": 207,
+        "h": 53
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 2,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 294,
+        "y": 0,
+        "w": 498,
+        "h": 34
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 3,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "Documents",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 136,
+        "w": 785,
+        "h": 457
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 4,
+      "parent_idx": 3,
+      "depth": 2,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 136,
+        "w": 785,
+        "h": 457
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 5,
+      "parent_idx": 4,
+      "depth": 3,
+      "role": "StatusBar",
+      "role_norm": "status_bar",
+      "name": "Status bar",
+      "automation_id": "StatusBarModuleInner",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 566,
+        "w": 785,
+        "h": 26
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 6,
+      "parent_idx": 5,
+      "depth": 4,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "Property Field",
+      "automation_id": "System.StatusBarViewItemCount",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 14,
+        "y": 566,
+        "w": 60,
+        "h": 26
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 7,
+      "parent_idx": 6,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "15 items",
+      "automation_id": "PropertyValue",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 20,
+        "y": 566,
+        "w": 49,
+        "h": 26
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 8,
+      "parent_idx": 5,
+      "depth": 4,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "View Modes",
+      "automation_id": "ViewButtonsGroup",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 736,
+        "y": 566,
+        "w": 52,
+        "h": 26
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 9,
+      "parent_idx": 8,
+      "depth": 5,
+      "role": "RadioButton",
+      "role_norm": "radio_button",
+      "name": "Details",
+      "automation_id": "ViewMode_Details",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 736,
+        "y": 566,
+        "w": 26,
+        "h": 26
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 10,
+      "parent_idx": 8,
+      "depth": 5,
+      "role": "RadioButton",
+      "role_norm": "radio_button",
+      "name": "Large Icons",
+      "automation_id": "ViewMode_LargeIcons",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 762,
+        "y": 566,
+        "w": 26,
+        "h": 26
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 11,
+      "parent_idx": 4,
+      "depth": 3,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "Control Host",
+      "automation_id": "ProperTreeHost",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 9,
+        "y": 136,
+        "w": 154,
+        "h": 431
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 12,
+      "parent_idx": 11,
+      "depth": 4,
+      "role": "Tree",
+      "role_norm": "tree",
+      "name": "Navigation Pane",
+      "automation_id": "100",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 9,
+        "y": 136,
+        "w": 154,
+        "h": 431
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 13,
+      "parent_idx": 12,
+      "depth": 5,
+      "role": "ScrollBar",
+      "role_norm": "scroll",
+      "name": "Vertical",
+      "automation_id": "NonClientVerticalScrollBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 146,
+        "y": 136,
+        "w": 11,
+        "h": 431
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 14,
+      "parent_idx": 13,
+      "depth": 6,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Line up",
+      "automation_id": "UpButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 146,
+        "y": 136,
+        "w": 11,
+        "h": 17
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 15,
+      "parent_idx": 13,
+      "depth": 6,
+      "role": "Thumb",
+      "role_norm": "scroll",
+      "name": "Position",
+      "automation_id": "ScrollbarThumb",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 146,
+        "y": 153,
+        "w": 11,
+        "h": 525
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 16,
+      "parent_idx": 13,
+      "depth": 6,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Page down",
+      "automation_id": "DownPageButton",
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": -247,
+        "y": -43,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 17,
+      "parent_idx": 13,
+      "depth": 6,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Line down",
+      "automation_id": "DownButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 146,
+        "y": 550,
+        "w": 11,
+        "h": 17
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 18,
+      "parent_idx": 12,
+      "depth": 5,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "Desktop",
+      "automation_id": null,
+      "value": "Desktop",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": -247,
+        "y": -43,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 12
+    },
+    {
+      "idx": 19,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "Home",
+      "automation_id": null,
+      "value": "Home",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 142,
+        "w": 35,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 20,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "Gallery",
+      "automation_id": null,
+      "value": "Gallery",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 174,
+        "w": 38,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 21,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "OneDrive",
+      "automation_id": null,
+      "value": "OneDrive",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 206,
+        "w": 52,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 22,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "Start of Quick Access - Desktop (pinned)",
+      "automation_id": null,
+      "value": "Start of Quick Access - Desktop (pinned)",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 270,
+        "w": 47,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 23,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "Downloads (pinned)",
+      "automation_id": null,
+      "value": "Downloads (pinned)",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 302,
+        "w": 63,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 24,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "Documents (pinned)",
+      "automation_id": null,
+      "value": "Documents (pinned)",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 334,
+        "w": 63,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 25,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "Pictures (pinned)",
+      "automation_id": null,
+      "value": "Pictures (pinned)",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 366,
+        "w": 43,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 26,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "Music (pinned)",
+      "automation_id": null,
+      "value": "Music (pinned)",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 398,
+        "w": 33,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 27,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "End of Quick Access - Videos (pinned)",
+      "automation_id": null,
+      "value": "End of Quick Access - Videos (pinned)",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 430,
+        "w": 39,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 28,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "This PC",
+      "automation_id": null,
+      "value": "This PC",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 494,
+        "w": 41,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 29,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "Network",
+      "automation_id": null,
+      "value": "Network",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 526,
+        "w": 47,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 30,
+      "parent_idx": 18,
+      "depth": 6,
+      "role": "TreeItem",
+      "role_norm": "tree_item",
+      "name": "Linux",
+      "automation_id": null,
+      "value": "Linux",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "expand_collapse",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 59,
+        "y": 558,
+        "w": 29,
+        "h": 9
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 31,
+      "parent_idx": 4,
+      "depth": 3,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "Shell Folder View",
+      "automation_id": "listview",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 167,
+        "y": 136,
+        "w": 625,
+        "h": 431
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 32,
+      "parent_idx": 31,
+      "depth": 4,
+      "role": "List",
+      "role_norm": "list",
+      "name": "Items View",
+      "automation_id": null,
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 167,
+        "y": 136,
+        "w": 625,
+        "h": 431
+      },
+      "child_count": 17
+    },
+    {
+      "idx": 33,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ScrollBar",
+      "role_norm": "scroll",
+      "name": "Horizontal",
+      "automation_id": "HorizontalScrollBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 167,
+        "y": 549,
+        "w": 608,
+        "h": 17
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 34,
+      "parent_idx": 33,
+      "depth": 6,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Column left",
+      "automation_id": "UpButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 167,
+        "y": 549,
+        "w": 17,
+        "h": 17
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 35,
+      "parent_idx": 33,
+      "depth": 6,
+      "role": "Thumb",
+      "role_norm": "scroll",
+      "name": "Position",
+      "automation_id": "ScrollbarThumb",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 184,
+        "y": 549,
+        "w": 495,
+        "h": 17
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 36,
+      "parent_idx": 33,
+      "depth": 6,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Page right",
+      "automation_id": "DownPageButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 680,
+        "y": 549,
+        "w": 78,
+        "h": 17
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 37,
+      "parent_idx": 33,
+      "depth": 6,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Column right",
+      "automation_id": "DownButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 758,
+        "y": 549,
+        "w": 17,
+        "h": 17
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 38,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ScrollBar",
+      "role_norm": "scroll",
+      "name": "Vertical",
+      "automation_id": "VerticalScrollBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 775,
+        "y": 136,
+        "w": 17,
+        "h": 413
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 39,
+      "parent_idx": 38,
+      "depth": 6,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Line up",
+      "automation_id": "UpButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 775,
+        "y": 136,
+        "w": 17,
+        "h": 17
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 40,
+      "parent_idx": 38,
+      "depth": 6,
+      "role": "Thumb",
+      "role_norm": "scroll",
+      "name": "Position",
+      "automation_id": "ScrollbarThumb",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 775,
+        "y": 153,
+        "w": 17,
+        "h": 336
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 41,
+      "parent_idx": 38,
+      "depth": 6,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Page down",
+      "automation_id": "DownPageButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 775,
+        "y": 489,
+        "w": 17,
+        "h": 43
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 42,
+      "parent_idx": 38,
+      "depth": 6,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Line down",
+      "automation_id": "DownButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 775,
+        "y": 532,
+        "w": 17,
+        "h": 17
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 43,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "Header",
+      "role_norm": "header",
+      "name": "Header",
+      "automation_id": null,
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 167,
+        "y": 136,
+        "w": 703,
+        "h": 27
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 44,
+      "parent_idx": 43,
+      "depth": 6,
+      "role": "SplitButton",
+      "role_norm": "button",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 167,
+        "y": 136,
+        "w": 306,
+        "h": 27
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 45,
+      "parent_idx": 44,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Filter dropdown",
+      "automation_id": "DropDown",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 456,
+        "y": 136,
+        "w": 15,
+        "h": 27
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 46,
+      "parent_idx": 43,
+      "depth": 6,
+      "role": "SplitButton",
+      "role_norm": "button",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 473,
+        "y": 136,
+        "w": 162,
+        "h": 27
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 47,
+      "parent_idx": 46,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Filter dropdown",
+      "automation_id": "DropDown",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 618,
+        "y": 136,
+        "w": 15,
+        "h": 27
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 48,
+      "parent_idx": 43,
+      "depth": 6,
+      "role": "SplitButton",
+      "role_norm": "button",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 635,
+        "y": 136,
+        "w": 135,
+        "h": 27
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 49,
+      "parent_idx": 48,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Filter dropdown",
+      "automation_id": "DropDown",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 754,
+        "y": 136,
+        "w": 15,
+        "h": 27
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 50,
+      "parent_idx": 43,
+      "depth": 6,
+      "role": "SplitButton",
+      "role_norm": "button",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 770,
+        "y": 136,
+        "w": 90,
+        "h": 27
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 51,
+      "parent_idx": 50,
+      "depth": 7,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Filter dropdown",
+      "automation_id": "DropDown",
+      "value": "",
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 844,
+        "y": 136,
+        "w": 15,
+        "h": 27
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 52,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Invoices",
+      "automation_id": "0",
+      "value": "Invoices",
+      "states": [
+        "enabled",
+        "focused"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 169,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 53,
+      "parent_idx": 52,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "Invoices",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 172,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 54,
+      "parent_idx": 52,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎1:05 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 172,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 55,
+      "parent_idx": 52,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "File folder",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 172,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 56,
+      "parent_idx": 52,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 172,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 57,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Photos",
+      "automation_id": "1",
+      "value": "Photos",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 198,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 58,
+      "parent_idx": 57,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "Photos",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 201,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 59,
+      "parent_idx": 57,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎1:05 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 201,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 60,
+      "parent_idx": 57,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "File folder",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 201,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 61,
+      "parent_idx": 57,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 201,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 62,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "Projects",
+      "automation_id": "2",
+      "value": "Projects",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 226,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 63,
+      "parent_idx": 62,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "Projects",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 230,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 64,
+      "parent_idx": 62,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎1:05 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 230,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 65,
+      "parent_idx": 62,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "File folder",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 230,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 66,
+      "parent_idx": 62,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 230,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 67,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "report-01",
+      "automation_id": "3",
+      "value": "report-01",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 255,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 68,
+      "parent_idx": 67,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "report-01",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 258,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 69,
+      "parent_idx": 67,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎12:40 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 258,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 70,
+      "parent_idx": 67,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "Text Document",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 258,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 71,
+      "parent_idx": 67,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "1 KB",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 258,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 72,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "report-02",
+      "automation_id": "4",
+      "value": "report-02",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 284,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 73,
+      "parent_idx": 72,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "report-02",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 287,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 74,
+      "parent_idx": 72,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎12:40 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 287,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 75,
+      "parent_idx": 72,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "Text Document",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 287,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 76,
+      "parent_idx": 72,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "1 KB",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 287,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 77,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "report-03",
+      "automation_id": "5",
+      "value": "report-03",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 312,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 78,
+      "parent_idx": 77,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "report-03",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 316,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 79,
+      "parent_idx": 77,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎12:40 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 316,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 80,
+      "parent_idx": 77,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "Text Document",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 316,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 81,
+      "parent_idx": 77,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "1 KB",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 316,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 82,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "report-04",
+      "automation_id": "6",
+      "value": "report-04",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 341,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 83,
+      "parent_idx": 82,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "report-04",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 344,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 84,
+      "parent_idx": 82,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎12:40 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 344,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 85,
+      "parent_idx": 82,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "Text Document",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 344,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 86,
+      "parent_idx": 82,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "1 KB",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 344,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 87,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "report-05",
+      "automation_id": "7",
+      "value": "report-05",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 370,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 88,
+      "parent_idx": 87,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "report-05",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 373,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 89,
+      "parent_idx": 87,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎12:40 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 373,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 90,
+      "parent_idx": 87,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "Text Document",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 373,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 91,
+      "parent_idx": 87,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "1 KB",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 373,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 92,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "report-06",
+      "automation_id": "8",
+      "value": "report-06",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 398,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 93,
+      "parent_idx": 92,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "report-06",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 402,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 94,
+      "parent_idx": 92,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎12:40 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 402,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 95,
+      "parent_idx": 92,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "Text Document",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 402,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 96,
+      "parent_idx": 92,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "1 KB",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 402,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 97,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "report-07",
+      "automation_id": "9",
+      "value": "report-07",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 427,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 98,
+      "parent_idx": 97,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "report-07",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 430,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 99,
+      "parent_idx": 97,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎12:40 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 430,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 100,
+      "parent_idx": 97,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "Text Document",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 430,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 101,
+      "parent_idx": 97,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "1 KB",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 430,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 102,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "report-08",
+      "automation_id": "10",
+      "value": "report-08",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 456,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 103,
+      "parent_idx": 102,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "report-08",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 459,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 104,
+      "parent_idx": 102,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎12:40 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 459,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 105,
+      "parent_idx": 102,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "Text Document",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 459,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 106,
+      "parent_idx": 102,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "1 KB",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 459,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 107,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "report-09",
+      "automation_id": "11",
+      "value": "report-09",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 484,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 108,
+      "parent_idx": 107,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "report-09",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 488,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 109,
+      "parent_idx": 107,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎12:40 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 488,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 110,
+      "parent_idx": 107,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "Text Document",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 488,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 111,
+      "parent_idx": 107,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "1 KB",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 488,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 112,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "report-10",
+      "automation_id": "12",
+      "value": "report-10",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 513,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 113,
+      "parent_idx": 112,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "report-10",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 516,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 114,
+      "parent_idx": 112,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎12:40 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 516,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 115,
+      "parent_idx": 112,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "Text Document",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 516,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 116,
+      "parent_idx": 112,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "1 KB",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 516,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 117,
+      "parent_idx": 32,
+      "depth": 5,
+      "role": "ListItem",
+      "role_norm": "list_item",
+      "name": "report-11",
+      "automation_id": "13",
+      "value": "report-11",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "select",
+        "set_value"
+      ],
+      "bounds": {
+        "x": 181,
+        "y": 542,
+        "w": 675,
+        "h": 25
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 118,
+      "parent_idx": 117,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Name",
+      "automation_id": "System.ItemNameDisplay",
+      "value": "report-11",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 203,
+        "y": 545,
+        "w": 270,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 119,
+      "parent_idx": 117,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Date modified",
+      "automation_id": "System.DateModified",
+      "value": "‎10/‎24/‎2026 ‏‎12:40 PM",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 473,
+        "y": 545,
+        "w": 162,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 120,
+      "parent_idx": 117,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Type",
+      "automation_id": "System.ItemTypeText",
+      "value": "Text Document",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 635,
+        "y": 545,
+        "w": 135,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 121,
+      "parent_idx": 117,
+      "depth": 6,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Size",
+      "automation_id": "System.Size",
+      "value": "1 KB",
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 770,
+        "y": 545,
+        "w": 90,
+        "h": 19
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 122,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 2,
+        "w": 785,
+        "h": 134
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 123,
+      "parent_idx": 122,
+      "depth": 2,
+      "role": "Pane",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "focused"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 2,
+        "w": 785,
+        "h": 134
+      },
+      "child_count": 8
+    },
+    {
+      "idx": 124,
+      "parent_idx": 123,
+      "depth": 3,
+      "role": "Tab",
+      "role_norm": "tab_list",
+      "name": "",
+      "automation_id": "TabView",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 2,
+        "w": 785,
+        "h": 38
+      },
+      "child_count": 2
+    },
+    {
+      "idx": 125,
+      "parent_idx": 124,
+      "depth": 4,
+      "role": "List",
+      "role_norm": "list",
+      "name": "",
+      "automation_id": "TabListView",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 9,
+        "y": 2,
+        "w": 250,
+        "h": 38
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 126,
+      "parent_idx": 125,
+      "depth": 5,
+      "role": "TabItem",
+      "role_norm": "tab",
+      "name": "Documents",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "select"
+      ],
+      "bounds": {
+        "x": 11,
+        "y": 8,
+        "w": 248,
+        "h": 32
+      },
+      "child_count": 3
+    },
+    {
+      "idx": 127,
+      "parent_idx": 126,
+      "depth": 6,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 23,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 128,
+      "parent_idx": 126,
+      "depth": 6,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Documents",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 49,
+        "y": 16,
+        "w": 63,
+        "h": 15
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 129,
+      "parent_idx": 126,
+      "depth": 6,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Close Tab",
+      "automation_id": "CloseButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 219,
+        "y": 12,
+        "w": 32,
+        "h": 24
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 130,
+      "parent_idx": 124,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Add New Tab",
+      "automation_id": "AddButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 262,
+        "y": 12,
+        "w": 32,
+        "h": 24
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 131,
+      "parent_idx": 123,
+      "depth": 3,
+      "role": "AppBar",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "NavigationCommands",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "toggle",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 10,
+        "y": 40,
+        "w": 198,
+        "h": 47
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 132,
+      "parent_idx": 131,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Back",
+      "automation_id": "backButton",
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 18,
+        "y": 48,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 133,
+      "parent_idx": 131,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Forward",
+      "automation_id": "forwardButton",
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 66,
+        "y": 48,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 134,
+      "parent_idx": 131,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Up to \"habit-test\" (Alt + Up Arrow)",
+      "automation_id": "upButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 114,
+        "y": 48,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 135,
+      "parent_idx": 131,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Refresh \"Documents\" (F5)",
+      "automation_id": "refreshButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 162,
+        "y": 48,
+        "w": 32,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 136,
+      "parent_idx": 123,
+      "depth": 3,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "PART_AutoSuggestBox",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 208,
+        "y": 48,
+        "w": 407,
+        "h": 32
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 137,
+      "parent_idx": 136,
+      "depth": 4,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": "Address Bar",
+      "automation_id": "TextBox",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 208,
+        "y": 48,
+        "w": 407,
+        "h": 32
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 138,
+      "parent_idx": 123,
+      "depth": 3,
+      "role": "SplitButton",
+      "role_norm": "button",
+      "name": "This PC",
+      "automation_id": "FirstCrumbStackPanel",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 212,
+        "y": 52,
+        "w": 145,
+        "h": 24
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 139,
+      "parent_idx": 138,
+      "depth": 4,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Start backup",
+      "automation_id": "CloudProviderText",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 244,
+        "y": 54,
+        "w": 77,
+        "h": 18
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 140,
+      "parent_idx": 123,
+      "depth": 3,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "PART_BreadcrumbBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 356,
+        "y": 52,
+        "w": 231,
+        "h": 24
+      },
+      "child_count": 6
+    },
+    {
+      "idx": 141,
+      "parent_idx": 140,
+      "depth": 4,
+      "role": "SplitButton",
+      "role_norm": "button",
+      "name": "More",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 356,
+        "y": 52,
+        "w": 31,
+        "h": 24
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 142,
+      "parent_idx": 140,
+      "depth": 4,
+      "role": "SplitButton",
+      "role_norm": "button",
+      "name": "This PC",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": -247,
+        "y": -43,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 143,
+      "parent_idx": 142,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "This PC",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -247,
+        "y": -43,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 144,
+      "parent_idx": 140,
+      "depth": 4,
+      "role": "SplitButton",
+      "role_norm": "button",
+      "name": "Local Disk (C:)",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": -247,
+        "y": -43,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 145,
+      "parent_idx": 144,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Local Disk (C:)",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -247,
+        "y": -43,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 146,
+      "parent_idx": 140,
+      "depth": 4,
+      "role": "SplitButton",
+      "role_norm": "button",
+      "name": "Users",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": -247,
+        "y": -43,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 147,
+      "parent_idx": 146,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Users",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -247,
+        "y": -43,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 148,
+      "parent_idx": 140,
+      "depth": 4,
+      "role": "SplitButton",
+      "role_norm": "button",
+      "name": "habit-test",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": -247,
+        "y": -43,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 149,
+      "parent_idx": 148,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "habit-test",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": -247,
+        "y": -43,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 150,
+      "parent_idx": 140,
+      "depth": 4,
+      "role": "SplitButton",
+      "role_norm": "button",
+      "name": "Documents",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 388,
+        "y": 52,
+        "w": 111,
+        "h": 24
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 151,
+      "parent_idx": 150,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": "Documents",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 397,
+        "y": 54,
+        "w": 71,
+        "h": 18
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 152,
+      "parent_idx": 123,
+      "depth": 3,
+      "role": "Group",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "FileExplorerSearchBox",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 622,
+        "y": 48,
+        "w": 159,
+        "h": 33
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 153,
+      "parent_idx": 152,
+      "depth": 4,
+      "role": "Edit",
+      "role_norm": "text_field",
+      "name": " Search Documents",
+      "automation_id": "TextBox",
+      "value": "",
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": 622,
+        "y": 48,
+        "w": 159,
+        "h": 33
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 154,
+      "parent_idx": 153,
+      "depth": 5,
+      "role": "Text",
+      "role_norm": "label",
+      "name": " Search Documents",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 633,
+        "y": 54,
+        "w": 103,
+        "h": 18
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 155,
+      "parent_idx": 123,
+      "depth": 3,
+      "role": "AppBar",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "FileExplorerCommandBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "toggle",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 7,
+        "y": 89,
+        "w": 625,
+        "h": 45
+      },
+      "child_count": 10
+    },
+    {
+      "idx": 156,
+      "parent_idx": 155,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "New",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 13,
+        "y": 89,
+        "w": 86,
+        "h": 45
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 157,
+      "parent_idx": 156,
+      "depth": 5,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 25,
+        "y": 105,
+        "w": 16,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 158,
+      "parent_idx": 155,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Cut",
+      "automation_id": null,
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 110,
+        "y": 89,
+        "w": 40,
+        "h": 45
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 159,
+      "parent_idx": 158,
+      "depth": 5,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 122,
+        "y": 105,
+        "w": 16,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 160,
+      "parent_idx": 155,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Copy",
+      "automation_id": null,
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 158,
+        "y": 89,
+        "w": 40,
+        "h": 45
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 161,
+      "parent_idx": 160,
+      "depth": 5,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 170,
+        "y": 105,
+        "w": 16,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 162,
+      "parent_idx": 155,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Paste",
+      "automation_id": null,
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 206,
+        "y": 89,
+        "w": 40,
+        "h": 45
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 163,
+      "parent_idx": 162,
+      "depth": 5,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 218,
+        "y": 105,
+        "w": 16,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 164,
+      "parent_idx": 155,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Rename",
+      "automation_id": null,
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 254,
+        "y": 89,
+        "w": 39,
+        "h": 45
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 165,
+      "parent_idx": 164,
+      "depth": 5,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 266,
+        "y": 105,
+        "w": 16,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 166,
+      "parent_idx": 155,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Share",
+      "automation_id": null,
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 302,
+        "y": 89,
+        "w": 40,
+        "h": 45
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 167,
+      "parent_idx": 166,
+      "depth": 5,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 314,
+        "y": 105,
+        "w": 16,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 168,
+      "parent_idx": 155,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Delete",
+      "automation_id": null,
+      "value": null,
+      "states": [],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 350,
+        "y": 89,
+        "w": 40,
+        "h": 45
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 169,
+      "parent_idx": 168,
+      "depth": 5,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 362,
+        "y": 105,
+        "w": 16,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 170,
+      "parent_idx": 155,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Sort",
+      "automation_id": "SortAndGroupButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 402,
+        "y": 89,
+        "w": 84,
+        "h": 45
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 171,
+      "parent_idx": 170,
+      "depth": 5,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 414,
+        "y": 105,
+        "w": 16,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 172,
+      "parent_idx": 155,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "View",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 490,
+        "y": 89,
+        "w": 87,
+        "h": 45
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 173,
+      "parent_idx": 172,
+      "depth": 5,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 502,
+        "y": 105,
+        "w": 16,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 174,
+      "parent_idx": 155,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "More options",
+      "automation_id": "MoreButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 584,
+        "y": 89,
+        "w": 48,
+        "h": 45
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 175,
+      "parent_idx": 123,
+      "depth": 3,
+      "role": "AppBar",
+      "role_norm": "group",
+      "name": "",
+      "automation_id": "FileExplorerSecondaryCommandBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "toggle",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 689,
+        "y": 89,
+        "w": 103,
+        "h": 45
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 176,
+      "parent_idx": 175,
+      "depth": 4,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Details",
+      "automation_id": "DetailsPaneToggleButton",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 697,
+        "y": 89,
+        "w": 85,
+        "h": 45
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 177,
+      "parent_idx": 176,
+      "depth": 5,
+      "role": "Image",
+      "role_norm": "image",
+      "name": "",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 709,
+        "y": 105,
+        "w": 16,
+        "h": 16
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 178,
+      "parent_idx": 0,
+      "depth": 1,
+      "role": "TitleBar",
+      "role_norm": "heading",
+      "name": "",
+      "automation_id": null,
+      "value": "Documents - File Explorer",
+      "states": [
+        "enabled",
+        "offscreen"
+      ],
+      "actions": [
+        "set_value"
+      ],
+      "bounds": {
+        "x": -247,
+        "y": -43,
+        "w": 0,
+        "h": 0
+      },
+      "child_count": 4
+    },
+    {
+      "idx": 179,
+      "parent_idx": 178,
+      "depth": 2,
+      "role": "MenuBar",
+      "role_norm": "menu_bar",
+      "name": "System",
+      "automation_id": "MenuBar",
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [],
+      "bounds": {
+        "x": 7,
+        "y": 7,
+        "w": 22,
+        "h": 22
+      },
+      "child_count": 1
+    },
+    {
+      "idx": 180,
+      "parent_idx": 179,
+      "depth": 3,
+      "role": "MenuItem",
+      "role_norm": "menu_item",
+      "name": "System",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke",
+        "expand_collapse"
+      ],
+      "bounds": {
+        "x": 7,
+        "y": 7,
+        "w": 22,
+        "h": 22
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 181,
+      "parent_idx": 178,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Minimize",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 652,
+        "y": 0,
+        "w": 47,
+        "h": 29
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 182,
+      "parent_idx": 178,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Maximize",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 699,
+        "y": 0,
+        "w": 47,
+        "h": 29
+      },
+      "child_count": 0
+    },
+    {
+      "idx": 183,
+      "parent_idx": 178,
+      "depth": 2,
+      "role": "Button",
+      "role_norm": "button",
+      "name": "Close",
+      "automation_id": null,
+      "value": null,
+      "states": [
+        "enabled"
+      ],
+      "actions": [
+        "invoke"
+      ],
+      "bounds": {
+        "x": 746,
+        "y": 0,
+        "w": 47,
+        "h": 29
+      },
+      "child_count": 0
+    }
+  ]
+}
