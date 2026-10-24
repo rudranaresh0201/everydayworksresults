@@ -1,0 +1,40 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261024114022
+Username: DESKTOP-2D7DRPN\Rudra
+RunAs User: DESKTOP-2D7DRPN\Rudra
+Configuration Name: 
+Machine: DESKTOP-2D7DRPN (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File C:\Users\Rudra\ax-src\install.ps1
+Process ID: 4996
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Rudra\ax-src\install-log.txt
+msi exit
+Found Visual Studio BuildTools 2022 [Microsoft.VisualStudio.2022.BuildTools] Version 17.14.42
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Downloading https://download.visualstudio.microsoft.com/download/pr/c95450be-0a45-4779-b142-33f567ccfd6e/68978bb28916156
+802e60e04c5ee50b94348d802fe151a3ca24433f27984187b/vs_BuildTools.exe
+  ██████████████████████████████  4.26 MB / 4.26 MB
+Successfully verified installer hash
+Starting package install...
+Another installation is already in progress. Try again later.
+Related Link https://learn.microsoft.com/en-us/troubleshoot/developer/visualstudio/installation/issues-workarounds-visua
+l-studio-setup
+Installer failed with exit code: 1618
+winget exit -1978334974
+DONE
+PS>$global:?
+True
+**********************
+Windows PowerShell transcript end
+End time: 20261024114129
+**********************
