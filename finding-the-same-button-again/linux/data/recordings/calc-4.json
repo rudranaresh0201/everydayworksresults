@@ -1,0 +1,161 @@
+{
+ "app": "calc",
+ "k": 4,
+ "hint": "name:Backspace",
+ "time": "2026-10-25T13:42:30",
+ "window": {
+  "process": "gnome-calculator",
+  "title": "Calculator",
+  "pid": 25673,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  860,
+  584
+ ],
+ "mouse_window": [
+  855,
+  579
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Backspace",
+ "auto": {
+  "pick": "name:Backspace",
+  "picked": {
+   "idx": 16,
+   "role": "button",
+   "name": "Backspace",
+   "automation_id": "backspace_button",
+   "bounds": {
+    "x": 838,
+    "y": 562,
+    "w": 34,
+    "h": 34
+   },
+   "handle": ":1.10/org/gnome/Calculator/a11y/c4df5820_53d4_416c_baba_0c3f5f6d56c2"
+  },
+  "picked_identity": [
+   "button",
+   "Backspace",
+   "backspace_button",
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 16,
+  "role": "button",
+  "name": "Backspace",
+  "automation_id": "backspace_button",
+  "bounds": {
+   "x": 838,
+   "y": 562,
+   "w": 34,
+   "h": 34
+  },
+  "handle": ":1.10/org/gnome/Calculator/a11y/c4df5820_53d4_416c_baba_0c3f5f6d56c2"
+ },
+ "target": {
+  "idx": 16,
+  "role": "button",
+  "name": "Backspace",
+  "automation_id": "backspace_button",
+  "bounds": {
+   "x": 838,
+   "y": 562,
+   "w": 34,
+   "h": 34
+  },
+  "handle": ":1.10/org/gnome/Calculator/a11y/c4df5820_53d4_416c_baba_0c3f5f6d56c2"
+ },
+ "walked_up": false,
+ "target_depth": 10,
+ "target_actions": [
+  "Click"
+ ],
+ "identity": [
+  "button",
+  "Backspace",
+  "backspace_button",
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "backspace_button",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "button",
+    "Backspace"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "button",
+    [
+     855,
+     579
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "frame",
+     "Calculator"
+    ],
+    "button",
+    "Backspace"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.10/org/gnome/Calculator/a11y/c4df5820_53d4_416c_baba_0c3f5f6d56c2",
+ "snapshot": "snap/rec-calc-4-a.json"
+}

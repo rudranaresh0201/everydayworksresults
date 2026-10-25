@@ -1,0 +1,173 @@
+{
+ "app": "sheet",
+ "k": 4,
+ "hint": "name:Save",
+ "time": "2026-10-25T13:45:57",
+ "window": {
+  "process": "soffice.bin",
+  "title": "sheet-1000x10.ods — LibreOffice Calc",
+  "pid": 27039,
+  "toolkit": "gtk 3.24.52",
+  "active": true
+ },
+ "mouse_screen": [
+  115,
+  68
+ ],
+ "mouse_window": [
+  115,
+  68
+ ],
+ "origin": {
+  "rule": "toolkit's own screen coordinates",
+  "frame_screen": [
+   -1,
+   -22
+  ],
+  "frame_window": [
+   -1,
+   -22
+  ],
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Save",
+ "auto": {
+  "pick": "name:Save",
+  "picked": {
+   "idx": 1837,
+   "role": "button",
+   "name": "Save",
+   "automation_id": null,
+   "bounds": {
+    "x": 93,
+    "y": 51,
+    "w": 44,
+    "h": 35
+   },
+   "handle": ":1.169/org/a11y/atspi/accessible/1866"
+  },
+  "picked_identity": [
+   "button",
+   "Save",
+   null,
+   [
+    [
+     "tool bar",
+     "Standard"
+    ],
+    [
+     "root pane",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 1930,
+  "role": "text",
+  "name": "",
+  "automation_id": null,
+  "bounds": {
+   "x": 4,
+   "y": 68,
+   "w": 171,
+   "h": 34
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/602"
+ },
+ "target": {
+  "idx": 1930,
+  "role": "text",
+  "name": "",
+  "automation_id": null,
+  "bounds": {
+   "x": 4,
+   "y": 68,
+   "w": 171,
+   "h": 34
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/602"
+ },
+ "walked_up": false,
+ "target_depth": 13,
+ "target_actions": [
+  "Activate"
+ ],
+ "identity": [
+  "text",
+  "",
+  null,
+  [
+   [
+    "panel",
+    "Font Name"
+   ],
+   [
+    "tool bar",
+    "Formatting"
+   ],
+   [
+    "root pane",
+    "sheet-1000x10.ods — LibreOffice Calc"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "text",
+    [
+     89,
+     85
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "panel",
+     "Font Name"
+    ],
+    "text",
+    ""
+   ],
+   "matches_now": 2,
+   "kept": false
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "panel",
+     "Font Name"
+    ],
+    "text",
+    ""
+   ],
+   "matches_now": 2,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_position"
+ ],
+ "passes_two_rule": false,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.169/org/a11y/atspi/accessible/602",
+ "snapshot": "snap/rec-sheet-4-a.json"
+}

@@ -1,0 +1,195 @@
+{
+ "app": "settings",
+ "k": 3,
+ "hint": "name:Displays",
+ "time": "2026-10-25T13:45:00",
+ "window": {
+  "process": "gnome-control-center",
+  "title": "Settings",
+  "pid": 26696,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  136,
+  215
+ ],
+ "mouse_window": [
+  131,
+  210
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Displays",
+ "auto": {
+  "pick": "name:Displays",
+  "picked": {
+   "idx": 23,
+   "role": "button",
+   "name": "Displays",
+   "automation_id": null,
+   "bounds": {
+    "x": 1,
+    "y": 189,
+    "w": 260,
+    "h": 43
+   },
+   "handle": ":1.132/org/gnome/Settings/a11y/b15b0173_5502_4879_8789_54aa2b38d24f"
+  },
+  "picked_identity": [
+   "button",
+   "Displays",
+   null,
+   [
+    [
+     "list",
+     "Settings categories"
+    ],
+    [
+     "grouping",
+     "Settings"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 25,
+  "role": "label",
+  "name": "Displays",
+  "automation_id": null,
+  "bounds": {
+   "x": 35,
+   "y": 201,
+   "w": 204,
+   "h": 19
+  },
+  "handle": ":1.132/org/gnome/Settings/a11y/2a5b0977_33cf_4033_a45c_48e858117a7e"
+ },
+ "target": {
+  "idx": 25,
+  "role": "label",
+  "name": "Displays",
+  "automation_id": null,
+  "bounds": {
+   "x": 35,
+   "y": 201,
+   "w": 204,
+   "h": 19
+  },
+  "handle": ":1.132/org/gnome/Settings/a11y/2a5b0977_33cf_4033_a45c_48e858117a7e"
+ },
+ "walked_up": false,
+ "target_depth": 16,
+ "target_actions": [
+  "clipboard.copy",
+  "selection.delete",
+  "clipboard.paste",
+  "link.open",
+  "clipboard.cut",
+  "link.copy",
+  "menu.popup",
+  "selection.select-all"
+ ],
+ "identity": [
+  "label",
+  "Displays",
+  null,
+  [
+   [
+    "button",
+    "Displays"
+   ],
+   [
+    "list",
+    "Settings categories"
+   ],
+   [
+    "grouping",
+    "Settings"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "label",
+    "Displays"
+   ],
+   "matches_now": 2,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "label",
+    [
+     137,
+     210
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "button",
+     "Displays"
+    ],
+    "label",
+    "Displays"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "button",
+     "Displays"
+    ],
+    "label",
+    "Displays"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.132/org/gnome/Settings/a11y/2a5b0977_33cf_4033_a45c_48e858117a7e",
+ "snapshot": "snap/rec-settings-3-a.json"
+}

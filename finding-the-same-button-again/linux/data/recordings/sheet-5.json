@@ -1,0 +1,169 @@
+{
+ "app": "sheet",
+ "k": 5,
+ "hint": "role:combo box",
+ "time": "2026-10-25T13:46:02",
+ "window": {
+  "process": "soffice.bin",
+  "title": "sheet-1000x10.ods — LibreOffice Calc",
+  "pid": 27039,
+  "toolkit": "gtk 3.24.52",
+  "active": true
+ },
+ "mouse_screen": [
+  85,
+  124
+ ],
+ "mouse_window": [
+  85,
+  124
+ ],
+ "origin": {
+  "rule": "toolkit's own screen coordinates",
+  "frame_screen": [
+   -1,
+   -22
+  ],
+  "frame_window": [
+   -1,
+   -22
+  ],
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to role:combo box",
+ "auto": {
+  "pick": "role:combo box",
+  "picked": {
+   "idx": 1801,
+   "role": "combo box",
+   "name": "",
+   "automation_id": "box",
+   "bounds": {
+    "x": 4,
+    "y": 107,
+    "w": 162,
+    "h": 34
+   },
+   "handle": ":1.169/org/a11y/atspi/accessible/1841"
+  },
+  "picked_identity": [
+   "combo box",
+   "",
+   "box",
+   [
+    [
+     "tool bar",
+     "Formula Tool Bar"
+    ],
+    [
+     "root pane",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 1802,
+  "role": "text",
+  "name": "",
+  "automation_id": null,
+  "bounds": {
+   "x": 4,
+   "y": 107,
+   "w": 126,
+   "h": 34
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/600"
+ },
+ "target": {
+  "idx": 1802,
+  "role": "text",
+  "name": "",
+  "automation_id": null,
+  "bounds": {
+   "x": 4,
+   "y": 107,
+   "w": 126,
+   "h": 34
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/600"
+ },
+ "walked_up": false,
+ "target_depth": 13,
+ "target_actions": [
+  "Activate"
+ ],
+ "identity": [
+  "text",
+  "",
+  null,
+  [
+   [
+    "tool bar",
+    "Formula Tool Bar"
+   ],
+   [
+    "root pane",
+    "sheet-1000x10.ods — LibreOffice Calc"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "text",
+    [
+     67,
+     124
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "tool bar",
+     "Formula Tool Bar"
+    ],
+    "text",
+    ""
+   ],
+   "matches_now": 2,
+   "kept": false
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "tool bar",
+     "Formula Tool Bar"
+    ],
+    "text",
+    ""
+   ],
+   "matches_now": 2,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_position"
+ ],
+ "passes_two_rule": false,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": null,
+ "snapshot": "snap/rec-sheet-5-a.json"
+}

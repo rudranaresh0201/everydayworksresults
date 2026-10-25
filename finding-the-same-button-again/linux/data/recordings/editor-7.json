@@ -1,0 +1,160 @@
+{
+ "app": "editor",
+ "k": 7,
+ "hint": "name:Minimize",
+ "time": "2026-10-25T13:43:28",
+ "window": {
+  "process": "gnome-text-editor",
+  "title": "editor-lines.txt (~/fsb-work) - Text Editor",
+  "pid": 26026,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  986,
+  17
+ ],
+ "mouse_window": [
+  981,
+  12
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Minimize",
+ "auto": {
+  "pick": "name:Minimize",
+  "picked": {
+   "idx": 79,
+   "role": "button",
+   "name": "Minimize",
+   "automation_id": null,
+   "bounds": {
+    "x": 964,
+    "y": -5,
+    "w": 34,
+    "h": 35
+   },
+   "handle": ":1.52/org/gnome/TextEditor/a11y/a99df727_09e0_4bb9_9adb_063f8b06edf2"
+  },
+  "picked_identity": [
+   "button",
+   "Minimize",
+   null,
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 79,
+  "role": "button",
+  "name": "Minimize",
+  "automation_id": null,
+  "bounds": {
+   "x": 964,
+   "y": -5,
+   "w": 34,
+   "h": 35
+  },
+  "handle": ":1.52/org/gnome/TextEditor/a11y/a99df727_09e0_4bb9_9adb_063f8b06edf2"
+ },
+ "target": {
+  "idx": 79,
+  "role": "button",
+  "name": "Minimize",
+  "automation_id": null,
+  "bounds": {
+   "x": 964,
+   "y": -5,
+   "w": 34,
+   "h": 35
+  },
+  "handle": ":1.52/org/gnome/TextEditor/a11y/a99df727_09e0_4bb9_9adb_063f8b06edf2"
+ },
+ "walked_up": false,
+ "target_depth": 17,
+ "target_actions": [
+  "Click"
+ ],
+ "identity": [
+  "button",
+  "Minimize",
+  null,
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "button",
+    "Minimize"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "button",
+    [
+     981,
+     12
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "frame",
+     "editor-lines.txt (~/fsb-work) - Text Editor"
+    ],
+    "button",
+    "Minimize"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.52/org/gnome/TextEditor/a11y/a99df727_09e0_4bb9_9adb_063f8b06edf2",
+ "snapshot": "snap/rec-editor-7-a.json"
+}

@@ -1,0 +1,187 @@
+{
+ "app": "files",
+ "k": 7,
+ "hint": "name:Open Personal Folder",
+ "time": "2026-10-25T13:44:22",
+ "window": {
+  "process": "nautilus",
+  "title": "Documents",
+  "pid": 26396,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  109,
+  64
+ ],
+ "mouse_window": [
+  104,
+  59
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Open Personal Folder",
+ "auto": {
+  "pick": "name:Open Personal Folder",
+  "picked": {
+   "idx": 112,
+   "role": "list item",
+   "name": "Open Personal Folder",
+   "automation_id": "NautilusSidebarRow",
+   "bounds": {
+    "x": 1,
+    "y": 41,
+    "w": 206,
+    "h": 36
+   },
+   "handle": ":1.94/org/gnome/Nautilus/a11y/ec4d0c59_6949_4d3b_aef8_2f9bd43cf875"
+  },
+  "picked_identity": [
+   "list item",
+   "Open Personal Folder",
+   "NautilusSidebarRow",
+   [
+    [
+     "list",
+     "Sidebar"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 116,
+  "role": "label",
+  "name": "Home",
+  "automation_id": "label_widget",
+  "bounds": {
+   "x": 25,
+   "y": 41,
+   "w": 152,
+   "h": 36
+  },
+  "handle": ":1.94/org/gnome/Nautilus/a11y/f24ecaee_0845_4848_97f2_dc462c68f6b7"
+ },
+ "target": {
+  "idx": 116,
+  "role": "label",
+  "name": "Home",
+  "automation_id": "label_widget",
+  "bounds": {
+   "x": 25,
+   "y": 41,
+   "w": 152,
+   "h": 36
+  },
+  "handle": ":1.94/org/gnome/Nautilus/a11y/f24ecaee_0845_4848_97f2_dc462c68f6b7"
+ },
+ "walked_up": false,
+ "target_depth": 16,
+ "target_actions": [
+  "clipboard.copy",
+  "selection.delete",
+  "clipboard.paste",
+  "link.open",
+  "clipboard.cut",
+  "link.copy",
+  "menu.popup",
+  "selection.select-all"
+ ],
+ "identity": [
+  "label",
+  "Home",
+  "label_widget",
+  [
+   [
+    "list item",
+    "Open Personal Folder"
+   ],
+   [
+    "list",
+    "Sidebar"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "label_widget",
+   "matches_now": 8,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "label",
+    "Home"
+   ],
+   "matches_now": 2,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "label",
+    [
+     101,
+     59
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "list item",
+     "Open Personal Folder"
+    ],
+    "label",
+    "Home"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "list item",
+     "Open Personal Folder"
+    ],
+    "label",
+    "Home"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.94/org/gnome/Nautilus/a11y/f24ecaee_0845_4848_97f2_dc462c68f6b7",
+ "snapshot": "snap/rec-files-7-a.json"
+}

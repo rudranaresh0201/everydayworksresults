@@ -1,0 +1,167 @@
+{
+ "app": "sheet",
+ "k": 8,
+ "hint": "name:Move To Home",
+ "time": "2026-10-25T13:46:17",
+ "window": {
+  "process": "soffice.bin",
+  "title": "sheet-1000x10.ods — LibreOffice Calc",
+  "pid": 27039,
+  "toolkit": "gtk 3.24.52",
+  "active": true
+ },
+ "mouse_screen": [
+  17,
+  863
+ ],
+ "mouse_window": [
+  17,
+  863
+ ],
+ "origin": {
+  "rule": "toolkit's own screen coordinates",
+  "frame_screen": [
+   -1,
+   -22
+  ],
+  "frame_window": [
+   -1,
+   -22
+  ],
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Move To Home",
+ "auto": {
+  "pick": "name:Move To Home",
+  "picked": {
+   "idx": 1738,
+   "role": "button",
+   "name": "Move To Home",
+   "automation_id": "first",
+   "bounds": {
+    "x": 6,
+    "y": 852,
+    "w": 23,
+    "h": 23
+   },
+   "handle": ":1.169/org/a11y/atspi/accessible/1798"
+  },
+  "picked_identity": [
+   "button",
+   "Move To Home",
+   "first",
+   [
+    [
+     "root pane",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 1738,
+  "role": "button",
+  "name": "Move To Home",
+  "automation_id": "first",
+  "bounds": {
+   "x": 6,
+   "y": 852,
+   "w": 23,
+   "h": 23
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/1798"
+ },
+ "target": {
+  "idx": 1738,
+  "role": "button",
+  "name": "Move To Home",
+  "automation_id": "first",
+  "bounds": {
+   "x": 6,
+   "y": 852,
+   "w": 23,
+   "h": 23
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/1798"
+ },
+ "walked_up": false,
+ "target_depth": 12,
+ "target_actions": [
+  "Click"
+ ],
+ "identity": [
+  "button",
+  "Move To Home",
+  "first",
+  [
+   [
+    "root pane",
+    "sheet-1000x10.ods — LibreOffice Calc"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "first",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "button",
+    "Move To Home"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "button",
+    [
+     17,
+     863
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "root pane",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ],
+    "button",
+    "Move To Home"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "root pane",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ],
+    "button",
+    "Move To Home"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.169/org/a11y/atspi/accessible/1798",
+ "snapshot": "snap/rec-sheet-8-a.json"
+}

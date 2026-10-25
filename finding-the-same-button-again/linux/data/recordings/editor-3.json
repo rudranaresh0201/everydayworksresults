@@ -1,0 +1,161 @@
+{
+ "app": "editor",
+ "k": 3,
+ "hint": "name:Document Properties",
+ "time": "2026-10-25T13:43:21",
+ "window": {
+  "process": "gnome-text-editor",
+  "title": "editor-lines.txt (~/fsb-work) - Text Editor",
+  "pid": 26026,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  906,
+  17
+ ],
+ "mouse_window": [
+  901,
+  12
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Document Properties",
+ "auto": {
+  "pick": "name:Document Properties",
+  "picked": {
+   "idx": 74,
+   "role": "toggle button",
+   "name": "Document Properties",
+   "automation_id": "properties_button",
+   "bounds": {
+    "x": 884,
+    "y": -5,
+    "w": 34,
+    "h": 35
+   },
+   "handle": ":1.52/org/gnome/TextEditor/a11y/2497fe79_b0ea_47f5_9951_1af8d383519c"
+  },
+  "picked_identity": [
+   "toggle button",
+   "Document Properties",
+   "properties_button",
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 74,
+  "role": "toggle button",
+  "name": "Document Properties",
+  "automation_id": "properties_button",
+  "bounds": {
+   "x": 884,
+   "y": -5,
+   "w": 34,
+   "h": 35
+  },
+  "handle": ":1.52/org/gnome/TextEditor/a11y/2497fe79_b0ea_47f5_9951_1af8d383519c"
+ },
+ "target": {
+  "idx": 74,
+  "role": "toggle button",
+  "name": "Document Properties",
+  "automation_id": "properties_button",
+  "bounds": {
+   "x": 884,
+   "y": -5,
+   "w": 34,
+   "h": 35
+  },
+  "handle": ":1.52/org/gnome/TextEditor/a11y/2497fe79_b0ea_47f5_9951_1af8d383519c"
+ },
+ "walked_up": false,
+ "target_depth": 16,
+ "target_actions": [
+  "Click"
+ ],
+ "identity": [
+  "toggle button",
+  "Document Properties",
+  "properties_button",
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "properties_button",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "toggle button",
+    "Document Properties"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "toggle button",
+    [
+     901,
+     12
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "frame",
+     "editor-lines.txt (~/fsb-work) - Text Editor"
+    ],
+    "toggle button",
+    "Document Properties"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.52/org/gnome/TextEditor/a11y/2497fe79_b0ea_47f5_9951_1af8d383519c",
+ "snapshot": "snap/rec-editor-3-a.json"
+}

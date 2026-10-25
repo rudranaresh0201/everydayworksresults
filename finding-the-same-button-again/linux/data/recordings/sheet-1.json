@@ -1,0 +1,147 @@
+{
+ "app": "sheet",
+ "k": 1,
+ "hint": "name:File",
+ "time": "2026-10-25T13:45:43",
+ "window": {
+  "process": "soffice.bin",
+  "title": "sheet-1000x10.ods — LibreOffice Calc",
+  "pid": 27039,
+  "toolkit": "gtk 3.24.52",
+  "active": true
+ },
+ "mouse_screen": [
+  18,
+  13
+ ],
+ "mouse_window": [
+  18,
+  13
+ ],
+ "origin": {
+  "rule": "toolkit's own screen coordinates",
+  "frame_screen": [
+   -1,
+   -22
+  ],
+  "frame_window": [
+   -1,
+   -22
+  ],
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:File",
+ "auto": {
+  "pick": "name:File",
+  "picked": {
+   "idx": 7,
+   "role": "menu",
+   "name": "File",
+   "automation_id": null,
+   "bounds": {
+    "x": 0,
+    "y": 0,
+    "w": 37,
+    "h": 27
+   },
+   "handle": ":1.169/org/a11y/atspi/accessible/11"
+  },
+  "picked_identity": [
+   "menu",
+   "File",
+   null,
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 7,
+  "role": "menu",
+  "name": "File",
+  "automation_id": null,
+  "bounds": {
+   "x": 0,
+   "y": 0,
+   "w": 37,
+   "h": 27
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/11"
+ },
+ "target": {
+  "idx": 7,
+  "role": "menu",
+  "name": "File",
+  "automation_id": null,
+  "bounds": {
+   "x": 0,
+   "y": 0,
+   "w": 37,
+   "h": 27
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/11"
+ },
+ "walked_up": false,
+ "target_depth": 6,
+ "target_actions": [
+  "Click"
+ ],
+ "identity": [
+  "menu",
+  "File",
+  null,
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "menu",
+    "File"
+   ],
+   "matches_now": 2,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "menu",
+    [
+     18,
+     13
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "frame",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ],
+    "menu",
+    "File"
+   ],
+   "matches_now": 2,
+   "kept": false
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_position"
+ ],
+ "passes_two_rule": false,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.169/org/a11y/atspi/accessible/11",
+ "snapshot": "snap/rec-sheet-1-a.json"
+}

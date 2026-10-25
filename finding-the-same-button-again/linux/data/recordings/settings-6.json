@@ -1,0 +1,196 @@
+{
+ "app": "settings",
+ "k": 6,
+ "hint": "id:night_light_row",
+ "time": "2026-10-25T13:45:06",
+ "window": {
+  "process": "gnome-control-center",
+  "title": "Settings",
+  "pid": 26696,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  681,
+  433
+ ],
+ "mouse_window": [
+  676,
+  428
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to id:night_light_row",
+ "auto": {
+  "pick": "id:night_light_row",
+  "picked": {
+   "idx": 149,
+   "role": "button",
+   "name": "Night Light",
+   "automation_id": "night_light_row",
+   "bounds": {
+    "x": 391,
+    "y": 401,
+    "w": 570,
+    "h": 54
+   },
+   "handle": ":1.132/org/gnome/Settings/a11y/0ee20ba1_cbb6_4b2c_85a9_02527c5245ec"
+  },
+  "picked_identity": [
+   "button",
+   "Night Light",
+   "night_light_row",
+   [
+    [
+     "grouping",
+     "Displays"
+    ],
+    [
+     "grouping",
+     "Displays"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 152,
+  "role": "label",
+  "name": "Night Light",
+  "automation_id": "title",
+  "bounds": {
+   "x": 431,
+   "y": 416,
+   "w": 466,
+   "h": 19
+  },
+  "handle": ":1.132/org/gnome/Settings/a11y/530ba8b0_f3ef_45f8_bb0d_cc1e28e90223"
+ },
+ "target": {
+  "idx": 152,
+  "role": "label",
+  "name": "Night Light",
+  "automation_id": "title",
+  "bounds": {
+   "x": 431,
+   "y": 416,
+   "w": 466,
+   "h": 19
+  },
+  "handle": ":1.132/org/gnome/Settings/a11y/530ba8b0_f3ef_45f8_bb0d_cc1e28e90223"
+ },
+ "walked_up": false,
+ "target_depth": 23,
+ "target_actions": [
+  "clipboard.copy",
+  "selection.delete",
+  "clipboard.paste",
+  "link.open",
+  "clipboard.cut",
+  "link.copy",
+  "menu.popup",
+  "selection.select-all"
+ ],
+ "identity": [
+  "label",
+  "Night Light",
+  "title",
+  [
+   [
+    "button",
+    "Night Light"
+   ],
+   [
+    "grouping",
+    "Displays"
+   ],
+   [
+    "grouping",
+    "Displays"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "title",
+   "matches_now": 3,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "label",
+    "Night Light"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "label",
+    [
+     664,
+     425
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "button",
+     "Night Light"
+    ],
+    "label",
+    "Night Light"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "button",
+     "Night Light"
+    ],
+    "label",
+    "Night Light"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": "title_box",
+ "handle_again_1s": ":1.132/org/gnome/Settings/a11y/530ba8b0_f3ef_45f8_bb0d_cc1e28e90223",
+ "snapshot": "snap/rec-settings-6-a.json"
+}

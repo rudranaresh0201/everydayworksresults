@@ -1,0 +1,196 @@
+{
+ "app": "settings",
+ "k": 1,
+ "hint": "name:Wi-Fi",
+ "time": "2026-10-25T13:44:57",
+ "window": {
+  "process": "gnome-control-center",
+  "title": "Settings",
+  "pid": 26696,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  136,
+  67
+ ],
+ "mouse_window": [
+  131,
+  62
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Wi-Fi",
+ "auto": {
+  "pick": "name:Wi-Fi",
+  "picked": {
+   "idx": 14,
+   "role": "button",
+   "name": "Wi-Fi",
+   "automation_id": null,
+   "bounds": {
+    "x": 1,
+    "y": 41,
+    "w": 260,
+    "h": 43
+   },
+   "handle": ":1.132/org/gnome/Settings/a11y/c351706d_4257_428c_8488_161905eb6ca9"
+  },
+  "picked_identity": [
+   "button",
+   "Wi-Fi",
+   null,
+   [
+    [
+     "list",
+     "Settings categories"
+    ],
+    [
+     "grouping",
+     "Settings"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 16,
+  "role": "label",
+  "name": "Wi-Fi",
+  "automation_id": null,
+  "bounds": {
+   "x": 35,
+   "y": 53,
+   "w": 204,
+   "h": 19
+  },
+  "handle": ":1.132/org/gnome/Settings/a11y/66e0e346_e0e0_40fa_a299_1c14d4034bcf"
+ },
+ "target": {
+  "idx": 16,
+  "role": "label",
+  "name": "Wi-Fi",
+  "automation_id": null,
+  "bounds": {
+   "x": 35,
+   "y": 53,
+   "w": 204,
+   "h": 19
+  },
+  "handle": ":1.132/org/gnome/Settings/a11y/66e0e346_e0e0_40fa_a299_1c14d4034bcf"
+ },
+ "walked_up": false,
+ "target_depth": 16,
+ "target_actions": [
+  "clipboard.copy",
+  "selection.delete",
+  "clipboard.paste",
+  "link.open",
+  "clipboard.cut",
+  "link.copy",
+  "menu.popup",
+  "selection.select-all"
+ ],
+ "identity": [
+  "label",
+  "Wi-Fi",
+  null,
+  [
+   [
+    "button",
+    "Wi-Fi"
+   ],
+   [
+    "list",
+    "Settings categories"
+   ],
+   [
+    "grouping",
+    "Settings"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "label",
+    "Wi-Fi"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "label",
+    [
+     137,
+     62
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "button",
+     "Wi-Fi"
+    ],
+    "label",
+    "Wi-Fi"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "button",
+     "Wi-Fi"
+    ],
+    "label",
+    "Wi-Fi"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.132/org/gnome/Settings/a11y/66e0e346_e0e0_40fa_a299_1c14d4034bcf",
+ "snapshot": "snap/rec-settings-1-a.json"
+}

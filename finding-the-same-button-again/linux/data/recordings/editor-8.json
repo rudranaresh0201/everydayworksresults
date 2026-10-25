@@ -1,0 +1,160 @@
+{
+ "app": "editor",
+ "k": 8,
+ "hint": "name:Close",
+ "time": "2026-10-25T13:43:30",
+ "window": {
+  "process": "gnome-text-editor",
+  "title": "editor-lines.txt (~/fsb-work) - Text Editor",
+  "pid": 26026,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  1060,
+  17
+ ],
+ "mouse_window": [
+  1055,
+  12
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Close",
+ "auto": {
+  "pick": "name:Close",
+  "picked": {
+   "idx": 81,
+   "role": "button",
+   "name": "Close",
+   "automation_id": null,
+   "bounds": {
+    "x": 1038,
+    "y": -5,
+    "w": 34,
+    "h": 35
+   },
+   "handle": ":1.52/org/gnome/TextEditor/a11y/41132b5c_26cc_4090_b53e_07e85cf8283d"
+  },
+  "picked_identity": [
+   "button",
+   "Close",
+   null,
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 81,
+  "role": "button",
+  "name": "Close",
+  "automation_id": null,
+  "bounds": {
+   "x": 1038,
+   "y": -5,
+   "w": 34,
+   "h": 35
+  },
+  "handle": ":1.52/org/gnome/TextEditor/a11y/41132b5c_26cc_4090_b53e_07e85cf8283d"
+ },
+ "target": {
+  "idx": 81,
+  "role": "button",
+  "name": "Close",
+  "automation_id": null,
+  "bounds": {
+   "x": 1038,
+   "y": -5,
+   "w": 34,
+   "h": 35
+  },
+  "handle": ":1.52/org/gnome/TextEditor/a11y/41132b5c_26cc_4090_b53e_07e85cf8283d"
+ },
+ "walked_up": false,
+ "target_depth": 17,
+ "target_actions": [
+  "Click"
+ ],
+ "identity": [
+  "button",
+  "Close",
+  null,
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "button",
+    "Close"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "button",
+    [
+     1055,
+     12
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "frame",
+     "editor-lines.txt (~/fsb-work) - Text Editor"
+    ],
+    "button",
+    "Close"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.52/org/gnome/TextEditor/a11y/41132b5c_26cc_4090_b53e_07e85cf8283d",
+ "snapshot": "snap/rec-editor-8-a.json"
+}

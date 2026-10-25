@@ -1,0 +1,172 @@
+{
+ "app": "editor",
+ "k": 4,
+ "hint": "name:Main Menu",
+ "time": "2026-10-25T13:43:23",
+ "window": {
+  "process": "gnome-text-editor",
+  "title": "editor-lines.txt (~/fsb-work) - Text Editor",
+  "pid": 26026,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  946,
+  17
+ ],
+ "mouse_window": [
+  941,
+  12
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Main Menu",
+ "auto": {
+  "pick": "name:Main Menu",
+  "picked": {
+   "idx": 75,
+   "role": "button",
+   "name": "Main Menu",
+   "automation_id": "primary_menu",
+   "bounds": {
+    "x": 924,
+    "y": -5,
+    "w": 34,
+    "h": 35
+   },
+   "handle": ":1.52/org/gnome/TextEditor/a11y/2e19d59c_cc9a_409c_b11e_1b4b846ccc5c"
+  },
+  "picked_identity": [
+   "button",
+   "Main Menu",
+   "primary_menu",
+   []
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 76,
+  "role": "toggle button",
+  "name": "Main Menu",
+  "automation_id": null,
+  "bounds": {
+   "x": 924,
+   "y": -5,
+   "w": 34,
+   "h": 35
+  },
+  "handle": ":1.52/org/gnome/TextEditor/a11y/c3829405_10d7_4113_b313_2807ee1b8322"
+ },
+ "target": {
+  "idx": 76,
+  "role": "toggle button",
+  "name": "Main Menu",
+  "automation_id": null,
+  "bounds": {
+   "x": 924,
+   "y": -5,
+   "w": 34,
+   "h": 35
+  },
+  "handle": ":1.52/org/gnome/TextEditor/a11y/c3829405_10d7_4113_b313_2807ee1b8322"
+ },
+ "walked_up": false,
+ "target_depth": 17,
+ "target_actions": [
+  "Click"
+ ],
+ "identity": [
+  "toggle button",
+  "Main Menu",
+  null,
+  [
+   [
+    "button",
+    "Main Menu"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "toggle button",
+    "Main Menu"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "toggle button",
+    [
+     941,
+     12
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "button",
+     "Main Menu"
+    ],
+    "toggle button",
+    "Main Menu"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "button",
+     "Main Menu"
+    ],
+    "toggle button",
+    "Main Menu"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": "primary_menu",
+ "handle_again_1s": ":1.52/org/gnome/TextEditor/a11y/c3829405_10d7_4113_b313_2807ee1b8322",
+ "snapshot": "snap/rec-editor-4-a.json"
+}

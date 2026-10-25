@@ -1,0 +1,167 @@
+{
+ "app": "sheet",
+ "k": 7,
+ "hint": "name:Add",
+ "time": "2026-10-25T13:46:12",
+ "window": {
+  "process": "soffice.bin",
+  "title": "sheet-1000x10.ods — LibreOffice Calc",
+  "pid": 27039,
+  "toolkit": "gtk 3.24.52",
+  "active": true
+ },
+ "mouse_screen": [
+  115,
+  863
+ ],
+ "mouse_window": [
+  115,
+  863
+ ],
+ "origin": {
+  "rule": "toolkit's own screen coordinates",
+  "frame_screen": [
+   -1,
+   -22
+  ],
+  "frame_window": [
+   -1,
+   -22
+  ],
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Add",
+ "auto": {
+  "pick": "name:Add",
+  "picked": {
+   "idx": 1742,
+   "role": "button",
+   "name": "Add",
+   "automation_id": "add",
+   "bounds": {
+    "x": 104,
+    "y": 852,
+    "w": 23,
+    "h": 23
+   },
+   "handle": ":1.169/org/a11y/atspi/accessible/1802"
+  },
+  "picked_identity": [
+   "button",
+   "Add",
+   "add",
+   [
+    [
+     "root pane",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 1742,
+  "role": "button",
+  "name": "Add",
+  "automation_id": "add",
+  "bounds": {
+   "x": 104,
+   "y": 852,
+   "w": 23,
+   "h": 23
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/1802"
+ },
+ "target": {
+  "idx": 1742,
+  "role": "button",
+  "name": "Add",
+  "automation_id": "add",
+  "bounds": {
+   "x": 104,
+   "y": 852,
+   "w": 23,
+   "h": 23
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/1802"
+ },
+ "walked_up": false,
+ "target_depth": 12,
+ "target_actions": [
+  "Click"
+ ],
+ "identity": [
+  "button",
+  "Add",
+  "add",
+  [
+   [
+    "root pane",
+    "sheet-1000x10.ods — LibreOffice Calc"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "add",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "button",
+    "Add"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "button",
+    [
+     115,
+     863
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "root pane",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ],
+    "button",
+    "Add"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "root pane",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ],
+    "button",
+    "Add"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.169/org/a11y/atspi/accessible/1802",
+ "snapshot": "snap/rec-sheet-7-a.json"
+}

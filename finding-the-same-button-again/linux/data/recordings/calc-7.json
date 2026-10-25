@@ -1,0 +1,162 @@
+{
+ "app": "calc",
+ "k": 7,
+ "hint": "id:source_view",
+ "time": "2026-10-25T13:42:35",
+ "window": {
+  "process": "gnome-calculator",
+  "title": "Calculator",
+  "pid": 25673,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  522,
+  584
+ ],
+ "mouse_window": [
+  517,
+  579
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to id:source_view",
+ "auto": {
+  "pick": "id:source_view",
+  "picked": {
+   "idx": 15,
+   "role": "text",
+   "name": "",
+   "automation_id": "source_view",
+   "bounds": {
+    "x": 202,
+    "y": 556,
+    "w": 630,
+    "h": 46
+   },
+   "handle": ":1.10/org/gnome/Calculator/a11y/869805b4_fe38_4788_b82c_f2799c83cd26"
+  },
+  "picked_identity": [
+   "text",
+   "",
+   "source_view",
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 15,
+  "role": "text",
+  "name": "",
+  "automation_id": "source_view",
+  "bounds": {
+   "x": 202,
+   "y": 556,
+   "w": 630,
+   "h": 46
+  },
+  "handle": ":1.10/org/gnome/Calculator/a11y/869805b4_fe38_4788_b82c_f2799c83cd26"
+ },
+ "target": {
+  "idx": 15,
+  "role": "text",
+  "name": "",
+  "automation_id": "source_view",
+  "bounds": {
+   "x": 202,
+   "y": 556,
+   "w": 630,
+   "h": 46
+  },
+  "handle": ":1.10/org/gnome/Calculator/a11y/869805b4_fe38_4788_b82c_f2799c83cd26"
+ },
+ "walked_up": false,
+ "target_depth": 11,
+ "target_actions": [
+  "clipboard.copy",
+  "selection.delete",
+  "text.clear",
+  "clipboard.paste",
+  "clipboard.cut",
+  "selection.select-all",
+  "menu.popup"
+ ],
+ "identity": [
+  "text",
+  "",
+  "source_view",
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "source_view",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "text",
+    [
+     517,
+     579
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "frame",
+     "Calculator"
+    ],
+    "text",
+    ""
+   ],
+   "matches_now": 2,
+   "kept": false
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_position"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": "display_scrolled",
+ "handle_again_1s": ":1.10/org/gnome/Calculator/a11y/869805b4_fe38_4788_b82c_f2799c83cd26",
+ "snapshot": "snap/rec-calc-7-a.json"
+}

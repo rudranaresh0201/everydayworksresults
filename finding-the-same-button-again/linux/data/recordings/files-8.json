@@ -1,0 +1,188 @@
+{
+ "app": "files",
+ "k": 8,
+ "hint": "name:Open Trash",
+ "time": "2026-10-25T13:44:24",
+ "window": {
+  "process": "nautilus",
+  "title": "Documents",
+  "pid": 26396,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  109,
+  254
+ ],
+ "mouse_window": [
+  104,
+  249
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Open Trash",
+ "auto": {
+  "pick": "name:Open Trash",
+  "picked": {
+   "idx": 137,
+   "role": "list item",
+   "name": "Open Trash",
+   "automation_id": "NautilusSidebarRow",
+   "bounds": {
+    "x": 1,
+    "y": 231,
+    "w": 206,
+    "h": 36
+   },
+   "handle": ":1.94/org/gnome/Nautilus/a11y/d7c520bb_8262_4595_843b_492a374eaae8"
+  },
+  "picked_identity": [
+   "list item",
+   "Open Trash",
+   "NautilusSidebarRow",
+   [
+    [
+     "list",
+     "Sidebar"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 141,
+  "role": "label",
+  "name": "Trash",
+  "automation_id": "label_widget",
+  "bounds": {
+   "x": 25,
+   "y": 231,
+   "w": 152,
+   "h": 36
+  },
+  "handle": ":1.94/org/gnome/Nautilus/a11y/25a20f00_a782_446d_9122_ddeab8f51a83"
+ },
+ "target": {
+  "idx": 141,
+  "role": "label",
+  "name": "Trash",
+  "automation_id": "label_widget",
+  "bounds": {
+   "x": 25,
+   "y": 231,
+   "w": 152,
+   "h": 36
+  },
+  "handle": ":1.94/org/gnome/Nautilus/a11y/25a20f00_a782_446d_9122_ddeab8f51a83"
+ },
+ "walked_up": false,
+ "target_depth": 16,
+ "target_actions": [
+  "clipboard.copy",
+  "selection.delete",
+  "clipboard.paste",
+  "link.open",
+  "clipboard.cut",
+  "link.copy",
+  "menu.popup",
+  "selection.select-all"
+ ],
+ "identity": [
+  "label",
+  "Trash",
+  "label_widget",
+  [
+   [
+    "list item",
+    "Open Trash"
+   ],
+   [
+    "list",
+    "Sidebar"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "label_widget",
+   "matches_now": 8,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "label",
+    "Trash"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "label",
+    [
+     101,
+     249
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "list item",
+     "Open Trash"
+    ],
+    "label",
+    "Trash"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "list item",
+     "Open Trash"
+    ],
+    "label",
+    "Trash"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.94/org/gnome/Nautilus/a11y/25a20f00_a782_446d_9122_ddeab8f51a83",
+ "snapshot": "snap/rec-files-8-a.json"
+}

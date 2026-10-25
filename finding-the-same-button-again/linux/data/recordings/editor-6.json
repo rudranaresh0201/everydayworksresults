@@ -1,0 +1,175 @@
+{
+ "app": "editor",
+ "k": 6,
+ "hint": "name:Close Tab",
+ "time": "2026-10-25T13:43:26",
+ "window": {
+  "process": "gnome-text-editor",
+  "title": "editor-lines.txt (~/fsb-work) - Text Editor",
+  "pid": 26026,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  250,
+  54
+ ],
+ "mouse_window": [
+  245,
+  49
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Close Tab",
+ "auto": {
+  "pick": "name:Close Tab",
+  "picked": {
+   "idx": 97,
+   "role": "button",
+   "name": "Close Tab",
+   "automation_id": "close_btn",
+   "bounds": {
+    "x": 233,
+    "y": 37,
+    "w": 24,
+    "h": 24
+   },
+   "handle": ":1.52/org/gnome/TextEditor/a11y/43a2141b_2c04_446a_8c38_4814d9e7863d"
+  },
+  "picked_identity": [
+   "button",
+   "Close Tab",
+   "close_btn",
+   [
+    [
+     "page tab",
+     "editor-lines.txt"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 97,
+  "role": "button",
+  "name": "Close Tab",
+  "automation_id": "close_btn",
+  "bounds": {
+   "x": 233,
+   "y": 37,
+   "w": 24,
+   "h": 24
+  },
+  "handle": ":1.52/org/gnome/TextEditor/a11y/43a2141b_2c04_446a_8c38_4814d9e7863d"
+ },
+ "target": {
+  "idx": 97,
+  "role": "button",
+  "name": "Close Tab",
+  "automation_id": "close_btn",
+  "bounds": {
+   "x": 233,
+   "y": 37,
+   "w": 24,
+   "h": 24
+  },
+  "handle": ":1.52/org/gnome/TextEditor/a11y/43a2141b_2c04_446a_8c38_4814d9e7863d"
+ },
+ "walked_up": false,
+ "target_depth": 18,
+ "target_actions": [
+  "Click"
+ ],
+ "identity": [
+  "button",
+  "Close Tab",
+  "close_btn",
+  [
+   [
+    "page tab",
+    "editor-lines.txt"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "close_btn",
+   "matches_now": 4,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "button",
+    "Close Tab"
+   ],
+   "matches_now": 4,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "button",
+    [
+     245,
+     49
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "page tab",
+     "editor-lines.txt"
+    ],
+    "button",
+    "Close Tab"
+   ],
+   "matches_now": 3,
+   "kept": false
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "page tab",
+     "editor-lines.txt"
+    ],
+    "button",
+    "Close Tab"
+   ],
+   "matches_now": 3,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_position"
+ ],
+ "passes_two_rule": false,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": null,
+ "snapshot": "snap/rec-editor-6-a.json"
+}

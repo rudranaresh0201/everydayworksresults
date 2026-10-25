@@ -1,0 +1,175 @@
+{
+ "app": "files",
+ "k": 3,
+ "hint": "name:View Options",
+ "time": "2026-10-25T13:44:14",
+ "window": {
+  "process": "nautilus",
+  "title": "Documents",
+  "pid": 26396,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  923,
+  17
+ ],
+ "mouse_window": [
+  918,
+  12
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:View Options",
+ "auto": {
+  "pick": "name:View Options",
+  "picked": {
+   "idx": 90,
+   "role": "button",
+   "name": "View Options",
+   "automation_id": null,
+   "bounds": {
+    "x": 901,
+    "y": -5,
+    "w": 34,
+    "h": 34
+   },
+   "handle": ":1.94/org/gnome/Nautilus/a11y/12825a66_d37c_4fb5_8955_78f33ffe6efa"
+  },
+  "picked_identity": [
+   "button",
+   "View Options",
+   null,
+   [
+    [
+     "grouping",
+     "List View"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 90,
+  "role": "button",
+  "name": "View Options",
+  "automation_id": null,
+  "bounds": {
+   "x": 901,
+   "y": -5,
+   "w": 34,
+   "h": 34
+  },
+  "handle": ":1.94/org/gnome/Nautilus/a11y/12825a66_d37c_4fb5_8955_78f33ffe6efa"
+ },
+ "target": {
+  "idx": 90,
+  "role": "button",
+  "name": "View Options",
+  "automation_id": null,
+  "bounds": {
+   "x": 901,
+   "y": -5,
+   "w": 34,
+   "h": 34
+  },
+  "handle": ":1.94/org/gnome/Nautilus/a11y/12825a66_d37c_4fb5_8955_78f33ffe6efa"
+ },
+ "walked_up": false,
+ "target_depth": 20,
+ "target_actions": [
+  "Click"
+ ],
+ "identity": [
+  "button",
+  "View Options",
+  null,
+  [
+   [
+    "grouping",
+    "List View"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "button",
+    "View Options"
+   ],
+   "matches_now": 2,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "button",
+    [
+     918,
+     12
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "grouping",
+     "List View"
+    ],
+    "button",
+    "View Options"
+   ],
+   "matches_now": 2,
+   "kept": false
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "grouping",
+     "List View"
+    ],
+    "button",
+    "View Options"
+   ],
+   "matches_now": 2,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_position"
+ ],
+ "passes_two_rule": false,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": null,
+ "snapshot": "snap/rec-files-3-a.json"
+}

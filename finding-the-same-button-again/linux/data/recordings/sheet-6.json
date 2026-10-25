@@ -1,0 +1,174 @@
+{
+ "app": "sheet",
+ "k": 6,
+ "hint": "name:Function Wizard",
+ "time": "2026-10-25T13:46:07",
+ "window": {
+  "process": "soffice.bin",
+  "title": "sheet-1000x10.ods — LibreOffice Calc",
+  "pid": 27039,
+  "toolkit": "gtk 3.24.52",
+  "active": true
+ },
+ "mouse_screen": [
+  187,
+  146
+ ],
+ "mouse_window": [
+  187,
+  146
+ ],
+ "origin": {
+  "rule": "toolkit's own screen coordinates",
+  "frame_screen": [
+   -1,
+   -22
+  ],
+  "frame_window": [
+   -1,
+   -22
+  ],
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Function Wizard",
+ "auto": {
+  "pick": "name:Function Wizard",
+  "picked": {
+   "idx": 1808,
+   "role": "button",
+   "name": "Function Wizard",
+   "automation_id": null,
+   "bounds": {
+    "x": 175,
+    "y": 133,
+    "w": 25,
+    "h": 27
+   },
+   "handle": ":1.169/org/a11y/atspi/accessible/1832"
+  },
+  "picked_identity": [
+   "button",
+   "Function Wizard",
+   null,
+   [
+    [
+     "tool bar",
+     "Formula Tool Bar"
+    ],
+    [
+     "root pane",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 1808,
+  "role": "button",
+  "name": "Function Wizard",
+  "automation_id": null,
+  "bounds": {
+   "x": 175,
+   "y": 133,
+   "w": 25,
+   "h": 27
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/1832"
+ },
+ "target": {
+  "idx": 1808,
+  "role": "button",
+  "name": "Function Wizard",
+  "automation_id": null,
+  "bounds": {
+   "x": 175,
+   "y": 133,
+   "w": 25,
+   "h": 27
+  },
+  "handle": ":1.169/org/a11y/atspi/accessible/1832"
+ },
+ "walked_up": false,
+ "target_depth": 6,
+ "target_actions": [
+  ""
+ ],
+ "identity": [
+  "button",
+  "Function Wizard",
+  null,
+  [
+   [
+    "tool bar",
+    "Formula Tool Bar"
+   ],
+   [
+    "root pane",
+    "sheet-1000x10.ods — LibreOffice Calc"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "button",
+    "Function Wizard"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "button",
+    [
+     187,
+     146
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "tool bar",
+     "Formula Tool Bar"
+    ],
+    "button",
+    "Function Wizard"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "tool bar",
+     "Formula Tool Bar"
+    ],
+    "button",
+    "Function Wizard"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.169/org/a11y/atspi/accessible/1832",
+ "snapshot": "snap/rec-sheet-6-a.json"
+}

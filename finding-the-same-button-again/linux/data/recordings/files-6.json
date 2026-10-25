@@ -1,0 +1,185 @@
+{
+ "app": "files",
+ "k": 6,
+ "hint": "name:Projects. Folder",
+ "time": "2026-10-25T13:44:20",
+ "window": {
+  "process": "nautilus",
+  "title": "Documents",
+  "pid": 26396,
+  "toolkit": "GTK 4.22.4",
+  "active": true
+ },
+ "mouse_screen": [
+  635,
+  112
+ ],
+ "mouse_window": [
+  630,
+  107
+ ],
+ "origin": {
+  "x_window": "10485764",
+  "x_geometry": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "gtk_frame_extents": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "accessible_window_bounds": {
+   "x": -5,
+   "y": -5,
+   "w": 1100,
+   "h": 900
+  },
+  "rule": "accessible window = X window",
+  "origin": [
+   5,
+   5
+  ]
+ },
+ "picked_by": "auto: mouse moved by xdotool to name:Projects. Folder",
+ "auto": {
+  "pick": "name:Projects. Folder",
+  "picked": {
+   "idx": 27,
+   "role": "table cell",
+   "name": "Projects. Folder",
+   "automation_id": null,
+   "bounds": {
+    "x": 558,
+    "y": 41,
+    "w": 144,
+    "h": 133
+   },
+   "handle": ":1.94/org/gnome/Nautilus/a11y/9eb7a6c1_6b02_493f_9e29_f83272796079"
+  },
+  "picked_identity": [
+   "table cell",
+   "Projects. Folder",
+   null,
+   [
+    [
+     "table",
+     "Content View"
+    ],
+    [
+     "panel",
+     "Documents"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 27,
+  "role": "table cell",
+  "name": "Projects. Folder",
+  "automation_id": null,
+  "bounds": {
+   "x": 558,
+   "y": 41,
+   "w": 144,
+   "h": 133
+  },
+  "handle": ":1.94/org/gnome/Nautilus/a11y/9eb7a6c1_6b02_493f_9e29_f83272796079"
+ },
+ "target": {
+  "idx": 27,
+  "role": "table cell",
+  "name": "Projects. Folder",
+  "automation_id": null,
+  "bounds": {
+   "x": 558,
+   "y": 41,
+   "w": 144,
+   "h": 133
+  },
+  "handle": ":1.94/org/gnome/Nautilus/a11y/9eb7a6c1_6b02_493f_9e29_f83272796079"
+ },
+ "walked_up": false,
+ "target_depth": 22,
+ "target_actions": [
+  "listitem.scroll-to"
+ ],
+ "identity": [
+  "table cell",
+  "Projects. Folder",
+  null,
+  [
+   [
+    "table",
+    "Content View"
+   ],
+   [
+    "panel",
+    "Documents"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "table cell",
+    "Projects. Folder"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "table cell",
+    [
+     630,
+     107
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "table",
+     "Content View"
+    ],
+    "table cell",
+    "Projects. Folder"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "table",
+     "Content View"
+    ],
+    "table cell",
+    "Projects. Folder"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": ":1.94/org/gnome/Nautilus/a11y/9eb7a6c1_6b02_493f_9e29_f83272796079",
+ "snapshot": "snap/rec-files-6-a.json"
+}
