@@ -1,0 +1,196 @@
+{
+ "app": "files",
+ "k": 3,
+ "hint": "name:Filter dropdown",
+ "time": "2026-10-25T09:02:25",
+ "window": {
+  "process": "explorer.exe",
+  "title": "Documents - File Explorer",
+  "pid": 26608,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 394314
+ },
+ "mouse_screen": [
+  696,
+  224
+ ],
+ "mouse_window": [
+  696,
+  224
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Filter dropdown",
+ "auto": {
+  "pick": "name:Filter dropdown",
+  "picked": {
+   "idx": 44,
+   "role": "Button",
+   "name": "Filter dropdown",
+   "automation_id": "DropDown",
+   "bounds": {
+    "x": 685,
+    "y": 204,
+    "w": 23,
+    "h": 41
+   },
+   "handle": "67f0.98faf40.0"
+  },
+  "picked_identity": [
+   "Button",
+   "Filter dropdown",
+   "DropDown",
+   [
+    [
+     "SplitButton",
+     "Name"
+    ],
+    [
+     "Header",
+     "Header"
+    ],
+    [
+     "List",
+     "Items View"
+    ],
+    [
+     "Pane",
+     "Shell Folder View"
+    ],
+    [
+     "Pane",
+     "Documents"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 44,
+  "role": "Button",
+  "name": "Filter dropdown",
+  "automation_id": "DropDown",
+  "bounds": {
+   "x": 685,
+   "y": 204,
+   "w": 23,
+   "h": 41
+  },
+  "handle": "67f0.98faf40.0"
+ },
+ "target": {
+  "idx": 44,
+  "role": "Button",
+  "name": "Filter dropdown",
+  "automation_id": "DropDown",
+  "bounds": {
+   "x": 685,
+   "y": 204,
+   "w": 23,
+   "h": 41
+  },
+  "handle": "67f0.98faf40.0"
+ },
+ "walked_up": false,
+ "target_depth": 7,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Filter dropdown",
+  "DropDown",
+  [
+   [
+    "SplitButton",
+    "Name"
+   ],
+   [
+    "Header",
+    "Header"
+   ],
+   [
+    "List",
+    "Items View"
+   ],
+   [
+    "Pane",
+    "Shell Folder View"
+   ],
+   [
+    "Pane",
+    "Documents"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "DropDown",
+   "matches_now": 4,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Filter dropdown"
+   ],
+   "matches_now": 4,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     696,
+     224
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "SplitButton",
+     "Name"
+    ],
+    "Button",
+    "Filter dropdown"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "SplitButton",
+     "Name"
+    ],
+    "Button",
+    "Filter dropdown"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "67f0.98faf40.0",
+ "snapshot": "snap/rec-files-3-a.json"
+}

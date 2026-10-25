@@ -1,0 +1,166 @@
+{
+ "app": "calc",
+ "k": 1,
+ "hint": "name:Seven",
+ "time": "2026-10-25T09:00:17",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Calculator",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 66652
+ },
+ "mouse_screen": [
+  92,
+  569
+ ],
+ "mouse_window": [
+  92,
+  569
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Seven",
+ "auto": {
+  "pick": "name:Seven",
+  "picked": {
+   "idx": 44,
+   "role": "Button",
+   "name": "Seven",
+   "automation_id": "num7Button",
+   "bounds": {
+    "x": 18,
+    "y": 526,
+    "w": 149,
+    "h": 87
+   },
+   "handle": "2a.20460.4.3d"
+  },
+  "picked_identity": [
+   "Button",
+   "Seven",
+   "num7Button",
+   [
+    [
+     "Group",
+     "Number pad"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 44,
+  "role": "Button",
+  "name": "Seven",
+  "automation_id": "num7Button",
+  "bounds": {
+   "x": 18,
+   "y": 526,
+   "w": 149,
+   "h": 87
+  },
+  "handle": "2a.20460.4.3d"
+ },
+ "target": {
+  "idx": 44,
+  "role": "Button",
+  "name": "Seven",
+  "automation_id": "num7Button",
+  "bounds": {
+   "x": 18,
+   "y": 526,
+   "w": 149,
+   "h": 87
+  },
+  "handle": "2a.20460.4.3d"
+ },
+ "walked_up": false,
+ "target_depth": 5,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Seven",
+  "num7Button",
+  [
+   [
+    "Group",
+    "Number pad"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "num7Button",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Seven"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     92,
+     569
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Group",
+     "Number pad"
+    ],
+    "Button",
+    "Seven"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "Group",
+     "Number pad"
+    ],
+    "Button",
+    "Seven"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.20460.4.3d",
+ "snapshot": "snap/rec-calc-1-a.json"
+}

@@ -1,0 +1,170 @@
+{
+ "app": "sheet",
+ "k": 5,
+ "hint": "role:ComboBox",
+ "time": "2026-10-25T09:04:23",
+ "window": {
+  "process": "soffice.bin",
+  "title": "sheet-1000x10.ods — LibreOffice Calc",
+  "pid": 23380,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 394236
+ },
+ "mouse_screen": [
+  123,
+  196
+ ],
+ "mouse_window": [
+  123,
+  196
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to role:ComboBox",
+ "auto": {
+  "pick": "role:ComboBox",
+  "picked": {
+   "idx": 75,
+   "role": "ComboBox",
+   "name": "A1",
+   "automation_id": null,
+   "bounds": {
+    "x": 15,
+    "y": 180,
+    "w": 216,
+    "h": 32
+   },
+   "handle": ""
+  },
+  "picked_identity": [
+   "ComboBox",
+   "A1",
+   null,
+   [
+    [
+     "ToolBar",
+     "Formula Tool Bar"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 76,
+  "role": "Edit",
+  "name": "A1",
+  "automation_id": null,
+  "bounds": {
+   "x": 16,
+   "y": 181,
+   "w": 188,
+   "h": 30
+  },
+  "handle": ""
+ },
+ "target": {
+  "idx": 76,
+  "role": "Edit",
+  "name": "A1",
+  "automation_id": null,
+  "bounds": {
+   "x": 16,
+   "y": 181,
+   "w": 188,
+   "h": 30
+  },
+  "handle": ""
+ },
+ "walked_up": false,
+ "target_depth": 8,
+ "target_actions": [
+  "invoke",
+  "set_value"
+ ],
+ "identity": [
+  "Edit",
+  "A1",
+  null,
+  [
+   [
+    "ComboBox",
+    "A1"
+   ],
+   [
+    "ToolBar",
+    "Formula Tool Bar"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Edit",
+    "A1"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Edit",
+    [
+     110,
+     196
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "ComboBox",
+     "A1"
+    ],
+    "Edit",
+    "A1"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "ComboBox",
+     "A1"
+    ],
+    "Edit",
+    "A1"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "",
+ "snapshot": "snap/rec-sheet-5-a.json"
+}

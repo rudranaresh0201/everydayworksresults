@@ -1,0 +1,148 @@
+{
+ "app": "sheet",
+ "k": 7,
+ "hint": "name:Add",
+ "time": "2026-10-25T09:04:29",
+ "window": {
+  "process": "soffice.bin",
+  "title": "sheet-1000x10.ods — LibreOffice Calc",
+  "pid": 23380,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 394236
+ },
+ "mouse_screen": [
+  149,
+  845
+ ],
+ "mouse_window": [
+  149,
+  845
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Add",
+ "auto": {
+  "pick": "name:Add",
+  "picked": {
+   "idx": 45,
+   "role": "Button",
+   "name": "Add",
+   "automation_id": null,
+   "bounds": {
+    "x": 135,
+    "y": 831,
+    "w": 28,
+    "h": 28
+   },
+   "handle": ""
+  },
+  "picked_identity": [
+   "Button",
+   "Add",
+   null,
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 45,
+  "role": "Button",
+  "name": "Add",
+  "automation_id": null,
+  "bounds": {
+   "x": 135,
+   "y": 831,
+   "w": 28,
+   "h": 28
+  },
+  "handle": ""
+ },
+ "target": {
+  "idx": 45,
+  "role": "Button",
+  "name": "Add",
+  "automation_id": null,
+  "bounds": {
+   "x": 135,
+   "y": 831,
+   "w": 28,
+   "h": 28
+  },
+  "handle": ""
+ },
+ "walked_up": false,
+ "target_depth": 7,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Add",
+  null,
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Add"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     149,
+     845
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ],
+    "Button",
+    "Add"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "",
+ "snapshot": "snap/rec-sheet-7-a.json"
+}

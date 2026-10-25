@@ -1,0 +1,148 @@
+{
+ "app": "settings",
+ "k": 1,
+ "hint": "name:System",
+ "time": "2026-10-25T09:03:21",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Settings",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 525054
+ },
+ "mouse_screen": [
+  148,
+  94
+ ],
+ "mouse_window": [
+  148,
+  94
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:System",
+ "auto": {
+  "pick": "name:System",
+  "picked": {
+   "idx": 15,
+   "role": "Button",
+   "name": "System",
+   "automation_id": null,
+   "bounds": {
+    "x": 48,
+    "y": 62,
+    "w": 200,
+    "h": 64
+   },
+   "handle": "2a.c0458.4.33"
+  },
+  "picked_identity": [
+   "Button",
+   "System",
+   null,
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 16,
+  "role": "Text",
+  "name": "System",
+  "automation_id": null,
+  "bounds": {
+   "x": 50,
+   "y": 67,
+   "w": 138,
+   "h": 55
+  },
+  "handle": "2a.c0458.4.35"
+ },
+ "target": {
+  "idx": 15,
+  "role": "Button",
+  "name": "System",
+  "automation_id": null,
+  "bounds": {
+   "x": 48,
+   "y": 62,
+   "w": 200,
+   "h": 64
+  },
+  "handle": "2a.c0458.4.33"
+ },
+ "walked_up": true,
+ "target_depth": 4,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "System",
+  null,
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "System"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     148,
+     94
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "Settings"
+    ],
+    "Button",
+    "System"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.c0458.4.33",
+ "snapshot": "snap/rec-settings-1-a.json"
+}

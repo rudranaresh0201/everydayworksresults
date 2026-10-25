@@ -1,0 +1,171 @@
+{
+ "app": "settings",
+ "k": 6,
+ "hint": "name:Scale",
+ "time": "2026-10-25T09:03:28",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Settings",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 525054
+ },
+ "mouse_screen": [
+  163,
+  752
+ ],
+ "mouse_window": [
+  163,
+  752
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Scale",
+ "auto": {
+  "pick": "name:Scale",
+  "picked": {
+   "idx": 47,
+   "role": "Text",
+   "name": "Scale",
+   "automation_id": null,
+   "bounds": {
+    "x": 139,
+    "y": 739,
+    "w": 48,
+    "h": 27
+   },
+   "handle": "2a.c0458.4.69"
+  },
+  "picked_identity": [
+   "Text",
+   "Scale",
+   null,
+   [
+    [
+     "Group",
+     "Scale"
+    ],
+    [
+     "Group",
+     "Scale & layout"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 47,
+  "role": "Text",
+  "name": "Scale",
+  "automation_id": null,
+  "bounds": {
+   "x": 139,
+   "y": 739,
+   "w": 48,
+   "h": 27
+  },
+  "handle": "2a.c0458.4.69"
+ },
+ "target": {
+  "idx": 47,
+  "role": "Text",
+  "name": "Scale",
+  "automation_id": null,
+  "bounds": {
+   "x": 139,
+   "y": 739,
+   "w": 48,
+   "h": 27
+  },
+  "handle": "2a.c0458.4.69"
+ },
+ "walked_up": false,
+ "target_depth": 7,
+ "target_actions": [],
+ "identity": [
+  "Text",
+  "Scale",
+  null,
+  [
+   [
+    "Group",
+    "Scale"
+   ],
+   [
+    "Group",
+    "Scale & layout"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Text",
+    "Scale"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Text",
+    [
+     163,
+     752
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Group",
+     "Scale"
+    ],
+    "Text",
+    "Scale"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "Group",
+     "Scale"
+    ],
+    "Text",
+    "Scale"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.c0458.4.69",
+ "snapshot": "snap/rec-settings-6-a.json"
+}

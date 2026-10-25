@@ -1,0 +1,191 @@
+{
+ "app": "files",
+ "k": 7,
+ "hint": "name:Home",
+ "time": "2026-10-25T09:02:38",
+ "window": {
+  "process": "explorer.exe",
+  "title": "Documents - File Explorer",
+  "pid": 26608,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 394314
+ },
+ "mouse_screen": [
+  115,
+  237
+ ],
+ "mouse_window": [
+  115,
+  237
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Home",
+ "auto": {
+  "pick": "name:Home",
+  "picked": {
+   "idx": 18,
+   "role": "TreeItem",
+   "name": "Home",
+   "automation_id": null,
+   "bounds": {
+    "x": 89,
+    "y": 213,
+    "w": 53,
+    "h": 48
+   },
+   "handle": "2a.70458.4.13154c10.0"
+  },
+  "picked_identity": [
+   "TreeItem",
+   "Home",
+   null,
+   [
+    [
+     "TreeItem",
+     "Desktop"
+    ],
+    [
+     "Tree",
+     "Navigation Pane"
+    ],
+    [
+     "Pane",
+     "Control Host"
+    ],
+    [
+     "Pane",
+     "Documents"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 18,
+  "role": "TreeItem",
+  "name": "Home",
+  "automation_id": null,
+  "bounds": {
+   "x": 89,
+   "y": 213,
+   "w": 53,
+   "h": 48
+  },
+  "handle": "2a.70458.4.13154c10.0"
+ },
+ "target": {
+  "idx": 18,
+  "role": "TreeItem",
+  "name": "Home",
+  "automation_id": null,
+  "bounds": {
+   "x": 89,
+   "y": 213,
+   "w": 53,
+   "h": 48
+  },
+  "handle": "2a.70458.4.13154c10.0"
+ },
+ "walked_up": false,
+ "target_depth": 6,
+ "target_actions": [
+  "expand_collapse",
+  "select",
+  "set_value"
+ ],
+ "identity": [
+  "TreeItem",
+  "Home",
+  null,
+  [
+   [
+    "TreeItem",
+    "Desktop"
+   ],
+   [
+    "Tree",
+    "Navigation Pane"
+   ],
+   [
+    "Pane",
+    "Control Host"
+   ],
+   [
+    "Pane",
+    "Documents"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "TreeItem",
+    "Home"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "TreeItem",
+    [
+     115,
+     237
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "TreeItem",
+     "Desktop"
+    ],
+    "TreeItem",
+    "Home"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "TreeItem",
+     "Desktop"
+    ],
+    "TreeItem",
+    "Home"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.70458.4.13154c10.0",
+ "snapshot": "snap/rec-files-7-a.json"
+}

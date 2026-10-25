@@ -1,0 +1,149 @@
+{
+ "app": "settings",
+ "k": 7,
+ "hint": "name:Back",
+ "time": "2026-10-25T09:03:30",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Settings",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 525054
+ },
+ "mouse_screen": [
+  47,
+  37
+ ],
+ "mouse_window": [
+  47,
+  37
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Back",
+ "auto": {
+  "pick": "name:Back",
+  "picked": {
+   "idx": 11,
+   "role": "Button",
+   "name": "Back",
+   "automation_id": "NavigationViewBackButton",
+   "bounds": {
+    "x": 17,
+    "y": 10,
+    "w": 60,
+    "h": 54
+   },
+   "handle": "2a.c0458.4.a"
+  },
+  "picked_identity": [
+   "Button",
+   "Back",
+   "NavigationViewBackButton",
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 11,
+  "role": "Button",
+  "name": "Back",
+  "automation_id": "NavigationViewBackButton",
+  "bounds": {
+   "x": 17,
+   "y": 10,
+   "w": 60,
+   "h": 54
+  },
+  "handle": "2a.c0458.4.a"
+ },
+ "target": {
+  "idx": 11,
+  "role": "Button",
+  "name": "Back",
+  "automation_id": "NavigationViewBackButton",
+  "bounds": {
+   "x": 17,
+   "y": 10,
+   "w": 60,
+   "h": 54
+  },
+  "handle": "2a.c0458.4.a"
+ },
+ "walked_up": false,
+ "target_depth": 3,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Back",
+  "NavigationViewBackButton",
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "NavigationViewBackButton",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Back"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     47,
+     37
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "Settings"
+    ],
+    "Button",
+    "Back"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.c0458.4.a",
+ "snapshot": "snap/rec-settings-7-a.json"
+}

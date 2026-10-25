@@ -1,0 +1,171 @@
+{
+ "app": "settings",
+ "k": 5,
+ "hint": "name:Night light",
+ "time": "2026-10-25T09:03:25",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Settings",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 525054
+ },
+ "mouse_screen": [
+  189,
+  343
+ ],
+ "mouse_window": [
+  189,
+  343
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Night light",
+ "auto": {
+  "pick": "name:Night light",
+  "picked": {
+   "idx": 31,
+   "role": "Text",
+   "name": "Night light",
+   "automation_id": null,
+   "bounds": {
+    "x": 139,
+    "y": 329,
+    "w": 100,
+    "h": 28
+   },
+   "handle": "2a.c0458.4.4d"
+  },
+  "picked_identity": [
+   "Text",
+   "Night light",
+   null,
+   [
+    [
+     "Group",
+     "Night light"
+    ],
+    [
+     "Group",
+     "Brightness & color"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 31,
+  "role": "Text",
+  "name": "Night light",
+  "automation_id": null,
+  "bounds": {
+   "x": 139,
+   "y": 329,
+   "w": 100,
+   "h": 28
+  },
+  "handle": "2a.c0458.4.4d"
+ },
+ "target": {
+  "idx": 31,
+  "role": "Text",
+  "name": "Night light",
+  "automation_id": null,
+  "bounds": {
+   "x": 139,
+   "y": 329,
+   "w": 100,
+   "h": 28
+  },
+  "handle": "2a.c0458.4.4d"
+ },
+ "walked_up": false,
+ "target_depth": 7,
+ "target_actions": [],
+ "identity": [
+  "Text",
+  "Night light",
+  null,
+  [
+   [
+    "Group",
+    "Night light"
+   ],
+   [
+    "Group",
+    "Brightness & color"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Text",
+    "Night light"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Text",
+    [
+     189,
+     343
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Group",
+     "Night light"
+    ],
+    "Text",
+    "Night light"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "Group",
+     "Night light"
+    ],
+    "Text",
+    "Night light"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.c0458.4.4d",
+ "snapshot": "snap/rec-settings-5-a.json"
+}

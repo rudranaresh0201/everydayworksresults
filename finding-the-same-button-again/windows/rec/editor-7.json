@@ -1,0 +1,148 @@
+{
+ "app": "editor",
+ "k": 7,
+ "hint": "name:Minimize",
+ "time": "2026-10-25T09:01:26",
+ "window": {
+  "process": "Notepad.exe",
+  "title": "editor-lines.txt - Notepad",
+  "pid": 26236,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 197732
+ },
+ "mouse_screen": [
+  915,
+  23
+ ],
+ "mouse_window": [
+  915,
+  23
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Minimize",
+ "auto": {
+  "pick": "name:Minimize",
+  "picked": {
+   "idx": 44,
+   "role": "Button",
+   "name": "Minimize",
+   "automation_id": null,
+   "bounds": {
+    "x": 880,
+    "y": 1,
+    "w": 71,
+    "h": 44
+   },
+   "handle": "2a.30464.3.80000001.30464.fffffffe.2"
+  },
+  "picked_identity": [
+   "Button",
+   "Minimize",
+   null,
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 44,
+  "role": "Button",
+  "name": "Minimize",
+  "automation_id": null,
+  "bounds": {
+   "x": 880,
+   "y": 1,
+   "w": 71,
+   "h": 44
+  },
+  "handle": "2a.30464.3.80000001.30464.fffffffe.2"
+ },
+ "target": {
+  "idx": 44,
+  "role": "Button",
+  "name": "Minimize",
+  "automation_id": null,
+  "bounds": {
+   "x": 880,
+   "y": 1,
+   "w": 71,
+   "h": 44
+  },
+  "handle": "2a.30464.3.80000001.30464.fffffffe.2"
+ },
+ "walked_up": false,
+ "target_depth": 2,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Minimize",
+  null,
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Minimize"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     915,
+     23
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "editor-lines.txt - Notepad"
+    ],
+    "Button",
+    "Minimize"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.30464.3.80000001.30464.fffffffe.2",
+ "snapshot": "snap/rec-editor-7-a.json"
+}

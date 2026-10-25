@@ -1,0 +1,166 @@
+{
+ "app": "calc",
+ "k": 5,
+ "hint": "name:Clear",
+ "time": "2026-10-25T09:00:25",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Calculator",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 66652
+ },
+ "mouse_screen": [
+  396,
+  389
+ ],
+ "mouse_window": [
+  396,
+  389
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Clear",
+ "auto": {
+  "pick": "name:Clear",
+  "picked": {
+   "idx": 24,
+   "role": "Button",
+   "name": "Clear",
+   "automation_id": "clearButton",
+   "bounds": {
+    "x": 322,
+    "y": 346,
+    "w": 148,
+    "h": 87
+   },
+   "handle": "2a.20460.4.20"
+  },
+  "picked_identity": [
+   "Button",
+   "Clear",
+   "clearButton",
+   [
+    [
+     "Group",
+     "Display controls"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 24,
+  "role": "Button",
+  "name": "Clear",
+  "automation_id": "clearButton",
+  "bounds": {
+   "x": 322,
+   "y": 346,
+   "w": 148,
+   "h": 87
+  },
+  "handle": "2a.20460.4.20"
+ },
+ "target": {
+  "idx": 24,
+  "role": "Button",
+  "name": "Clear",
+  "automation_id": "clearButton",
+  "bounds": {
+   "x": 322,
+   "y": 346,
+   "w": 148,
+   "h": 87
+  },
+  "handle": "2a.20460.4.20"
+ },
+ "walked_up": false,
+ "target_depth": 5,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Clear",
+  "clearButton",
+  [
+   [
+    "Group",
+    "Display controls"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "clearButton",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Clear"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     396,
+     389
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Group",
+     "Display controls"
+    ],
+    "Button",
+    "Clear"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "Group",
+     "Display controls"
+    ],
+    "Button",
+    "Clear"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.20460.4.20",
+ "snapshot": "snap/rec-calc-5-a.json"
+}

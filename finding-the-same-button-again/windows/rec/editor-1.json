@@ -1,0 +1,150 @@
+{
+ "app": "editor",
+ "k": 1,
+ "hint": "name:File",
+ "time": "2026-10-25T09:01:13",
+ "window": {
+  "process": "Notepad.exe",
+  "title": "editor-lines.txt - Notepad",
+  "pid": 26236,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 197732
+ },
+ "mouse_screen": [
+  46,
+  86
+ ],
+ "mouse_window": [
+  46,
+  86
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:File",
+ "auto": {
+  "pick": "name:File",
+  "picked": {
+   "idx": 16,
+   "role": "MenuItem",
+   "name": "File",
+   "automation_id": "File",
+   "bounds": {
+    "x": 15,
+    "y": 62,
+    "w": 62,
+    "h": 48
+   },
+   "handle": "2a.3046e.4.1c"
+  },
+  "picked_identity": [
+   "MenuItem",
+   "File",
+   "File",
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 16,
+  "role": "MenuItem",
+  "name": "File",
+  "automation_id": "File",
+  "bounds": {
+   "x": 15,
+   "y": 62,
+   "w": 62,
+   "h": 48
+  },
+  "handle": "2a.3046e.4.1c"
+ },
+ "target": {
+  "idx": 16,
+  "role": "MenuItem",
+  "name": "File",
+  "automation_id": "File",
+  "bounds": {
+   "x": 15,
+   "y": 62,
+   "w": 62,
+   "h": 48
+  },
+  "handle": "2a.3046e.4.1c"
+ },
+ "walked_up": false,
+ "target_depth": 4,
+ "target_actions": [
+  "invoke",
+  "expand_collapse"
+ ],
+ "identity": [
+  "MenuItem",
+  "File",
+  "File",
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "File",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "MenuItem",
+    "File"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "MenuItem",
+    [
+     46,
+     86
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "editor-lines.txt - Notepad"
+    ],
+    "MenuItem",
+    "File"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.3046e.4.1c",
+ "snapshot": "snap/rec-editor-1-a.json"
+}

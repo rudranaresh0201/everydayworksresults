@@ -1,0 +1,166 @@
+{
+ "app": "calc",
+ "k": 6,
+ "hint": "name:Percent",
+ "time": "2026-10-25T09:00:26",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Calculator",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 66652
+ },
+ "mouse_screen": [
+  92,
+  389
+ ],
+ "mouse_window": [
+  92,
+  389
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Percent",
+ "auto": {
+  "pick": "name:Percent",
+  "picked": {
+   "idx": 22,
+   "role": "Button",
+   "name": "Percent",
+   "automation_id": "percentButton",
+   "bounds": {
+    "x": 18,
+    "y": 346,
+    "w": 149,
+    "h": 87
+   },
+   "handle": "2a.20460.4.1e"
+  },
+  "picked_identity": [
+   "Button",
+   "Percent",
+   "percentButton",
+   [
+    [
+     "Group",
+     "Display controls"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 22,
+  "role": "Button",
+  "name": "Percent",
+  "automation_id": "percentButton",
+  "bounds": {
+   "x": 18,
+   "y": 346,
+   "w": 149,
+   "h": 87
+  },
+  "handle": "2a.20460.4.1e"
+ },
+ "target": {
+  "idx": 22,
+  "role": "Button",
+  "name": "Percent",
+  "automation_id": "percentButton",
+  "bounds": {
+   "x": 18,
+   "y": 346,
+   "w": 149,
+   "h": 87
+  },
+  "handle": "2a.20460.4.1e"
+ },
+ "walked_up": false,
+ "target_depth": 5,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Percent",
+  "percentButton",
+  [
+   [
+    "Group",
+    "Display controls"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "percentButton",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Percent"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     92,
+     389
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Group",
+     "Display controls"
+    ],
+    "Button",
+    "Percent"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "Group",
+     "Display controls"
+    ],
+    "Button",
+    "Percent"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.20460.4.1e",
+ "snapshot": "snap/rec-calc-6-a.json"
+}

@@ -1,0 +1,165 @@
+{
+ "app": "sheet",
+ "k": 3,
+ "hint": "name:Bold",
+ "time": "2026-10-25T09:04:16",
+ "window": {
+  "process": "soffice.bin",
+  "title": "sheet-1000x10.ods — LibreOffice Calc",
+  "pid": 23380,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 394236
+ },
+ "mouse_screen": [
+  421,
+  151
+ ],
+ "mouse_window": [
+  421,
+  151
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Bold",
+ "auto": {
+  "pick": "name:Bold",
+  "picked": {
+   "idx": 151,
+   "role": "Button",
+   "name": "Bold",
+   "automation_id": null,
+   "bounds": {
+    "x": 399,
+    "y": 128,
+    "w": 45,
+    "h": 47
+   },
+   "handle": ""
+  },
+  "picked_identity": [
+   "Button",
+   "Bold",
+   null,
+   [
+    [
+     "ToolBar",
+     "Formatting"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 152,
+  "role": "Button",
+  "name": "Bold",
+  "automation_id": null,
+  "bounds": {
+   "x": 399,
+   "y": 128,
+   "w": 45,
+   "h": 47
+  },
+  "handle": ""
+ },
+ "target": {
+  "idx": 152,
+  "role": "Button",
+  "name": "Bold",
+  "automation_id": null,
+  "bounds": {
+   "x": 399,
+   "y": 128,
+   "w": 45,
+   "h": 47
+  },
+  "handle": ""
+ },
+ "walked_up": false,
+ "target_depth": 3,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Bold",
+  null,
+  [
+   [
+    "ToolBar",
+    "Formatting"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Bold"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     421,
+     151
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "ToolBar",
+     "Formatting"
+    ],
+    "Button",
+    "Bold"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "ToolBar",
+     "Formatting"
+    ],
+    "Button",
+    "Bold"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "",
+ "snapshot": "snap/rec-sheet-3-a.json"
+}

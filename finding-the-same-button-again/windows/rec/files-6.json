@@ -1,0 +1,182 @@
+{
+ "app": "files",
+ "k": 6,
+ "hint": "name:Projects",
+ "time": "2026-10-25T09:02:35",
+ "window": {
+  "process": "explorer.exe",
+  "title": "Documents - File Explorer",
+  "pid": 26608,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 394314
+ },
+ "mouse_screen": [
+  778,
+  358
+ ],
+ "mouse_window": [
+  778,
+  358
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Projects",
+ "auto": {
+  "pick": "name:Projects",
+  "picked": {
+   "idx": 61,
+   "role": "ListItem",
+   "name": "Projects",
+   "automation_id": "2",
+   "bounds": {
+    "x": 272,
+    "y": 340,
+    "w": 1013,
+    "h": 37
+   },
+   "handle": "67f0.13346fc0.0"
+  },
+  "picked_identity": [
+   "ListItem",
+   "Projects",
+   "2",
+   [
+    [
+     "List",
+     "Items View"
+    ],
+    [
+     "Pane",
+     "Shell Folder View"
+    ],
+    [
+     "Pane",
+     "Documents"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 63,
+  "role": "Edit",
+  "name": "Date modified",
+  "automation_id": "System.DateModified",
+  "bounds": {
+   "x": 710,
+   "y": 345,
+   "w": 243,
+   "h": 29
+  },
+  "handle": "67f0.f844540.0"
+ },
+ "target": {
+  "idx": 63,
+  "role": "Edit",
+  "name": "Date modified",
+  "automation_id": "System.DateModified",
+  "bounds": {
+   "x": 710,
+   "y": 345,
+   "w": 243,
+   "h": 29
+  },
+  "handle": "67f0.f844540.0"
+ },
+ "walked_up": false,
+ "target_depth": 6,
+ "target_actions": [],
+ "identity": [
+  "Edit",
+  "Date modified",
+  "System.DateModified",
+  [
+   [
+    "ListItem",
+    "Projects"
+   ],
+   [
+    "List",
+    "Items View"
+   ],
+   [
+    "Pane",
+    "Shell Folder View"
+   ],
+   [
+    "Pane",
+    "Documents"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "System.DateModified",
+   "matches_now": 15,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Edit",
+    "Date modified"
+   ],
+   "matches_now": 14,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "Edit",
+    [
+     831,
+     359
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "ListItem",
+     "Projects"
+    ],
+    "Edit",
+    "Date modified"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "ListItem",
+     "Projects"
+    ],
+    "Edit",
+    "Date modified"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "67f0.f844540.0",
+ "snapshot": "snap/rec-files-6-a.json"
+}

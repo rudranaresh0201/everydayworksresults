@@ -1,0 +1,182 @@
+{
+ "app": "files",
+ "k": 1,
+ "hint": "name:Details",
+ "time": "2026-10-25T09:02:20",
+ "window": {
+  "process": "explorer.exe",
+  "title": "Documents - File Explorer",
+  "pid": 26608,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 394314
+ },
+ "mouse_screen": [
+  1023,
+  869
+ ],
+ "mouse_window": [
+  1023,
+  869
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Details",
+ "auto": {
+  "pick": "name:Details",
+  "picked": {
+   "idx": 8,
+   "role": "RadioButton",
+   "name": "Details",
+   "automation_id": "ViewMode_Details",
+   "bounds": {
+    "x": 1004,
+    "y": 850,
+    "w": 39,
+    "h": 39
+   },
+   "handle": "67f0.9a64e60.0"
+  },
+  "picked_identity": [
+   "RadioButton",
+   "Details",
+   "ViewMode_Details",
+   [
+    [
+     "Group",
+     "View Modes"
+    ],
+    [
+     "StatusBar",
+     "Status bar"
+    ],
+    [
+     "Pane",
+     "Documents"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 9,
+  "role": "RadioButton",
+  "name": "Details",
+  "automation_id": "ViewMode_Details",
+  "bounds": {
+   "x": 1004,
+   "y": 850,
+   "w": 39,
+   "h": 39
+  },
+  "handle": "67f0.9a64e60.0"
+ },
+ "target": {
+  "idx": 9,
+  "role": "RadioButton",
+  "name": "Details",
+  "automation_id": "ViewMode_Details",
+  "bounds": {
+   "x": 1004,
+   "y": 850,
+   "w": 39,
+   "h": 39
+  },
+  "handle": "67f0.9a64e60.0"
+ },
+ "walked_up": false,
+ "target_depth": 5,
+ "target_actions": [
+  "select"
+ ],
+ "identity": [
+  "RadioButton",
+  "Details",
+  "ViewMode_Details",
+  [
+   [
+    "Group",
+    "View Modes"
+   ],
+   [
+    "StatusBar",
+    "Status bar"
+   ],
+   [
+    "Pane",
+    "Documents"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "ViewMode_Details",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "RadioButton",
+    "Details"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "RadioButton",
+    [
+     1023,
+     869
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Group",
+     "View Modes"
+    ],
+    "RadioButton",
+    "Details"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "Group",
+     "View Modes"
+    ],
+    "RadioButton",
+    "Details"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "67f0.9a64e60.0",
+ "snapshot": "snap/rec-files-1-a.json"
+}

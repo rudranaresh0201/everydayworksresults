@@ -1,0 +1,165 @@
+{
+ "app": "sheet",
+ "k": 4,
+ "hint": "name:Save",
+ "time": "2026-10-25T09:04:19",
+ "window": {
+  "process": "soffice.bin",
+  "title": "sheet-1000x10.ods — LibreOffice Calc",
+  "pid": 23380,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 394236
+ },
+ "mouse_screen": [
+  167,
+  100
+ ],
+ "mouse_window": [
+  167,
+  100
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Save",
+ "auto": {
+  "pick": "name:Save",
+  "picked": {
+   "idx": 95,
+   "role": "SplitButton",
+   "name": "Save",
+   "automation_id": null,
+   "bounds": {
+    "x": 137,
+    "y": 77,
+    "w": 61,
+    "h": 47
+   },
+   "handle": ""
+  },
+  "picked_identity": [
+   "SplitButton",
+   "Save",
+   null,
+   [
+    [
+     "ToolBar",
+     "Standard"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 95,
+  "role": "SplitButton",
+  "name": "Save",
+  "automation_id": null,
+  "bounds": {
+   "x": 137,
+   "y": 77,
+   "w": 61,
+   "h": 47
+  },
+  "handle": ""
+ },
+ "target": {
+  "idx": 95,
+  "role": "SplitButton",
+  "name": "Save",
+  "automation_id": null,
+  "bounds": {
+   "x": 137,
+   "y": 77,
+   "w": 61,
+   "h": 47
+  },
+  "handle": ""
+ },
+ "walked_up": false,
+ "target_depth": 3,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "SplitButton",
+  "Save",
+  null,
+  [
+   [
+    "ToolBar",
+    "Standard"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "SplitButton",
+    "Save"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "SplitButton",
+    [
+     167,
+     100
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "ToolBar",
+     "Standard"
+    ],
+    "SplitButton",
+    "Save"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "ToolBar",
+     "Standard"
+    ],
+    "SplitButton",
+    "Save"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "",
+ "snapshot": "snap/rec-sheet-4-a.json"
+}

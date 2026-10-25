@@ -1,0 +1,149 @@
+{
+ "app": "calc",
+ "k": 8,
+ "hint": "name:Open Navigation",
+ "time": "2026-10-25T09:00:30",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Calculator",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 66652
+ },
+ "mouse_screen": [
+  47,
+  85
+ ],
+ "mouse_window": [
+  47,
+  85
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Open Navigation",
+ "auto": {
+  "pick": "name:Open Navigation",
+  "picked": {
+   "idx": 10,
+   "role": "Button",
+   "name": "Open Navigation",
+   "automation_id": "TogglePaneButton",
+   "bounds": {
+    "x": 17,
+    "y": 58,
+    "w": 60,
+    "h": 54
+   },
+   "handle": "2a.20460.4.4"
+  },
+  "picked_identity": [
+   "Button",
+   "Open Navigation",
+   "TogglePaneButton",
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 10,
+  "role": "Button",
+  "name": "Open Navigation",
+  "automation_id": "TogglePaneButton",
+  "bounds": {
+   "x": 17,
+   "y": 58,
+   "w": 60,
+   "h": 54
+  },
+  "handle": "2a.20460.4.4"
+ },
+ "target": {
+  "idx": 10,
+  "role": "Button",
+  "name": "Open Navigation",
+  "automation_id": "TogglePaneButton",
+  "bounds": {
+   "x": 17,
+   "y": 58,
+   "w": 60,
+   "h": 54
+  },
+  "handle": "2a.20460.4.4"
+ },
+ "walked_up": false,
+ "target_depth": 3,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Open Navigation",
+  "TogglePaneButton",
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "TogglePaneButton",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Open Navigation"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     47,
+     85
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "Calculator"
+    ],
+    "Button",
+    "Open Navigation"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.20460.4.4",
+ "snapshot": "snap/rec-calc-8-a.json"
+}

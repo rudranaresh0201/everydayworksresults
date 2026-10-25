@@ -1,0 +1,166 @@
+{
+ "app": "calc",
+ "k": 4,
+ "hint": "name:Backspace",
+ "time": "2026-10-25T09:00:23",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Calculator",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 66652
+ },
+ "mouse_screen": [
+  547,
+  389
+ ],
+ "mouse_window": [
+  547,
+  389
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Backspace",
+ "auto": {
+  "pick": "name:Backspace",
+  "picked": {
+   "idx": 25,
+   "role": "Button",
+   "name": "Backspace",
+   "automation_id": "backSpaceButton",
+   "bounds": {
+    "x": 473,
+    "y": 346,
+    "w": 149,
+    "h": 87
+   },
+   "handle": "2a.20460.4.21"
+  },
+  "picked_identity": [
+   "Button",
+   "Backspace",
+   "backSpaceButton",
+   [
+    [
+     "Group",
+     "Display controls"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 25,
+  "role": "Button",
+  "name": "Backspace",
+  "automation_id": "backSpaceButton",
+  "bounds": {
+   "x": 473,
+   "y": 346,
+   "w": 149,
+   "h": 87
+  },
+  "handle": "2a.20460.4.21"
+ },
+ "target": {
+  "idx": 25,
+  "role": "Button",
+  "name": "Backspace",
+  "automation_id": "backSpaceButton",
+  "bounds": {
+   "x": 473,
+   "y": 346,
+   "w": 149,
+   "h": 87
+  },
+  "handle": "2a.20460.4.21"
+ },
+ "walked_up": false,
+ "target_depth": 5,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Backspace",
+  "backSpaceButton",
+  [
+   [
+    "Group",
+    "Display controls"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "backSpaceButton",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Backspace"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     547,
+     389
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Group",
+     "Display controls"
+    ],
+    "Button",
+    "Backspace"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "Group",
+     "Display controls"
+    ],
+    "Button",
+    "Backspace"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.20460.4.21",
+ "snapshot": "snap/rec-calc-4-a.json"
+}

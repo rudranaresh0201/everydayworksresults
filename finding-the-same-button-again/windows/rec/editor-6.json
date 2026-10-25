@@ -1,0 +1,166 @@
+{
+ "app": "editor",
+ "k": 6,
+ "hint": "name:Close Tab",
+ "time": "2026-10-25T09:01:24",
+ "window": {
+  "process": "Notepad.exe",
+  "title": "editor-lines.txt - Notepad",
+  "pid": 26236,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 197732
+ },
+ "mouse_screen": [
+  732,
+  38
+ ],
+ "mouse_window": [
+  732,
+  38
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Close Tab",
+ "auto": {
+  "pick": "name:Close Tab",
+  "picked": {
+   "idx": 11,
+   "role": "Button",
+   "name": "Close Tab",
+   "automation_id": "CloseButton",
+   "bounds": {
+    "x": 708,
+    "y": 20,
+    "w": 48,
+    "h": 36
+   },
+   "handle": "2a.30466.4.8"
+  },
+  "picked_identity": [
+   "Button",
+   "Close Tab",
+   "CloseButton",
+   [
+    [
+     "TabItem",
+     "editor-lines.txt. Unmodified."
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 11,
+  "role": "Button",
+  "name": "Close Tab",
+  "automation_id": "CloseButton",
+  "bounds": {
+   "x": 708,
+   "y": 20,
+   "w": 48,
+   "h": 36
+  },
+  "handle": "2a.30466.4.8"
+ },
+ "target": {
+  "idx": 11,
+  "role": "Button",
+  "name": "Close Tab",
+  "automation_id": "CloseButton",
+  "bounds": {
+   "x": 708,
+   "y": 20,
+   "w": 48,
+   "h": 36
+  },
+  "handle": "2a.30466.4.8"
+ },
+ "walked_up": false,
+ "target_depth": 6,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Close Tab",
+  "CloseButton",
+  [
+   [
+    "TabItem",
+    "editor-lines.txt. Unmodified."
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "CloseButton",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Close Tab"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     732,
+     38
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "TabItem",
+     "editor-lines.txt. Unmodified."
+    ],
+    "Button",
+    "Close Tab"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "TabItem",
+     "editor-lines.txt. Unmodified."
+    ],
+    "Button",
+    "Close Tab"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.30466.4.8",
+ "snapshot": "snap/rec-editor-6-a.json"
+}

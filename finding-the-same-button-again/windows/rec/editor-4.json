@@ -1,0 +1,149 @@
+{
+ "app": "editor",
+ "k": 4,
+ "hint": "name:Settings",
+ "time": "2026-10-25T09:01:19",
+ "window": {
+  "process": "Notepad.exe",
+  "title": "editor-lines.txt - Notepad",
+  "pid": 26236,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 197732
+ },
+ "mouse_screen": [
+  1056,
+  86
+ ],
+ "mouse_window": [
+  1056,
+  86
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Settings",
+ "auto": {
+  "pick": "name:Settings",
+  "picked": {
+   "idx": 29,
+   "role": "Button",
+   "name": "Settings",
+   "automation_id": "SettingsButton",
+   "bounds": {
+    "x": 1034,
+    "y": 62,
+    "w": 45,
+    "h": 48
+   },
+   "handle": "2a.3046e.4.18"
+  },
+  "picked_identity": [
+   "Button",
+   "Settings",
+   "SettingsButton",
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 29,
+  "role": "Button",
+  "name": "Settings",
+  "automation_id": "SettingsButton",
+  "bounds": {
+   "x": 1034,
+   "y": 62,
+   "w": 45,
+   "h": 48
+  },
+  "handle": "2a.3046e.4.18"
+ },
+ "target": {
+  "idx": 29,
+  "role": "Button",
+  "name": "Settings",
+  "automation_id": "SettingsButton",
+  "bounds": {
+   "x": 1034,
+   "y": 62,
+   "w": 45,
+   "h": 48
+  },
+  "handle": "2a.3046e.4.18"
+ },
+ "walked_up": false,
+ "target_depth": 3,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Settings",
+  "SettingsButton",
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "SettingsButton",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Settings"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     1056,
+     86
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "editor-lines.txt - Notepad"
+    ],
+    "Button",
+    "Settings"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.3046e.4.18",
+ "snapshot": "snap/rec-editor-4-a.json"
+}

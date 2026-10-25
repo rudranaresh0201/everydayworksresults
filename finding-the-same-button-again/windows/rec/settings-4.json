@@ -1,0 +1,180 @@
+{
+ "app": "settings",
+ "k": 4,
+ "hint": "name:Brightness",
+ "time": "2026-10-25T09:03:23",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Settings",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 525054
+ },
+ "mouse_screen": [
+  186,
+  232
+ ],
+ "mouse_window": [
+  186,
+  232
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Brightness",
+ "auto": {
+  "pick": "name:Brightness",
+  "picked": {
+   "idx": 27,
+   "role": "Text",
+   "name": "Brightness",
+   "automation_id": null,
+   "bounds": {
+    "x": 138,
+    "y": 218,
+    "w": 97,
+    "h": 28
+   },
+   "handle": "2a.c0458.4.48"
+  },
+  "picked_identity": [
+   "Text",
+   "Brightness",
+   null,
+   [
+    [
+     "Group",
+     "Brightness"
+    ],
+    [
+     "Button",
+     "Show more settings"
+    ],
+    [
+     "Group",
+     "Brightness, Brightness"
+    ],
+    [
+     "Group",
+     "Brightness & color"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 27,
+  "role": "Text",
+  "name": "Brightness",
+  "automation_id": null,
+  "bounds": {
+   "x": 138,
+   "y": 218,
+   "w": 97,
+   "h": 28
+  },
+  "handle": "2a.c0458.4.48"
+ },
+ "target": {
+  "idx": 25,
+  "role": "Button",
+  "name": "Show more settings",
+  "automation_id": "EntityItemButton",
+  "bounds": {
+   "x": 989,
+   "y": 221,
+   "w": 48,
+   "h": 48
+  },
+  "handle": "2a.c0458.4.45"
+ },
+ "walked_up": true,
+ "target_depth": 8,
+ "target_actions": [
+  "expand_collapse"
+ ],
+ "identity": [
+  "Button",
+  "Show more settings",
+  "EntityItemButton",
+  [
+   [
+    "Group",
+    "Brightness, Brightness"
+   ],
+   [
+    "Group",
+    "Brightness & color"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "EntityItemButton",
+   "matches_now": 11,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Show more settings"
+   ],
+   "matches_now": 3,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     1013,
+     245
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Group",
+     "Brightness, Brightness"
+    ],
+    "Button",
+    "Show more settings"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "Group",
+     "Brightness, Brightness"
+    ],
+    "Button",
+    "Show more settings"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.c0458.4.45",
+ "snapshot": "snap/rec-settings-4-a.json"
+}

@@ -1,0 +1,190 @@
+{
+ "app": "files",
+ "k": 2,
+ "hint": "name:Name",
+ "time": "2026-10-25T09:02:23",
+ "window": {
+  "process": "explorer.exe",
+  "title": "Documents - File Explorer",
+  "pid": 26608,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 394314
+ },
+ "mouse_screen": [
+  480,
+  224
+ ],
+ "mouse_window": [
+  480,
+  224
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Name",
+ "auto": {
+  "pick": "name:Name",
+  "picked": {
+   "idx": 44,
+   "role": "SplitButton",
+   "name": "Name",
+   "automation_id": "System.ItemNameDisplay",
+   "bounds": {
+    "x": 251,
+    "y": 204,
+    "w": 459,
+    "h": 41
+   },
+   "handle": "67f0.4068840.0"
+  },
+  "picked_identity": [
+   "SplitButton",
+   "Name",
+   "System.ItemNameDisplay",
+   [
+    [
+     "Header",
+     "Header"
+    ],
+    [
+     "List",
+     "Items View"
+    ],
+    [
+     "Pane",
+     "Shell Folder View"
+    ],
+    [
+     "Pane",
+     "Documents"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 43,
+  "role": "SplitButton",
+  "name": "Name",
+  "automation_id": "System.ItemNameDisplay",
+  "bounds": {
+   "x": 251,
+   "y": 204,
+   "w": 459,
+   "h": 41
+  },
+  "handle": "67f0.4068840.0"
+ },
+ "target": {
+  "idx": 43,
+  "role": "SplitButton",
+  "name": "Name",
+  "automation_id": "System.ItemNameDisplay",
+  "bounds": {
+   "x": 251,
+   "y": 204,
+   "w": 459,
+   "h": 41
+  },
+  "handle": "67f0.4068840.0"
+ },
+ "walked_up": false,
+ "target_depth": 6,
+ "target_actions": [
+  "invoke",
+  "expand_collapse"
+ ],
+ "identity": [
+  "SplitButton",
+  "Name",
+  "System.ItemNameDisplay",
+  [
+   [
+    "Header",
+    "Header"
+   ],
+   [
+    "List",
+    "Items View"
+   ],
+   [
+    "Pane",
+    "Shell Folder View"
+   ],
+   [
+    "Pane",
+    "Documents"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "System.ItemNameDisplay",
+   "matches_now": 15,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "SplitButton",
+    "Name"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "SplitButton",
+    [
+     480,
+     224
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Header",
+     "Header"
+    ],
+    "SplitButton",
+    "Name"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "Header",
+     "Header"
+    ],
+    "SplitButton",
+    "Name"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "67f0.4068840.0",
+ "snapshot": "snap/rec-files-2-a.json"
+}

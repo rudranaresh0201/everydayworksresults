@@ -1,0 +1,182 @@
+{
+ "app": "files",
+ "k": 5,
+ "hint": "name:report-10",
+ "time": "2026-10-25T09:02:32",
+ "window": {
+  "process": "explorer.exe",
+  "title": "Documents - File Explorer",
+  "pid": 26608,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 394314
+ },
+ "mouse_screen": [
+  778,
+  788
+ ],
+ "mouse_window": [
+  778,
+  788
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:report-10",
+ "auto": {
+  "pick": "name:report-10",
+  "picked": {
+   "idx": 111,
+   "role": "ListItem",
+   "name": "report-10",
+   "automation_id": "12",
+   "bounds": {
+    "x": 272,
+    "y": 770,
+    "w": 1013,
+    "h": 37
+   },
+   "handle": "67f0.13312160.0"
+  },
+  "picked_identity": [
+   "ListItem",
+   "report-10",
+   "12",
+   [
+    [
+     "List",
+     "Items View"
+    ],
+    [
+     "Pane",
+     "Shell Folder View"
+    ],
+    [
+     "Pane",
+     "Documents"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": false,
+ "hit": {
+  "idx": 113,
+  "role": "Edit",
+  "name": "Date modified",
+  "automation_id": "System.DateModified",
+  "bounds": {
+   "x": 710,
+   "y": 775,
+   "w": 243,
+   "h": 29
+  },
+  "handle": "67f0.1331b230.0"
+ },
+ "target": {
+  "idx": 113,
+  "role": "Edit",
+  "name": "Date modified",
+  "automation_id": "System.DateModified",
+  "bounds": {
+   "x": 710,
+   "y": 775,
+   "w": 243,
+   "h": 29
+  },
+  "handle": "67f0.1331b230.0"
+ },
+ "walked_up": false,
+ "target_depth": 6,
+ "target_actions": [],
+ "identity": [
+  "Edit",
+  "Date modified",
+  "System.DateModified",
+  [
+   [
+    "ListItem",
+    "report-10"
+   ],
+   [
+    "List",
+    "Items View"
+   ],
+   [
+    "Pane",
+    "Shell Folder View"
+   ],
+   [
+    "Pane",
+    "Documents"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "System.DateModified",
+   "matches_now": 15,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Edit",
+    "Date modified"
+   ],
+   "matches_now": 14,
+   "kept": false
+  },
+  "role_position": {
+   "record": [
+    "Edit",
+    [
+     831,
+     789
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "ListItem",
+     "report-10"
+    ],
+    "Edit",
+    "Date modified"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "ListItem",
+     "report-10"
+    ],
+    "Edit",
+    "Date modified"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "67f0.1331b230.0",
+ "snapshot": "snap/rec-files-5-a.json"
+}

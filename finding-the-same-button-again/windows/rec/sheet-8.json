@@ -1,0 +1,148 @@
+{
+ "app": "sheet",
+ "k": 8,
+ "hint": "name:Sheet1",
+ "time": "2026-10-25T09:04:32",
+ "window": {
+  "process": "soffice.bin",
+  "title": "sheet-1000x10.ods — LibreOffice Calc",
+  "pid": 23380,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 394236
+ },
+ "mouse_screen": [
+  216,
+  845
+ ],
+ "mouse_window": [
+  216,
+  845
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Sheet1",
+ "auto": {
+  "pick": "name:Sheet1",
+  "picked": {
+   "idx": 47,
+   "role": "TabItem",
+   "name": "Sheet1",
+   "automation_id": null,
+   "bounds": {
+    "x": 169,
+    "y": 831,
+    "w": 95,
+    "h": 28
+   },
+   "handle": ""
+  },
+  "picked_identity": [
+   "TabItem",
+   "Sheet1",
+   null,
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 46,
+  "role": "TabItem",
+  "name": "Sheet1",
+  "automation_id": null,
+  "bounds": {
+   "x": 169,
+   "y": 831,
+   "w": 95,
+   "h": 28
+  },
+  "handle": ""
+ },
+ "target": {
+  "idx": 46,
+  "role": "TabItem",
+  "name": "Sheet1",
+  "automation_id": null,
+  "bounds": {
+   "x": 169,
+   "y": 831,
+   "w": 95,
+   "h": 28
+  },
+  "handle": ""
+ },
+ "walked_up": false,
+ "target_depth": 5,
+ "target_actions": [
+  "select"
+ ],
+ "identity": [
+  "TabItem",
+  "Sheet1",
+  null,
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "TabItem",
+    "Sheet1"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "TabItem",
+    [
+     216,
+     845
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "sheet-1000x10.ods — LibreOffice Calc"
+    ],
+    "TabItem",
+    "Sheet1"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "",
+ "snapshot": "snap/rec-sheet-8-a.json"
+}

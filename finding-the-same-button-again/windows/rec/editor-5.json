@@ -1,0 +1,148 @@
+{
+ "app": "editor",
+ "k": 5,
+ "hint": "role:Document",
+ "time": "2026-10-25T09:01:22",
+ "window": {
+  "process": "Notepad.exe",
+  "title": "editor-lines.txt - Notepad",
+  "pid": 26236,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 197732
+ },
+ "mouse_screen": [
+  550,
+  477
+ ],
+ "mouse_window": [
+  550,
+  477
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to role:Document",
+ "auto": {
+  "pick": "role:Document",
+  "picked": {
+   "idx": 2,
+   "role": "Document",
+   "name": "Text editor",
+   "automation_id": null,
+   "bounds": {
+    "x": 9,
+    "y": 112,
+    "w": 1082,
+    "h": 731
+   },
+   "handle": "2a.20442"
+  },
+  "picked_identity": [
+   "Document",
+   "Text editor",
+   null,
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 2,
+  "role": "Document",
+  "name": "Text editor",
+  "automation_id": null,
+  "bounds": {
+   "x": 9,
+   "y": 112,
+   "w": 1082,
+   "h": 731
+  },
+  "handle": "2a.20442"
+ },
+ "target": {
+  "idx": 2,
+  "role": "Document",
+  "name": "Text editor",
+  "automation_id": null,
+  "bounds": {
+   "x": 9,
+   "y": 112,
+   "w": 1082,
+   "h": 731
+  },
+  "handle": "2a.20442"
+ },
+ "walked_up": false,
+ "target_depth": 2,
+ "target_actions": [
+  "set_value"
+ ],
+ "identity": [
+  "Document",
+  "Text editor",
+  null,
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  },
+  "role_name": {
+   "record": [
+    "Document",
+    "Text editor"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Document",
+    [
+     550,
+     477
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "editor-lines.txt - Notepad"
+    ],
+    "Document",
+    "Text editor"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.20442",
+ "snapshot": "snap/rec-editor-5-a.json"
+}

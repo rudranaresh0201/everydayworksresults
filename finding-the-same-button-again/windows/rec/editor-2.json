@@ -1,0 +1,149 @@
+{
+ "app": "editor",
+ "k": 2,
+ "hint": "name:Add New Tab",
+ "time": "2026-10-25T09:01:15",
+ "window": {
+  "process": "Notepad.exe",
+  "title": "editor-lines.txt - Notepad",
+  "pid": 26236,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 197732
+ },
+ "mouse_screen": [
+  798,
+  41
+ ],
+ "mouse_window": [
+  798,
+  41
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Add New Tab",
+ "auto": {
+  "pick": "name:Add New Tab",
+  "picked": {
+   "idx": 12,
+   "role": "Button",
+   "name": "Add New Tab",
+   "automation_id": "AddButton",
+   "bounds": {
+    "x": 774,
+    "y": 23,
+    "w": 48,
+    "h": 36
+   },
+   "handle": "2a.30466.4.3"
+  },
+  "picked_identity": [
+   "Button",
+   "Add New Tab",
+   "AddButton",
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 12,
+  "role": "Button",
+  "name": "Add New Tab",
+  "automation_id": "AddButton",
+  "bounds": {
+   "x": 774,
+   "y": 23,
+   "w": 48,
+   "h": 36
+  },
+  "handle": "2a.30466.4.3"
+ },
+ "target": {
+  "idx": 12,
+  "role": "Button",
+  "name": "Add New Tab",
+  "automation_id": "AddButton",
+  "bounds": {
+   "x": 774,
+   "y": 23,
+   "w": 48,
+   "h": 36
+  },
+  "handle": "2a.30466.4.3"
+ },
+ "walked_up": false,
+ "target_depth": 4,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Add New Tab",
+  "AddButton",
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "AddButton",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Add New Tab"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     798,
+     41
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "editor-lines.txt - Notepad"
+    ],
+    "Button",
+    "Add New Tab"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.30466.4.3",
+ "snapshot": "snap/rec-editor-2-a.json"
+}

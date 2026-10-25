@@ -1,0 +1,149 @@
+{
+ "app": "settings",
+ "k": 8,
+ "hint": "name:Close Settings",
+ "time": "2026-10-25T09:03:32",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Settings",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 525054
+ },
+ "mouse_screen": [
+  1054,
+  25
+ ],
+ "mouse_window": [
+  1054,
+  25
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Close Settings",
+ "auto": {
+  "pick": "name:Close Settings",
+  "picked": {
+   "idx": 6,
+   "role": "Button",
+   "name": "Close Settings",
+   "automation_id": "Close",
+   "bounds": {
+    "x": 1020,
+    "y": 1,
+    "w": 69,
+    "h": 48
+   },
+   "handle": "2a.403fc.4.3"
+  },
+  "picked_identity": [
+   "Button",
+   "Close Settings",
+   "Close",
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 6,
+  "role": "Button",
+  "name": "Close Settings",
+  "automation_id": "Close",
+  "bounds": {
+   "x": 1020,
+   "y": 1,
+   "w": 69,
+   "h": 48
+  },
+  "handle": "2a.403fc.4.3"
+ },
+ "target": {
+  "idx": 6,
+  "role": "Button",
+  "name": "Close Settings",
+  "automation_id": "Close",
+  "bounds": {
+   "x": 1020,
+   "y": 1,
+   "w": 69,
+   "h": 48
+  },
+  "handle": "2a.403fc.4.3"
+ },
+ "walked_up": false,
+ "target_depth": 2,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Close Settings",
+  "Close",
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "Close",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Close Settings"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     1054,
+     25
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "Settings"
+    ],
+    "Button",
+    "Close Settings"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.403fc.4.3",
+ "snapshot": "snap/rec-settings-8-a.json"
+}

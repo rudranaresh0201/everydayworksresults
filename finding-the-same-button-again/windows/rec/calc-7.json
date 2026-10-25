@@ -1,0 +1,149 @@
+{
+ "app": "calc",
+ "k": 7,
+ "hint": "id:CalculatorResults",
+ "time": "2026-10-25T09:00:28",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Calculator",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 66652
+ },
+ "mouse_screen": [
+  319,
+  223
+ ],
+ "mouse_window": [
+  319,
+  223
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to id:CalculatorResults",
+ "auto": {
+  "pick": "id:CalculatorResults",
+  "picked": {
+   "idx": 14,
+   "role": "Text",
+   "name": "Display is 0",
+   "automation_id": "CalculatorResults",
+   "bounds": {
+    "x": 11,
+    "y": 160,
+    "w": 616,
+    "h": 127
+   },
+   "handle": "2a.20460.4.a"
+  },
+  "picked_identity": [
+   "Text",
+   "Display is 0",
+   "CalculatorResults",
+   []
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 14,
+  "role": "Text",
+  "name": "Display is 0",
+  "automation_id": "CalculatorResults",
+  "bounds": {
+   "x": 11,
+   "y": 160,
+   "w": 616,
+   "h": 127
+  },
+  "handle": "2a.20460.4.a"
+ },
+ "target": {
+  "idx": 14,
+  "role": "Text",
+  "name": "Display is 0",
+  "automation_id": "CalculatorResults",
+  "bounds": {
+   "x": 11,
+   "y": 160,
+   "w": 616,
+   "h": 127
+  },
+  "handle": "2a.20460.4.a"
+ },
+ "walked_up": false,
+ "target_depth": 4,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Text",
+  "Display is 0",
+  "CalculatorResults",
+  []
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "CalculatorResults",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Text",
+    "Display is 0"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Text",
+    [
+     319,
+     223
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Window",
+     "Calculator"
+    ],
+    "Text",
+    "Display is 0"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": null,
+   "matches_now": 0,
+   "kept": false
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.20460.4.a",
+ "snapshot": "snap/rec-calc-7-a.json"
+}

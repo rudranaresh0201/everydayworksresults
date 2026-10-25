@@ -1,0 +1,268 @@
+label: B-win
+2026-10-25T08:59:57.8610588+05:30
+windows: Windows 10 Home Single Language 25H2 build 26200.9711
+cpu: Intel(R) Core(TM) Ultra 5 125H (18 logical)
+ram MB: 7697
+power: AC; plan: Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+screen (logical): 1280x720; scaling: 150%
+libreoffice: 26.8.1.1
+python: 3.11.9
+dumper: 5b6808b6ea70f0ac
+
+================ calc ================
+calc-1: Button 'Seven' id=num7Button
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+calc-2: Button 'Plus' id=plusButton
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+calc-3: Button 'Equals' id=equalButton
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+calc-4: Button 'Backspace' id=backSpaceButton
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+calc-5: Button 'Clear' id=clearButton
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+calc-6: Button 'Percent' id=percentButton
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+calc-7: Text 'Display is 0' id=CalculatorResults
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+calc-8: Button 'Open Navigation' id=TogglePaneButton
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+--- same
+same     calc-1 Button 'Seven' id=num7Button                  automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     calc-2 Button 'Plus' id=plusButton                   automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     calc-3 Button 'Equals' id=equalButton                automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     calc-4 Button 'Backspace' id=backSpaceButton         automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     calc-5 Button 'Clear' id=clearButton                 automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     calc-6 Button 'Percent' id=percentButton             automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     calc-7 Text 'Display is 0' id=CalculatorResults      automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     calc-8 Button 'Open Navigation' id=TogglePaneButton  automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+--- resize
+resize   calc-1 Button 'Seven' id=num7Button                  automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   calc-2 Button 'Plus' id=plusButton                   automation_id=found  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=found
+resize   calc-3 Button 'Equals' id=equalButton                automation_id=found  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=found
+resize   calc-4 Button 'Backspace' id=backSpaceButton         automation_id=found  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=found
+resize   calc-5 Button 'Clear' id=clearButton                 automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   calc-6 Button 'Percent' id=percentButton             automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   calc-7 Text 'Display is 0' id=CalculatorResults      automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+resize   calc-8 Button 'Open Navigation' id=TogglePaneButton  automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+--- restart
+restart  calc-1 Button 'Seven' id=num7Button                  automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  calc-2 Button 'Plus' id=plusButton                   automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  calc-3 Button 'Equals' id=equalButton                automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  calc-4 Button 'Backspace' id=backSpaceButton         automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  calc-5 Button 'Clear' id=clearButton                 automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  calc-6 Button 'Percent' id=percentButton             automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  calc-7 Text 'Display is 0' id=CalculatorResults      automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  calc-8 Button 'Open Navigation' id=TogglePaneButton  automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+--- reorder
+reorder  calc-1 Button 'Seven' id=num7Button                  automation_id=found  role_name=found  role_position=wrong  anchor_relative=found  anchor_skip_window=found
+reorder  calc-2 Button 'Plus' id=plusButton                   automation_id=found  role_name=found  role_position=wrong  anchor_relative=found  anchor_skip_window=found
+reorder  calc-3 Button 'Equals' id=equalButton                automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  calc-4 Button 'Backspace' id=backSpaceButton         automation_id=found  role_name=found  role_position=wrong  anchor_relative=found  anchor_skip_window=found
+reorder  calc-5 Button 'Clear' id=clearButton                 automation_id=found  role_name=found  role_position=wrong  anchor_relative=found  anchor_skip_window=found
+reorder  calc-6 Button 'Percent' id=percentButton             automation_id=missing  role_name=missing  role_position=unverified  anchor_relative=missing  anchor_skip_window=missing  [truth unknown: 0 candidates]
+reorder  calc-7 Text 'Display is 0' id=CalculatorResults      automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+reorder  calc-8 Button 'Open Navigation' id=TogglePaneButton  automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+
+================ editor ================
+editor-1: MenuItem 'File' id=File
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+editor-2: Button 'Add New Tab' id=AddButton
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+editor-3: Button 'Bold (Ctrl+B)'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+editor-4: Button 'Settings' id=SettingsButton
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+editor-5: Document 'Text editor'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+editor-6: Button 'Close Tab' id=CloseButton
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+editor-7: Button 'Minimize'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+editor-8: Button 'Close'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+--- same
+same     editor-1 MenuItem 'File' id=File                       automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     editor-2 Button 'Add New Tab' id=AddButton             automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     editor-3 Button 'Bold (Ctrl+B)'                        automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     editor-4 Button 'Settings' id=SettingsButton           automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     editor-5 Document 'Text editor'                        automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     editor-6 Button 'Close Tab' id=CloseButton             automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     editor-7 Button 'Minimize'                             automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     editor-8 Button 'Close'                                automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+--- resize
+resize   editor-1 MenuItem 'File' id=File                       automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+resize   editor-2 Button 'Add New Tab' id=AddButton             automation_id=found  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=not recorded
+resize   editor-3 Button 'Bold (Ctrl+B)'                        automation_id=not recorded  role_name=missing  role_position=missing  anchor_relative=missing  anchor_skip_window=not recorded  [truth unknown: 0 candidates]
+resize   editor-4 Button 'Settings' id=SettingsButton           automation_id=missing  role_name=missing  role_position=missing  anchor_relative=missing  anchor_skip_window=not recorded  [truth unknown: 0 candidates]
+resize   editor-5 Document 'Text editor'                        automation_id=not recorded  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=not recorded
+resize   editor-6 Button 'Close Tab' id=CloseButton             automation_id=found  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=found
+resize   editor-7 Button 'Minimize'                             automation_id=not recorded  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=not recorded
+resize   editor-8 Button 'Close'                                automation_id=not recorded  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=not recorded
+--- restart
+restart  editor-1 MenuItem 'File' id=File                       automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  editor-2 Button 'Add New Tab' id=AddButton             automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  editor-3 Button 'Bold (Ctrl+B)'                        automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  editor-4 Button 'Settings' id=SettingsButton           automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  editor-5 Document 'Text editor'                        automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  editor-6 Button 'Close Tab' id=CloseButton             automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  editor-7 Button 'Minimize'                             automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  editor-8 Button 'Close'                                automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+--- reorder
+reorder  editor-1 MenuItem 'File' id=File                       automation_id=found  role_name=found  role_position=found  anchor_relative=missing  anchor_skip_window=not recorded
+reorder  editor-2 Button 'Add New Tab' id=AddButton             automation_id=found  role_name=found  role_position=found  anchor_relative=missing  anchor_skip_window=not recorded
+reorder  editor-3 Button 'Bold (Ctrl+B)'                        automation_id=not recorded  role_name=found  role_position=found  anchor_relative=missing  anchor_skip_window=not recorded
+reorder  editor-4 Button 'Settings' id=SettingsButton           automation_id=found  role_name=found  role_position=found  anchor_relative=missing  anchor_skip_window=not recorded
+reorder  editor-5 Document 'Text editor'                        automation_id=not recorded  role_name=found  role_position=found  anchor_relative=missing  anchor_skip_window=not recorded
+reorder  editor-6 Button 'Close Tab' id=CloseButton             automation_id=unverified  role_name=unverified  role_position=unverified  anchor_relative=missing  anchor_skip_window=missing  [truth unknown: 0 candidates]
+reorder  editor-7 Button 'Minimize'                             automation_id=not recorded  role_name=found  role_position=found  anchor_relative=missing  anchor_skip_window=not recorded
+reorder  editor-8 Button 'Close'                                automation_id=not recorded  role_name=found  role_position=found  anchor_relative=missing  anchor_skip_window=not recorded
+
+================ files ================
+files-1: RadioButton 'Details' id=ViewMode_Details
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+files-2: SplitButton 'Name' id=System.ItemNameDisplay
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+files-3: Button 'Filter dropdown' id=DropDown
+   kept: role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+files-4: Edit 'Date modified' id=System.DateModified
+   kept: role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+files-5: Edit 'Date modified' id=System.DateModified
+   kept: role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+files-6: Edit 'Date modified' id=System.DateModified
+   kept: role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+files-7: TreeItem 'Home'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+files-8: TreeItem 'This PC'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+--- same
+same     files-1 RadioButton 'Details' id=ViewMode_Details     automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     files-2 SplitButton 'Name' id=System.ItemNameDisplay  automation_id=ambiguous  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     files-3 Button 'Filter dropdown' id=DropDown          automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     files-4 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     files-5 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     files-6 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     files-7 TreeItem 'Home'                               automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     files-8 TreeItem 'This PC'                            automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+--- resize
+resize   files-1 RadioButton 'Details' id=ViewMode_Details     automation_id=found  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=found
+resize   files-2 SplitButton 'Name' id=System.ItemNameDisplay  automation_id=ambiguous  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   files-3 Button 'Filter dropdown' id=DropDown          automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   files-4 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   files-5 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   files-6 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   files-7 TreeItem 'Home'                               automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   files-8 TreeItem 'This PC'                            automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+--- restart
+restart  files-1 RadioButton 'Details' id=ViewMode_Details     automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  files-2 SplitButton 'Name' id=System.ItemNameDisplay  automation_id=ambiguous  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  files-3 Button 'Filter dropdown' id=DropDown          automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  files-4 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  files-5 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  files-6 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  files-7 TreeItem 'Home'                               automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  files-8 TreeItem 'This PC'                            automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+--- reorder
+reorder  files-1 RadioButton 'Details' id=ViewMode_Details     automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  files-2 SplitButton 'Name' id=System.ItemNameDisplay  automation_id=ambiguous  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  files-3 Button 'Filter dropdown' id=DropDown          automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  files-4 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  files-5 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  files-6 Edit 'Date modified' id=System.DateModified   automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  files-7 TreeItem 'Home'                               automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  files-8 TreeItem 'This PC'                            automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+
+================ settings ================
+settings-1: Button 'System'  (walked up from Text 'System')
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+settings-2: 'name:Bluetooth & devices' is not a visible element in this window; skipped
+settings-3: 'name:Network & internet' is not a visible element in this window; skipped
+settings-4: Button 'Show more settings' id=EntityItemButton  (walked up from Text 'Brightness')
+   kept: role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+settings-5: Text 'Night light'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+settings-6: Text 'Scale'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+settings-7: Button 'Back' id=NavigationViewBackButton
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+settings-8: Button 'Close Settings' id=Close
+   kept: automation_id, role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+--- same
+same     settings-1 Button 'System'                               automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     settings-4 Button 'Show more settings' id=EntityItemButton automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     settings-5 Text 'Night light'                            automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     settings-6 Text 'Scale'                                  automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     settings-7 Button 'Back' id=NavigationViewBackButton     automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     settings-8 Button 'Close Settings' id=Close              automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+--- resize
+resize   settings-1 Button 'System'                               automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+resize   settings-4 Button 'Show more settings' id=EntityItemButton automation_id=ambiguous  role_name=ambiguous  role_position=missing  anchor_relative=found  anchor_skip_window=found
+resize   settings-5 Text 'Night light'                            automation_id=not recorded  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=found
+resize   settings-6 Text 'Scale'                                  automation_id=not recorded  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=found
+resize   settings-7 Button 'Back' id=NavigationViewBackButton     automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+resize   settings-8 Button 'Close Settings' id=Close              automation_id=found  role_name=found  role_position=missing  anchor_relative=found  anchor_skip_window=not recorded
+--- restart
+restart  settings-1 Button 'System'                               automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  settings-4 Button 'Show more settings' id=EntityItemButton automation_id=ambiguous  role_name=ambiguous  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  settings-5 Text 'Night light'                            automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  settings-6 Text 'Scale'                                  automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  settings-7 Button 'Back' id=NavigationViewBackButton     automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  settings-8 Button 'Close Settings' id=Close              automation_id=found  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+--- reorder
+settings: reorder not sensible (brief: 'where it makes sense')
+
+================ sheet ================
+sheet-1: MenuItem 'File'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+sheet-2: MenuItem 'Format'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+sheet-3: Button 'Bold'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+sheet-4: SplitButton 'Save'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+sheet-5: Edit 'A1'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+sheet-6: Button 'Function Wizard'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+sheet-7: Button 'Add'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+sheet-8: TabItem 'Sheet1'
+   kept: role_name, role_position, anchor_relative  -> two-strategy rule PASS; handle equal 1 s later: True
+--- same
+same     sheet-1 MenuItem 'File'                               automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     sheet-2 MenuItem 'Format'                             automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     sheet-3 Button 'Bold'                                 automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     sheet-4 SplitButton 'Save'                            automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     sheet-5 Edit 'A1'                                     automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     sheet-6 Button 'Function Wizard'                      automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+same     sheet-7 Button 'Add'                                  automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+same     sheet-8 TabItem 'Sheet1'                              automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+--- resize
+resize   sheet-1 MenuItem 'File'                               automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+resize   sheet-2 MenuItem 'Format'                             automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+resize   sheet-3 Button 'Bold'                                 automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   sheet-4 SplitButton 'Save'                            automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   sheet-5 Edit 'A1'                                     automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   sheet-6 Button 'Function Wizard'                      automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+resize   sheet-7 Button 'Add'                                  automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+resize   sheet-8 TabItem 'Sheet1'                              automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+--- restart
+restart  sheet-1 MenuItem 'File'                               automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  sheet-2 MenuItem 'Format'                             automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  sheet-3 Button 'Bold'                                 automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  sheet-4 SplitButton 'Save'                            automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  sheet-5 Edit 'A1'                                     automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  sheet-6 Button 'Function Wizard'                      automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+restart  sheet-7 Button 'Add'                                  automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+restart  sheet-8 TabItem 'Sheet1'                              automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=not recorded
+--- reorder
+reorder  sheet-1 MenuItem 'File'                               automation_id=not recorded  role_name=found  role_position=found  anchor_relative=missing  anchor_skip_window=not recorded
+reorder  sheet-2 MenuItem 'Format'                             automation_id=not recorded  role_name=found  role_position=found  anchor_relative=missing  anchor_skip_window=not recorded
+reorder  sheet-3 Button 'Bold'                                 automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  sheet-4 SplitButton 'Save'                            automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  sheet-5 Edit 'A1'                                     automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  sheet-6 Button 'Function Wizard'                      automation_id=not recorded  role_name=found  role_position=found  anchor_relative=found  anchor_skip_window=found
+reorder  sheet-7 Button 'Add'                                  automation_id=not recorded  role_name=found  role_position=found  anchor_relative=missing  anchor_skip_window=not recorded
+reorder  sheet-8 TabItem 'Sheet1'                              automation_id=not recorded  role_name=found  role_position=found  anchor_relative=missing  anchor_skip_window=not recorded
+wrote C:\fsb-run\out\analysis.md (38 recordings, 604 verdicts)
+
+FINISHED. Results: C:\fsb-run\B-win-results.zip

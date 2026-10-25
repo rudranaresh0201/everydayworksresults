@@ -1,0 +1,166 @@
+{
+ "app": "calc",
+ "k": 3,
+ "hint": "name:Equals",
+ "time": "2026-10-25T09:00:21",
+ "window": {
+  "process": "ApplicationFrameHost.exe",
+  "title": "Calculator",
+  "pid": 10756,
+  "toolkit": "Win32",
+  "active": true,
+  "screen_rect": [
+   0,
+   0,
+   1100,
+   900
+  ],
+  "hwnd": 66652
+ },
+ "mouse_screen": [
+  547,
+  840
+ ],
+ "mouse_window": [
+  547,
+  840
+ ],
+ "origin": {
+  "rule": "UIA window rectangle (dumper)",
+  "origin": [
+   0,
+   0
+  ]
+ },
+ "picked_by": "auto: mouse moved by the recorder to name:Equals",
+ "auto": {
+  "pick": "name:Equals",
+  "picked": {
+   "idx": 35,
+   "role": "Button",
+   "name": "Equals",
+   "automation_id": "equalButton",
+   "bounds": {
+    "x": 473,
+    "y": 796,
+    "w": 148,
+    "h": 88
+   },
+   "handle": "2a.20460.4.30"
+  },
+  "picked_identity": [
+   "Button",
+   "Equals",
+   "equalButton",
+   [
+    [
+     "Group",
+     "Standard operators"
+    ]
+   ]
+  ]
+ },
+ "hit_agrees_with_pick": true,
+ "hit": {
+  "idx": 35,
+  "role": "Button",
+  "name": "Equals",
+  "automation_id": "equalButton",
+  "bounds": {
+   "x": 473,
+   "y": 796,
+   "w": 148,
+   "h": 88
+  },
+  "handle": "2a.20460.4.30"
+ },
+ "target": {
+  "idx": 35,
+  "role": "Button",
+  "name": "Equals",
+  "automation_id": "equalButton",
+  "bounds": {
+   "x": 473,
+   "y": 796,
+   "w": 148,
+   "h": 88
+  },
+  "handle": "2a.20460.4.30"
+ },
+ "walked_up": false,
+ "target_depth": 5,
+ "target_actions": [
+  "invoke"
+ ],
+ "identity": [
+  "Button",
+  "Equals",
+  "equalButton",
+  [
+   [
+    "Group",
+    "Standard operators"
+   ]
+  ]
+ ],
+ "strategies": {
+  "automation_id": {
+   "record": "equalButton",
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_name": {
+   "record": [
+    "Button",
+    "Equals"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "role_position": {
+   "record": [
+    "Button",
+    [
+     547,
+     840
+    ]
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_relative": {
+   "record": [
+    [
+     "Group",
+     "Standard operators"
+    ],
+    "Button",
+    "Equals"
+   ],
+   "matches_now": 1,
+   "kept": true
+  },
+  "anchor_skip_window": {
+   "record": [
+    [
+     "Group",
+     "Standard operators"
+    ],
+    "Button",
+    "Equals"
+   ],
+   "matches_now": 1,
+   "kept": true
+  }
+ },
+ "kept": [
+  "automation_id",
+  "role_name",
+  "role_position",
+  "anchor_relative"
+ ],
+ "passes_two_rule": true,
+ "id_on_same_box_ancestor": null,
+ "handle_again_1s": "2a.20460.4.30",
+ "snapshot": "snap/rec-calc-3-a.json"
+}
