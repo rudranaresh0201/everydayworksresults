@@ -1,0 +1,12 @@
+<!doctype html>
+<title>Habit ARIA test</title>
+<button id="save-btn" class="btn primary" data-testid="save-btn" aria-expanded="false" aria-controls="panel" aria-describedby="hint" aria-haspopup="menu">Save</button>
+<span id="hint">Saves the draft</span>
+<div id="panel" hidden>Panel</div>
+<input id="q" aria-label="Search" aria-required="true" aria-invalid="true" placeholder="type here">
+<open-widget></open-widget>
+<closed-widget></closed-widget>
+<script>
+customElements.define('open-widget', class extends HTMLElement { constructor() { super(); this.attachShadow({mode: 'open'}).innerHTML = '<button>Shadow button open</button>'; } });
+customElements.define('closed-widget', class extends HTMLElement { constructor() { super(); this.attachShadow({mode: 'closed'}).innerHTML = '<button>Shadow button closed</button>'; } });
+</script>

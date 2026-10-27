@@ -1,0 +1,370 @@
+{
+ "form": {
+  "submit": {
+   "control_type": "Button",
+   "localized_type": "button",
+   "name": "Submit",
+   "automation_id": "submit",
+   "class_name": "",
+   "framework": "Chrome",
+   "aria_role": "button",
+   "aria_properties": "readonly=true;expanded=false;multiline=false;multiselectable=false;required=false;hasactions=false",
+   "help_text": "",
+   "full_description": "",
+   "is_required_for_form": false,
+   "is_data_valid_for_form": true,
+   "keyboard_focusable": true,
+   "patterns": [
+    "Invoke"
+   ],
+   "legacy_default_action": "Press",
+   "value": "",
+   "expand_collapse_state": 3,
+   "described_by": [],
+   "controller_for": []
+  },
+  "div_button": {
+   "control_type": "Button",
+   "localized_type": "button",
+   "name": "Fake button made from a div",
+   "automation_id": "fake",
+   "class_name": "",
+   "framework": "Chrome",
+   "aria_role": "button",
+   "aria_properties": "readonly=true;expanded=false;multiline=false;multiselectable=false;required=false;hasactions=false",
+   "help_text": "",
+   "full_description": "",
+   "is_required_for_form": false,
+   "is_data_valid_for_form": false,
+   "keyboard_focusable": true,
+   "patterns": [
+    "Invoke"
+   ],
+   "legacy_default_action": "Press",
+   "value": "",
+   "expand_collapse_state": 3,
+   "described_by": [],
+   "controller_for": []
+  },
+  "amount": {
+   "control_type": "Edit",
+   "localized_type": "edit",
+   "name": "Amount",
+   "automation_id": "amount",
+   "class_name": "",
+   "framework": "Chrome",
+   "aria_role": "textbox",
+   "aria_properties": "expanded=false;multiline=false;multiselectable=false;required=false;hasactions=false",
+   "help_text": "",
+   "full_description": "",
+   "is_required_for_form": false,
+   "is_data_valid_for_form": true,
+   "keyboard_focusable": true,
+   "patterns": [
+    "Value"
+   ],
+   "legacy_default_action": "",
+   "value": "",
+   "expand_collapse_state": 3,
+   "described_by": [],
+   "controller_for": []
+  },
+  "category": {
+   "control_type": "ComboBox",
+   "localized_type": "combo box",
+   "name": "Category",
+   "automation_id": "cat",
+   "class_name": "",
+   "framework": "Chrome",
+   "aria_role": "combobox",
+   "aria_properties": "expanded=false;haspopup=menu;multiline=false;multiselectable=false;posinset=1;required=false;setsize=2;hasactions=false",
+   "help_text": "",
+   "full_description": "",
+   "is_required_for_form": false,
+   "is_data_valid_for_form": true,
+   "keyboard_focusable": true,
+   "patterns": [
+    "Value",
+    "ExpandCollapse"
+   ],
+   "legacy_default_action": "Expand",
+   "value": "Travel",
+   "expand_collapse_state": 0,
+   "described_by": [],
+   "controller_for": []
+  }
+ },
+ "msaa_on_form_with_flag": {
+  "reader": "msaa",
+  "ok": true,
+  "nodes": 244,
+  "walk_ms": 275.9,
+  "web_doc_descendants": 10,
+  "marker_found": true,
+  "errors": 0,
+  "most_children": [
+   29,
+   16,
+   ""
+  ],
+  "roles": {
+   "16": 87,
+   "43": 61,
+   "8": 49,
+   "57": 12,
+   "41": 9,
+   "10": 5,
+   "42": 4,
+   "51": 3,
+   "20": 3,
+   "21": 3,
+   "22": 3,
+   "60": 2
+  }
+ },
+ "native_calculator_equals": {
+  "control_type": "Button",
+  "localized_type": "button",
+  "name": "Equals",
+  "automation_id": "equalButton",
+  "class_name": "Button",
+  "framework": "XAML",
+  "aria_role": "",
+  "aria_properties": "",
+  "help_text": "",
+  "full_description": "",
+  "is_required_for_form": false,
+  "is_data_valid_for_form": true,
+  "keyboard_focusable": true,
+  "patterns": [
+   "Invoke"
+  ],
+  "legacy_default_action": "Press",
+  "value": "",
+  "expand_collapse_state": 3,
+  "described_by": [],
+  "controller_for": []
+ },
+ "vscode_explorer": {
+  "control_type": "TabItem",
+  "localized_type": "tab item",
+  "name": "Explorer (Ctrl+Shift+E)",
+  "automation_id": "",
+  "class_name": "action-item icon checked",
+  "framework": "Chrome",
+  "aria_role": "tab",
+  "aria_properties": "readonly=true;expanded=true;multiline=false;multiselectable=false;required=false;selected=true;hasactions=false",
+  "help_text": "",
+  "full_description": "",
+  "is_required_for_form": false,
+  "is_data_valid_for_form": false,
+  "keyboard_focusable": true,
+  "patterns": [
+   "ExpandCollapse",
+   "SelectionItem"
+  ],
+  "legacy_default_action": "Switch",
+  "value": "",
+  "expand_collapse_state": 1,
+  "described_by": [],
+  "controller_for": []
+ },
+ "press": {
+  "submit": {
+   "invoked": true,
+   "window_title_after": "Pressed: Submit - Google Chrome"
+  },
+  "div_button": {
+   "invoked": true,
+   "window_title_after": "Pressed: Fake - Google Chrome"
+  }
+ },
+ "aria": {
+  "save_button": {
+   "control_type": "Button",
+   "localized_type": "button",
+   "name": "Save",
+   "automation_id": "save-btn",
+   "class_name": "btn primary",
+   "framework": "Chrome",
+   "aria_role": "button",
+   "aria_properties": "readonly=true;expanded=false;haspopup=menu;multiline=false;multiselectable=false;required=false;hasactions=false",
+   "help_text": "",
+   "full_description": "Saves the draft",
+   "is_required_for_form": false,
+   "is_data_valid_for_form": true,
+   "keyboard_focusable": true,
+   "patterns": [
+    "ExpandCollapse"
+   ],
+   "legacy_default_action": "Press",
+   "value": "",
+   "expand_collapse_state": 0,
+   "described_by": [],
+   "controller_for": []
+  },
+  "search_input": {
+   "control_type": "Edit",
+   "localized_type": "edit",
+   "name": "Search",
+   "automation_id": "q",
+   "class_name": "",
+   "framework": "Chrome",
+   "aria_role": "textbox",
+   "aria_properties": "expanded=false;invalid=true;multiline=false;multiselectable=false;required=true;hasactions=false",
+   "help_text": "type here",
+   "full_description": "",
+   "is_required_for_form": true,
+   "is_data_valid_for_form": false,
+   "keyboard_focusable": true,
+   "patterns": [
+    "Value"
+   ],
+   "legacy_default_action": "",
+   "value": "",
+   "expand_collapse_state": 3,
+   "described_by": [],
+   "controller_for": []
+  },
+  "shadow_open": {
+   "control_type": "Button",
+   "localized_type": "button",
+   "name": "Shadow button open",
+   "automation_id": "",
+   "class_name": "",
+   "framework": "Chrome",
+   "aria_role": "button",
+   "aria_properties": "readonly=true;expanded=false;multiline=false;multiselectable=false;required=false;hasactions=false",
+   "help_text": "",
+   "full_description": "",
+   "is_required_for_form": false,
+   "is_data_valid_for_form": true,
+   "keyboard_focusable": true,
+   "patterns": [
+    "Invoke"
+   ],
+   "legacy_default_action": "Press",
+   "value": "",
+   "expand_collapse_state": 3,
+   "described_by": [],
+   "controller_for": []
+  },
+  "shadow_closed": {
+   "control_type": "Button",
+   "localized_type": "button",
+   "name": "Shadow button closed",
+   "automation_id": "",
+   "class_name": "",
+   "framework": "Chrome",
+   "aria_role": "button",
+   "aria_properties": "readonly=true;expanded=false;multiline=false;multiselectable=false;required=false;hasactions=false",
+   "help_text": "",
+   "full_description": "",
+   "is_required_for_form": false,
+   "is_data_valid_for_form": true,
+   "keyboard_focusable": true,
+   "patterns": [
+    "Invoke"
+   ],
+   "legacy_default_action": "Press",
+   "value": "",
+   "expand_collapse_state": 3,
+   "described_by": [],
+   "controller_for": []
+  },
+  "document": {
+   "control_type": "Document",
+   "localized_type": "document",
+   "name": "Habit ARIA test",
+   "automation_id": "RootWebArea",
+   "class_name": "",
+   "framework": "Chrome",
+   "aria_role": "document",
+   "aria_properties": "readonly=true;expanded=false;multiline=false;multiselectable=false;required=false;hasactions=false",
+   "help_text": "",
+   "full_description": "",
+   "is_required_for_form": false,
+   "is_data_valid_for_form": false,
+   "keyboard_focusable": true,
+   "patterns": [
+    "Value"
+   ],
+   "legacy_default_action": "",
+   "value": "file:///C:/Users/Rudra/exp-win/pages-bea/aria.html",
+   "expand_collapse_state": 3,
+   "described_by": [],
+   "controller_for": []
+  },
+  "address_bar": {
+   "control_type": "Edit",
+   "localized_type": "edit",
+   "name": "Address and search bar",
+   "automation_id": "view_1012",
+   "class_name": "OmniboxViewViews",
+   "framework": "Chrome",
+   "aria_role": "textbox",
+   "aria_properties": "expanded=false;multiline=false;multiselectable=false;required=false;hasactions=false",
+   "help_text": "Search Google or type a URL",
+   "full_description": "",
+   "is_required_for_form": false,
+   "is_data_valid_for_form": false,
+   "keyboard_focusable": true,
+   "patterns": [
+    "Value"
+   ],
+   "legacy_default_action": "",
+   "value": "C:/Users/Rudra/exp-win/pages-bea/aria.html",
+   "expand_collapse_state": 3,
+   "described_by": [],
+   "controller_for": []
+  },
+  "data_testid_anywhere": null
+ },
+ "wikipedia": {
+  "plain": {
+   "nodes": 1990,
+   "depth": 19,
+   "n": 10,
+   "median_ms": 2377.7,
+   "min_ms": 2234.6,
+   "max_ms": 2838.1,
+   "json_bytes": 631838,
+   "gzip_bytes": 76694,
+   "failed": 0
+  },
+  "cachetree": {
+   "nodes": 1990,
+   "depth": 19,
+   "n": 10,
+   "median_ms": 148.0,
+   "min_ms": 144.7,
+   "max_ms": 149.6,
+   "json_bytes": 631828,
+   "gzip_bytes": 76690,
+   "failed": 0
+  },
+  "window_title": "Accessibility - Wikipedia - Google Chrome"
+ },
+ "spa_github": {
+  "before_title": "GitHub - rust-lang/rust: Empowering everyone to build reliable and efficient software. · GitHub - Google Chrome",
+  "before_url": "https://github.com/rust-lang/rust",
+  "link_found": true,
+  "link_name": "library, (Directory)",
+  "invoked": true,
+  "after_title": "rust/library at main · rust-lang/rust · GitHub - Google Chrome",
+  "after_url": "https://github.com/rust-lang/rust/tree/main/library",
+  "document_name_after": "rust/library at main · rust-lang/rust · GitHub",
+  "heading_library": true
+ },
+ "github_nodes": {
+  "nodes": 425,
+  "depth": 18,
+  "n": 3,
+  "median_ms": 564.3,
+  "min_ms": 555.1,
+  "max_ms": 753.8,
+  "json_bytes": 124473,
+  "gzip_bytes": 12319,
+  "failed": 0
+ }
+}

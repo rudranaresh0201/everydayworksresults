@@ -1,0 +1,15 @@
+{"subject": "chrome", "rep": 0, "found_at_s": 0.5, "stage": "reads", "reads": [[0.0, 36, false], [0.5, 45, true]]}
+{"subject": "chrome", "rep": 1, "found_at_s": 0.5, "stage": "reads", "reads": [[0.0, 37, false], [0.5, 45, true]]}
+{"subject": "chrome", "rep": 2, "found_at_s": 0.5, "stage": "reads", "reads": [[0.0, 37, false], [0.5, 45, true]]}
+{"subject": "chrome", "rep": 3, "found_at_s": 0.5, "stage": "reads", "reads": [[0.0, 37, false], [0.5, 45, true]]}
+{"subject": "chrome", "rep": 4, "found_at_s": 0.5, "stage": "reads", "reads": [[0.0, 37, false], [0.5, 45, true]]}
+{"subject": "chrome", "rep": 5, "found_at_s": 0.5, "stage": "reads", "reads": [[0.0, 37, false], [0.5, 45, true]]}
+{"subject": "chrome", "rep": 6, "found_at_s": 0.52, "stage": "reads", "reads": [[0.02, 37, false], [0.52, 45, true]]}
+{"subject": "chrome", "rep": 7, "found_at_s": 0.53, "stage": "reads", "reads": [[0.02, 37, false], [0.53, 45, true]]}
+{"subject": "chrome", "rep": 8, "found_at_s": 0.5, "stage": "reads", "reads": [[0.0, 37, false], [0.5, 45, true]]}
+{"subject": "chrome", "rep": 9, "found_at_s": 0.5, "stage": "reads", "reads": [[0.0, 37, false], [0.5, 45, true]]}
+{"subject": "edge", "rep": 0, "found_at_s": 0.53, "stage": "reads", "reads": [[0.03, 50, false], [0.53, 58, true]]}
+{"subject": "edge", "rep": 1, "found_at_s": 0.52, "stage": "reads", "reads": [[0.02, 50, false], [0.52, 58, true]]}
+{"subject": "edge", "rep": 2, "found_at_s": 0.52, "stage": "reads", "reads": [[0.02, 50, false], [0.52, 58, true]]}
+{"subject": "edge", "rep": 3, "found_at_s": 0.5, "stage": "reads", "reads": [[0.0, 50, false], [0.5, 58, true]]}
+{"subject": "edge", "rep": 4, "found_at_s": 0.53, "stage": "reads", "reads": [[0.03, 50, false], [0.53, 58, true]]}
