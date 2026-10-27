@@ -1,0 +1,4 @@
+{"ready":true,"mono_ms":10895601.342,"targets":[":1.4"]}
+{"mono_ms":10897012.250,"event":"object:children-changed:add","d1":0,"d2":0,"handle":":1.4/org/gnome/Calculator/a11y/338eebf9_6310_4792_91f8_930143b37b7a"}
+{"mono_ms":10897012.305,"event":"object:state-changed:sensitive","d1":1,"d2":0,"handle":":1.4/org/gnome/Calculator/a11y/f2b440a0_d674_4f36_8339_917c7bd8d13a"}
+{"mono_ms":10897012.315,"event":"object:text-changed:insert","d1":0,"d2":1,"handle":":1.4/org/gnome/Calculator/a11y/af05a7b8_2351_48d7_b15b_c1d510f9decc"}

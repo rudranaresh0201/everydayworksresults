@@ -1,0 +1,3 @@
+{"i":0,"method":"composite","ok":true,"ms":1.924,"t_ms":2.1,"w":700,"h":300,"file":null,"err":""}
+{"i":1,"method":"composite-held-pixmap","ok":true,"ms":2.002,"t_ms":4007.8,"w":700,"h":300,"file":"/var/tmp/pow-run/out/A-lx-xvfb/held-stopwatch/held-2.png","err":""}
+{"i":2,"method":"composite","ok":false,"ms":0.187,"t_ms":4008.0,"w":0,"h":0,"file":null,"err":"NameWindowPixmap: X11Error(X11Error { error_kind: Match, error_code: 8, sequence: 18, bad_value: 2097525, minor_opcode: 6, major_opcode: 142, extension_name: Some(\"Composite\"), request_name: Some(\"NameWindowPixmap\") })"}

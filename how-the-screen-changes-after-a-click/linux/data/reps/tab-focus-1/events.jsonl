@@ -1,0 +1,8 @@
+{"ready":true,"mono_ms":11180609.748,"targets":[":1.3"]}
+{"mono_ms":11182018.128,"event":"object:state-changed:focused","d1":0,"d2":0,"handle":":1.3/org/gnome/Settings/a11y/fc8bb2f0_8d35_4fd9_ab57_f379bcddfeb6"}
+{"mono_ms":11182018.350,"event":"object:state-changed:focused","d1":1,"d2":0,"handle":":1.3/org/gnome/Settings/a11y/c0ca2298_276a_4514_b65d_961ef96ef755"}
+{"mono_ms":11182019.154,"event":"object:state-changed:selectable","d1":1,"d2":0,"handle":":1.3/org/gnome/Settings/a11y/fc8bb2f0_8d35_4fd9_ab57_f379bcddfeb6"}
+{"mono_ms":11182019.193,"event":"object:state-changed:selected","d1":0,"d2":0,"handle":":1.3/org/gnome/Settings/a11y/fc8bb2f0_8d35_4fd9_ab57_f379bcddfeb6"}
+{"mono_ms":11182019.234,"event":"object:state-changed:selectable","d1":1,"d2":0,"handle":":1.3/org/gnome/Settings/a11y/c0ca2298_276a_4514_b65d_961ef96ef755"}
+{"mono_ms":11182019.262,"event":"object:state-changed:selected","d1":1,"d2":0,"handle":":1.3/org/gnome/Settings/a11y/c0ca2298_276a_4514_b65d_961ef96ef755"}
+{"mono_ms":11182019.269,"event":"object:selection-changed:","d1":0,"d2":0,"handle":":1.3/org/gnome/Settings/a11y/0507cf86_d3d2_4c23_aa06_3cd38432d964"}

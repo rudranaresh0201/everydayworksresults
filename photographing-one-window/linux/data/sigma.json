@@ -1,0 +1,912 @@
+[
+ {
+  "desc": "calculator",
+  "kind": "open-calc",
+  "expect": "unknown (captured the instant it mapped)",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "corpus/076-open-calc.png"
+ },
+ {
+  "desc": "calculator",
+  "kind": "open-calc",
+  "expect": "unknown (captured the instant it mapped)",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "corpus/078-open-calc.png"
+ },
+ {
+  "desc": "files, private home",
+  "kind": "open-files",
+  "expect": "unknown (captured the instant it mapped)",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "corpus/080-open-files.png"
+ },
+ {
+  "desc": "files, private home",
+  "kind": "open-files",
+  "expect": "unknown (captured the instant it mapped)",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "corpus/082-open-files.png"
+ },
+ {
+  "desc": "chrome app window: blank-white.html",
+  "kind": "page-blank-white",
+  "expect": "blank",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "../A-lx-xvfb-pages3/corpus/000-page-blank-white.png"
+ },
+ {
+  "desc": "chrome app window: blank-white.html",
+  "kind": "page-blank-white",
+  "expect": "blank",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "../A-lx-xvfb-pages3/corpus/001-page-blank-white.png"
+ },
+ {
+  "desc": "chrome app window: blank-white.html",
+  "kind": "page-blank-white",
+  "expect": "blank",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "../A-lx-xvfb-pages3/corpus/002-page-blank-white.png"
+ },
+ {
+  "desc": "chrome app window: blank-black.html",
+  "kind": "page-blank-black",
+  "expect": "blank",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "../A-lx-xvfb-pages3/corpus/003-page-blank-black.png"
+ },
+ {
+  "desc": "chrome app window: blank-black.html",
+  "kind": "page-blank-black",
+  "expect": "blank",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "../A-lx-xvfb-pages3/corpus/004-page-blank-black.png"
+ },
+ {
+  "desc": "chrome app window: blank-black.html",
+  "kind": "page-blank-black",
+  "expect": "blank",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "../A-lx-xvfb-pages3/corpus/005-page-blank-black.png"
+ },
+ {
+  "desc": "synthetic solid-black PNG",
+  "kind": "synthetic",
+  "expect": "blank",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "corpus/synthetic/solid-black.png"
+ },
+ {
+  "desc": "synthetic solid-white PNG",
+  "kind": "synthetic",
+  "expect": "blank",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "corpus/synthetic/solid-white.png"
+ },
+ {
+  "desc": "synthetic solid-dark-grey-1e1e1e PNG",
+  "kind": "synthetic",
+  "expect": "blank",
+  "sigma": 0.0,
+  "flat": 1.0,
+  "verdict": "degenerate",
+  "offmode": 0,
+  "file": "corpus/synthetic/solid-dark-grey-1e1e1e.png"
+ },
+ {
+  "desc": "chrome app window: dark-sparse.html",
+  "kind": "page-dark-sparse",
+  "expect": "real (dark page, one dim line of text)",
+  "sigma": 0.3133821434360204,
+  "flat": 0.998046875,
+  "verdict": "degenerate",
+  "offmode": 648,
+  "file": "../A-lx-xvfb-pages3/corpus/015-page-dark-sparse.png"
+ },
+ {
+  "desc": "chrome app window: dark-sparse.html",
+  "kind": "page-dark-sparse",
+  "expect": "real (dark page, one dim line of text)",
+  "sigma": 0.3133821434360204,
+  "flat": 0.998046875,
+  "verdict": "degenerate",
+  "offmode": 648,
+  "file": "../A-lx-xvfb-pages3/corpus/016-page-dark-sparse.png"
+ },
+ {
+  "desc": "chrome app window: dark-sparse.html",
+  "kind": "page-dark-sparse",
+  "expect": "real (dark page, one dim line of text)",
+  "sigma": 0.3133821434360204,
+  "flat": 0.998046875,
+  "verdict": "degenerate",
+  "offmode": 648,
+  "file": "../A-lx-xvfb-pages3/corpus/017-page-dark-sparse.png"
+ },
+ {
+  "desc": "chrome app window: thin-line.html",
+  "kind": "page-thin-line",
+  "expect": "real (one thin light-grey line)",
+  "sigma": 0.3322692018446892,
+  "flat": 0.9873046875,
+  "verdict": "degenerate",
+  "offmode": 800,
+  "file": "../A-lx-xvfb-pages3/corpus/006-page-thin-line.png"
+ },
+ {
+  "desc": "chrome app window: thin-line.html",
+  "kind": "page-thin-line",
+  "expect": "real (one thin light-grey line)",
+  "sigma": 0.3322692018446892,
+  "flat": 0.9873046875,
+  "verdict": "degenerate",
+  "offmode": 800,
+  "file": "../A-lx-xvfb-pages3/corpus/007-page-thin-line.png"
+ },
+ {
+  "desc": "chrome app window: thin-line.html",
+  "kind": "page-thin-line",
+  "expect": "real (one thin light-grey line)",
+  "sigma": 0.3322692018446892,
+  "flat": 0.9873046875,
+  "verdict": "degenerate",
+  "offmode": 800,
+  "file": "../A-lx-xvfb-pages3/corpus/008-page-thin-line.png"
+ },
+ {
+  "desc": "chrome app window: sparse-chart.html",
+  "kind": "page-sparse-chart",
+  "expect": "real",
+  "sigma": 0.9328523189665727,
+  "flat": 0.9541015625,
+  "verdict": "suspicious",
+  "offmode": 3520,
+  "file": "../A-lx-xvfb-pages3/corpus/009-page-sparse-chart.png"
+ },
+ {
+  "desc": "chrome app window: sparse-chart.html",
+  "kind": "page-sparse-chart",
+  "expect": "real",
+  "sigma": 0.9328523189665727,
+  "flat": 0.9541015625,
+  "verdict": "suspicious",
+  "offmode": 3520,
+  "file": "../A-lx-xvfb-pages3/corpus/010-page-sparse-chart.png"
+ },
+ {
+  "desc": "chrome app window: sparse-chart.html",
+  "kind": "page-sparse-chart",
+  "expect": "real",
+  "sigma": 0.9328523189665727,
+  "flat": 0.9541015625,
+  "verdict": "suspicious",
+  "offmode": 3520,
+  "file": "../A-lx-xvfb-pages3/corpus/011-page-sparse-chart.png"
+ },
+ {
+  "desc": "editor, empty document",
+  "kind": "editor-empty",
+  "expect": "real",
+  "sigma": 6.6782986050266,
+  "flat": 0.801513671875,
+  "verdict": "pass",
+  "offmode": 96793,
+  "file": "corpus/043-editor-empty.png"
+ },
+ {
+  "desc": "editor, empty document",
+  "kind": "editor-empty",
+  "expect": "real",
+  "sigma": 6.6782986050266,
+  "flat": 0.801513671875,
+  "verdict": "pass",
+  "offmode": 96793,
+  "file": "corpus/044-editor-empty.png"
+ },
+ {
+  "desc": "editor, empty document",
+  "kind": "editor-empty",
+  "expect": "real",
+  "sigma": 6.6782986050266,
+  "flat": 0.801513671875,
+  "verdict": "pass",
+  "offmode": 96793,
+  "file": "corpus/045-editor-empty.png"
+ },
+ {
+  "desc": "chrome app window: form.html",
+  "kind": "page-form",
+  "expect": "real",
+  "sigma": 7.3592497173101545,
+  "flat": 0.974365234375,
+  "verdict": "pass",
+  "offmode": 5451,
+  "file": "../A-lx-xvfb-pages3/corpus/018-page-form.png"
+ },
+ {
+  "desc": "chrome app window: form.html",
+  "kind": "page-form",
+  "expect": "real",
+  "sigma": 7.3592497173101545,
+  "flat": 0.974365234375,
+  "verdict": "pass",
+  "offmode": 5451,
+  "file": "../A-lx-xvfb-pages3/corpus/019-page-form.png"
+ },
+ {
+  "desc": "chrome app window: form.html",
+  "kind": "page-form",
+  "expect": "real",
+  "sigma": 7.3592497173101545,
+  "flat": 0.974365234375,
+  "verdict": "pass",
+  "offmode": 5451,
+  "file": "../A-lx-xvfb-pages3/corpus/020-page-form.png"
+ },
+ {
+  "desc": "editor before typing one letter (11 pt, paragraph)",
+  "kind": "type11-before",
+  "expect": "real",
+  "sigma": 13.333151740337607,
+  "flat": 0.399169921875,
+  "verdict": "pass",
+  "offmode": 143238,
+  "file": "corpus/023-type11-before.png"
+ },
+ {
+  "desc": "editor before typing one letter (11 pt, paragraph)",
+  "kind": "type11-before",
+  "expect": "real",
+  "sigma": 13.369082681601373,
+  "flat": 0.3994140625,
+  "verdict": "pass",
+  "offmode": 144038,
+  "file": "corpus/025-type11-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (11 pt, paragraph)",
+  "kind": "type11-after",
+  "expect": "real",
+  "sigma": 13.373740268368223,
+  "flat": 0.399169921875,
+  "verdict": "pass",
+  "offmode": 144057,
+  "file": "corpus/024-type11-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (11 pt, paragraph)",
+  "kind": "type11-before",
+  "expect": "real",
+  "sigma": 13.374317615249907,
+  "flat": 0.398193359375,
+  "verdict": "pass",
+  "offmode": 144192,
+  "file": "corpus/031-type11-before.png"
+ },
+ {
+  "desc": "editor before typing one letter (11 pt, paragraph)",
+  "kind": "type11-before",
+  "expect": "real",
+  "sigma": 13.375526059135328,
+  "flat": 0.398681640625,
+  "verdict": "pass",
+  "offmode": 143289,
+  "file": "corpus/027-type11-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (11 pt, paragraph)",
+  "kind": "type11-after",
+  "expect": "real",
+  "sigma": 13.37770662818638,
+  "flat": 0.39794921875,
+  "verdict": "pass",
+  "offmode": 144210,
+  "file": "corpus/030-type11-after.png"
+ },
+ {
+  "desc": "editor after typing one letter (11 pt, paragraph)",
+  "kind": "type11-after",
+  "expect": "real",
+  "sigma": 13.37893980370094,
+  "flat": 0.3984375,
+  "verdict": "pass",
+  "offmode": 143307,
+  "file": "corpus/026-type11-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (11 pt, paragraph)",
+  "kind": "type11-before",
+  "expect": "real",
+  "sigma": 13.386693878195247,
+  "flat": 0.398681640625,
+  "verdict": "pass",
+  "offmode": 144157,
+  "file": "corpus/029-type11-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (11 pt, paragraph)",
+  "kind": "type11-after",
+  "expect": "real",
+  "sigma": 13.387639775690733,
+  "flat": 0.39794921875,
+  "verdict": "pass",
+  "offmode": 144228,
+  "file": "corpus/032-type11-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (11 pt, paragraph)",
+  "kind": "type11-before",
+  "expect": "real",
+  "sigma": 13.388853846230866,
+  "flat": 0.398193359375,
+  "verdict": "pass",
+  "offmode": 143412,
+  "file": "corpus/033-type11-before.png"
+ },
+ {
+  "desc": "editor before typing one letter (11 pt, paragraph)",
+  "kind": "type11-before",
+  "expect": "real",
+  "sigma": 13.389402315900469,
+  "flat": 0.39794921875,
+  "verdict": "pass",
+  "offmode": 144226,
+  "file": "corpus/035-type11-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (11 pt, paragraph)",
+  "kind": "type11-after",
+  "expect": "real",
+  "sigma": 13.390082429556648,
+  "flat": 0.3984375,
+  "verdict": "pass",
+  "offmode": 144175,
+  "file": "corpus/028-type11-after.png"
+ },
+ {
+  "desc": "editor after typing one letter (11 pt, paragraph)",
+  "kind": "type11-after",
+  "expect": "real",
+  "sigma": 13.392782438115262,
+  "flat": 0.397705078125,
+  "verdict": "pass",
+  "offmode": 144244,
+  "file": "corpus/034-type11-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (11 pt, paragraph)",
+  "kind": "type11-before",
+  "expect": "real",
+  "sigma": 13.40309443827209,
+  "flat": 0.397705078125,
+  "verdict": "pass",
+  "offmode": 144292,
+  "file": "corpus/037-type11-before.png"
+ },
+ {
+  "desc": "editor before typing one letter (11 pt, paragraph)",
+  "kind": "type11-before",
+  "expect": "real",
+  "sigma": 13.405168102865163,
+  "flat": 0.39697265625,
+  "verdict": "pass",
+  "offmode": 144368,
+  "file": "corpus/041-type11-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (11 pt, paragraph)",
+  "kind": "type11-after",
+  "expect": "real",
+  "sigma": 13.406469063202836,
+  "flat": 0.3974609375,
+  "verdict": "pass",
+  "offmode": 144310,
+  "file": "corpus/036-type11-after.png"
+ },
+ {
+  "desc": "editor after typing one letter (11 pt, paragraph)",
+  "kind": "type11-after",
+  "expect": "real",
+  "sigma": 13.408125597235804,
+  "flat": 0.397216796875,
+  "verdict": "pass",
+  "offmode": 144381,
+  "file": "corpus/038-type11-after.png"
+ },
+ {
+  "desc": "editor after typing one letter (11 pt, paragraph)",
+  "kind": "type11-after",
+  "expect": "real",
+  "sigma": 13.408537405004894,
+  "flat": 0.396728515625,
+  "verdict": "pass",
+  "offmode": 144386,
+  "file": "corpus/040-type11-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (11 pt, paragraph)",
+  "kind": "type11-before",
+  "expect": "real",
+  "sigma": 13.40941006200932,
+  "flat": 0.3974609375,
+  "verdict": "pass",
+  "offmode": 143565,
+  "file": "corpus/039-type11-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (11 pt, paragraph)",
+  "kind": "type11-after",
+  "expect": "real",
+  "sigma": 13.416116687162429,
+  "flat": 0.396484375,
+  "verdict": "pass",
+  "offmode": 143619,
+  "file": "corpus/042-type11-after.png"
+ },
+ {
+  "desc": "xterm, white background",
+  "kind": "open-xterm",
+  "expect": "unknown (captured the instant it mapped)",
+  "sigma": 14.672880402344655,
+  "flat": 0.931640625,
+  "verdict": "pass",
+  "offmode": 2009,
+  "file": "corpus/084-open-xterm.png"
+ },
+ {
+  "desc": "xterm, white background, 4 s later",
+  "kind": "open-xterm-settled",
+  "expect": "real",
+  "sigma": 14.672880402344655,
+  "flat": 0.931640625,
+  "verdict": "pass",
+  "offmode": 2009,
+  "file": "corpus/085-open-xterm-settled.png"
+ },
+ {
+  "desc": "xterm, white background",
+  "kind": "open-xterm",
+  "expect": "unknown (captured the instant it mapped)",
+  "sigma": 14.672880402344655,
+  "flat": 0.931640625,
+  "verdict": "pass",
+  "offmode": 2009,
+  "file": "corpus/086-open-xterm.png"
+ },
+ {
+  "desc": "xterm, white background, 4 s later",
+  "kind": "open-xterm-settled",
+  "expect": "real",
+  "sigma": 14.672880402344655,
+  "flat": 0.931640625,
+  "verdict": "pass",
+  "offmode": 2009,
+  "file": "corpus/087-open-xterm-settled.png"
+ },
+ {
+  "desc": "files, private home, 4 s later",
+  "kind": "open-files-settled",
+  "expect": "real",
+  "sigma": 16.579414792092372,
+  "flat": 0.582763671875,
+  "verdict": "pass",
+  "offmode": 153843,
+  "file": "corpus/081-open-files-settled.png"
+ },
+ {
+  "desc": "files, private home, 4 s later",
+  "kind": "open-files-settled",
+  "expect": "real",
+  "sigma": 16.579414792092372,
+  "flat": 0.582763671875,
+  "verdict": "pass",
+  "offmode": 153843,
+  "file": "corpus/083-open-files-settled.png"
+ },
+ {
+  "desc": "calculator, 4 s later",
+  "kind": "open-calc-settled",
+  "expect": "real",
+  "sigma": 24.286402445322604,
+  "flat": 0.375244140625,
+  "verdict": "pass",
+  "offmode": 146041,
+  "file": "corpus/077-open-calc-settled.png"
+ },
+ {
+  "desc": "calculator, 4 s later",
+  "kind": "open-calc-settled",
+  "expect": "real",
+  "sigma": 24.286402445322604,
+  "flat": 0.375244140625,
+  "verdict": "pass",
+  "offmode": 146041,
+  "file": "corpus/079-open-calc-settled.png"
+ },
+ {
+  "desc": "editor, BANANA 42 at 72 pt",
+  "kind": "editor-banana",
+  "expect": "real",
+  "sigma": 25.157058513277466,
+  "flat": 0.804931640625,
+  "verdict": "pass",
+  "offmode": 79085,
+  "file": "corpus/000-editor-banana.png"
+ },
+ {
+  "desc": "editor, BANANA 42 at 72 pt",
+  "kind": "editor-banana",
+  "expect": "real",
+  "sigma": 25.157058513277466,
+  "flat": 0.804931640625,
+  "verdict": "pass",
+  "offmode": 79085,
+  "file": "corpus/001-editor-banana.png"
+ },
+ {
+  "desc": "editor, BANANA 42 at 72 pt",
+  "kind": "editor-banana",
+  "expect": "real",
+  "sigma": 25.157058513277466,
+  "flat": 0.804931640625,
+  "verdict": "pass",
+  "offmode": 79085,
+  "file": "corpus/002-editor-banana.png"
+ },
+ {
+  "desc": "editor before typing one letter (72 pt)",
+  "kind": "type72-before",
+  "expect": "real",
+  "sigma": 25.157058513277466,
+  "flat": 0.804931640625,
+  "verdict": "pass",
+  "offmode": 79085,
+  "file": "corpus/003-type72-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (72 pt)",
+  "kind": "type72-after",
+  "expect": "real",
+  "sigma": 25.829958721959372,
+  "flat": 0.797119140625,
+  "verdict": "pass",
+  "offmode": 82154,
+  "file": "corpus/004-type72-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (72 pt)",
+  "kind": "type72-before",
+  "expect": "real",
+  "sigma": 25.829958721959372,
+  "flat": 0.797119140625,
+  "verdict": "pass",
+  "offmode": 82154,
+  "file": "corpus/005-type72-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (72 pt)",
+  "kind": "type72-after",
+  "expect": "real",
+  "sigma": 26.7542195858056,
+  "flat": 0.791015625,
+  "verdict": "pass",
+  "offmode": 83683,
+  "file": "corpus/006-type72-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (72 pt)",
+  "kind": "type72-before",
+  "expect": "real",
+  "sigma": 26.7542195858056,
+  "flat": 0.791015625,
+  "verdict": "pass",
+  "offmode": 83683,
+  "file": "corpus/007-type72-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (72 pt)",
+  "kind": "type72-after",
+  "expect": "real",
+  "sigma": 27.671662634062116,
+  "flat": 0.785400390625,
+  "verdict": "pass",
+  "offmode": 85211,
+  "file": "corpus/008-type72-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (72 pt)",
+  "kind": "type72-before",
+  "expect": "real",
+  "sigma": 27.671662634062116,
+  "flat": 0.785400390625,
+  "verdict": "pass",
+  "offmode": 85211,
+  "file": "corpus/009-type72-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (72 pt)",
+  "kind": "type72-after",
+  "expect": "real",
+  "sigma": 28.54609699055586,
+  "flat": 0.77978515625,
+  "verdict": "pass",
+  "offmode": 86738,
+  "file": "corpus/010-type72-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (72 pt)",
+  "kind": "type72-before",
+  "expect": "real",
+  "sigma": 28.54609699055586,
+  "flat": 0.77978515625,
+  "verdict": "pass",
+  "offmode": 86738,
+  "file": "corpus/011-type72-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (72 pt)",
+  "kind": "type72-after",
+  "expect": "real",
+  "sigma": 29.34473128704198,
+  "flat": 0.773681640625,
+  "verdict": "pass",
+  "offmode": 88263,
+  "file": "corpus/012-type72-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (72 pt)",
+  "kind": "type72-before",
+  "expect": "real",
+  "sigma": 29.34473128704198,
+  "flat": 0.773681640625,
+  "verdict": "pass",
+  "offmode": 88263,
+  "file": "corpus/013-type72-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (72 pt)",
+  "kind": "type72-after",
+  "expect": "real",
+  "sigma": 29.866921992697137,
+  "flat": 0.769775390625,
+  "verdict": "pass",
+  "offmode": 89486,
+  "file": "corpus/014-type72-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (72 pt)",
+  "kind": "type72-before",
+  "expect": "real",
+  "sigma": 29.866921992697137,
+  "flat": 0.769775390625,
+  "verdict": "pass",
+  "offmode": 89486,
+  "file": "corpus/015-type72-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (72 pt)",
+  "kind": "type72-after",
+  "expect": "real",
+  "sigma": 30.60025922966994,
+  "flat": 0.766845703125,
+  "verdict": "pass",
+  "offmode": 91013,
+  "file": "corpus/016-type72-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (72 pt)",
+  "kind": "type72-before",
+  "expect": "real",
+  "sigma": 30.60025922966994,
+  "flat": 0.766845703125,
+  "verdict": "pass",
+  "offmode": 91013,
+  "file": "corpus/017-type72-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (72 pt)",
+  "kind": "type72-after",
+  "expect": "real",
+  "sigma": 31.28592899171696,
+  "flat": 0.76171875,
+  "verdict": "pass",
+  "offmode": 92537,
+  "file": "corpus/018-type72-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (72 pt)",
+  "kind": "type72-before",
+  "expect": "real",
+  "sigma": 31.28592899171696,
+  "flat": 0.76171875,
+  "verdict": "pass",
+  "offmode": 92537,
+  "file": "corpus/019-type72-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (72 pt)",
+  "kind": "type72-after",
+  "expect": "real",
+  "sigma": 32.012066450203235,
+  "flat": 0.756591796875,
+  "verdict": "pass",
+  "offmode": 94066,
+  "file": "corpus/020-type72-after.png"
+ },
+ {
+  "desc": "editor before typing one letter (72 pt)",
+  "kind": "type72-before",
+  "expect": "real",
+  "sigma": 32.012066450203235,
+  "flat": 0.756591796875,
+  "verdict": "pass",
+  "offmode": 94066,
+  "file": "corpus/021-type72-before.png"
+ },
+ {
+  "desc": "editor after typing one letter (72 pt)",
+  "kind": "type72-after",
+  "expect": "real",
+  "sigma": 32.73999467468539,
+  "flat": 0.751708984375,
+  "verdict": "pass",
+  "offmode": 95594,
+  "file": "corpus/022-type72-after.png"
+ },
+ {
+  "desc": "chrome app window: bar-chart.html",
+  "kind": "page-bar-chart",
+  "expect": "real",
+  "sigma": 51.954336363358514,
+  "flat": 0.756103515625,
+  "verdict": "pass",
+  "offmode": 134229,
+  "file": "../A-lx-xvfb-pages3/corpus/012-page-bar-chart.png"
+ },
+ {
+  "desc": "chrome app window: bar-chart.html",
+  "kind": "page-bar-chart",
+  "expect": "real",
+  "sigma": 51.954336363358514,
+  "flat": 0.756103515625,
+  "verdict": "pass",
+  "offmode": 134229,
+  "file": "../A-lx-xvfb-pages3/corpus/013-page-bar-chart.png"
+ },
+ {
+  "desc": "chrome app window: bar-chart.html",
+  "kind": "page-bar-chart",
+  "expect": "real",
+  "sigma": 51.954336363358514,
+  "flat": 0.756103515625,
+  "verdict": "pass",
+  "offmode": 134229,
+  "file": "../A-lx-xvfb-pages3/corpus/014-page-bar-chart.png"
+ },
+ {
+  "desc": "VS Code, dark theme, Welcome page",
+  "kind": "vscode-dark-welcome",
+  "expect": "real",
+  "sigma": 108.32594579251412,
+  "flat": 0.33349609375,
+  "verdict": "pass",
+  "offmode": 786963,
+  "file": "corpus/067-vscode-dark-welcome.png"
+ },
+ {
+  "desc": "VS Code, dark theme, Welcome page",
+  "kind": "vscode-dark-welcome",
+  "expect": "real",
+  "sigma": 108.32594579251412,
+  "flat": 0.33349609375,
+  "verdict": "pass",
+  "offmode": 786963,
+  "file": "corpus/068-vscode-dark-welcome.png"
+ },
+ {
+  "desc": "VS Code, dark theme, Welcome page",
+  "kind": "vscode-dark-welcome",
+  "expect": "real",
+  "sigma": 108.32594579251412,
+  "flat": 0.33349609375,
+  "verdict": "pass",
+  "offmode": 786963,
+  "file": "corpus/069-vscode-dark-welcome.png"
+ },
+ {
+  "desc": "VS Code, dark theme, no editor open",
+  "kind": "vscode-dark-empty",
+  "expect": "real",
+  "sigma": 108.32594579251412,
+  "flat": 0.33349609375,
+  "verdict": "pass",
+  "offmode": 786963,
+  "file": "corpus/070-vscode-dark-empty.png"
+ },
+ {
+  "desc": "VS Code, dark theme, no editor open",
+  "kind": "vscode-dark-empty",
+  "expect": "real",
+  "sigma": 108.32594579251412,
+  "flat": 0.33349609375,
+  "verdict": "pass",
+  "offmode": 786963,
+  "file": "corpus/071-vscode-dark-empty.png"
+ },
+ {
+  "desc": "VS Code, dark theme, no editor open",
+  "kind": "vscode-dark-empty",
+  "expect": "real",
+  "sigma": 108.32594579251412,
+  "flat": 0.33349609375,
+  "verdict": "pass",
+  "offmode": 786963,
+  "file": "corpus/072-vscode-dark-empty.png"
+ },
+ {
+  "desc": "VS Code, dark theme, no editor, side bar hidden",
+  "kind": "vscode-dark-bare",
+  "expect": "real",
+  "sigma": 108.32594579251412,
+  "flat": 0.33349609375,
+  "verdict": "pass",
+  "offmode": 786963,
+  "file": "corpus/073-vscode-dark-bare.png"
+ },
+ {
+  "desc": "VS Code, dark theme, no editor, side bar hidden",
+  "kind": "vscode-dark-bare",
+  "expect": "real",
+  "sigma": 108.32594579251412,
+  "flat": 0.33349609375,
+  "verdict": "pass",
+  "offmode": 786963,
+  "file": "corpus/074-vscode-dark-bare.png"
+ },
+ {
+  "desc": "VS Code, dark theme, no editor, side bar hidden",
+  "kind": "vscode-dark-bare",
+  "expect": "real",
+  "sigma": 108.32594579251412,
+  "flat": 0.33349609375,
+  "verdict": "pass",
+  "offmode": 786963,
+  "file": "corpus/075-vscode-dark-bare.png"
+ }
+]

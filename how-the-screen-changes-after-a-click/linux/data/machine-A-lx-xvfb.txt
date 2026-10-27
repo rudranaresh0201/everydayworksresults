@@ -1,0 +1,16 @@
+label: A-lx-xvfb
+2026-10-27T20:45:24+0530
+Ubuntu 26.04.1 LTS
+7.0.0-38-generic
+session: private Xvfb :41 1920x1080 + Openbox (no compositor), own D-Bus + AT-SPI bus, toolkit-accessibility=true, animations on
+Model name:                              Intel(R) Core(TM) Ultra 5 125H
+               total        used        free      shared  buff/cache   available
+Mem:            6928        3020        1711         703        2835        3907
+power: AC=1 profile=balanced
+gnome-text-editor 50.1-0ubuntu0.1
+gnome-calculator 1:50.0-1ubuntu1
+nautilus 1:50.2.2-0ubuntu0.1
+gnome-control-center 1:50.3-0ubuntu0.1
+libgtk-4-1 4.22.4+ds-0ubuntu0.1
+at-spi2-core 2.60.4-0ubuntu0.1
+dumper: 226701b3856e924c

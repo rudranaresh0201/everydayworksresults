@@ -1,0 +1,20 @@
+{"subject": "chrome", "cond": "a11y-off-flag", "rep": 0, "set_at_s": 0.0, "found_at_s": 0.0, "polls": [[0.0, 239, 13, true]]}
+{"subject": "chrome", "cond": "a11y-off-flag", "rep": 1, "set_at_s": 0.0, "found_at_s": 0.0, "polls": [[0.0, 239, 13, true]]}
+{"subject": "chrome", "cond": "a11y-off-flag", "rep": 2, "set_at_s": 0.0, "found_at_s": 0.0, "polls": [[0.0, 239, 13, true]]}
+{"subject": "chrome", "cond": "a11y-off-flag", "rep": 3, "set_at_s": 0.0, "found_at_s": 0.0, "polls": [[0.0, 239, 13, true]]}
+{"subject": "chrome", "cond": "a11y-off-flag", "rep": 4, "set_at_s": 0.0, "found_at_s": 0.0, "polls": [[0.0, 239, 13, true]]}
+{"subject": "chrome", "cond": "a11y-off-flag", "rep": 5, "set_at_s": 0.0, "found_at_s": 0.0, "polls": [[0.0, 239, 13, true]]}
+{"subject": "chrome", "cond": "a11y-off-flag", "rep": 6, "set_at_s": 0.0, "found_at_s": 0.0, "polls": [[0.0, 239, 13, true]]}
+{"subject": "chrome", "cond": "a11y-off-flag", "rep": 7, "set_at_s": 0.0, "found_at_s": 0.0, "polls": [[0.0, 239, 13, true]]}
+{"subject": "chrome", "cond": "a11y-off-flag", "rep": 8, "set_at_s": 0.0, "found_at_s": 0.0, "polls": [[0.0, 239, 13, true]]}
+{"subject": "chrome", "cond": "a11y-off-flag", "rep": 9, "set_at_s": 0.0, "found_at_s": 0.0, "polls": [[0.0, 239, 13, true]]}
+{"subject": "vscode", "cond": "a11y-off-flag", "rep": 0, "set_at_s": 0.0, "found_at_s": 1.124, "polls": [[0.0, 18, 1, false], [0.28, 18, 1, false], [0.56, 18, 1, false], [0.84, 18, 1, false], [1.12, 263, 246, true]]}
+{"subject": "vscode", "cond": "a11y-off-flag", "rep": 1, "set_at_s": 0.0, "found_at_s": 1.133, "polls": [[0.0, 17, 0, false], [0.28, 18, 1, false], [0.57, 18, 1, false], [0.84, 18, 1, false], [1.13, 259, 242, true]]}
+{"subject": "vscode", "cond": "a11y-off-flag", "rep": 2, "set_at_s": 0.0, "found_at_s": 1.21, "polls": [[0.0, 17, 0, false], [0.37, 18, 1, false], [0.65, 18, 1, false], [0.93, 18, 1, false], [1.21, 273, 256, true]]}
+{"subject": "vscode", "cond": "a11y-off-flag", "rep": 3, "set_at_s": 0.0, "found_at_s": 1.234, "polls": [[0.0, 17, 0, false], [0.38, 18, 1, false], [0.66, 18, 1, false], [0.94, 18, 1, false], [1.23, 258, 241, true]]}
+{"subject": "vscode", "cond": "a11y-off-flag", "rep": 4, "set_at_s": 0.0, "found_at_s": 1.218, "polls": [[0.0, 17, 0, false], [0.37, 18, 1, false], [0.65, 18, 1, false], [0.93, 18, 1, false], [1.22, 261, 244, true]]}
+{"subject": "vscode", "cond": "a11y-off-flag", "rep": 5, "set_at_s": 0.0, "found_at_s": 1.485, "polls": [[0.0, 17, 0, false], [0.36, 18, 1, false], [0.64, 18, 1, false], [0.92, 18, 1, false], [1.2, 18, 1, false], [1.48, 287, 270, true]]}
+{"subject": "vscode", "cond": "a11y-off-flag", "rep": 6, "set_at_s": 0.0, "found_at_s": 1.227, "polls": [[0.0, 17, 0, false], [0.37, 18, 1, false], [0.65, 18, 1, false], [0.93, 18, 1, false], [1.23, 265, 248, true]]}
+{"subject": "vscode", "cond": "a11y-off-flag", "rep": 7, "set_at_s": 0.0, "found_at_s": 1.378, "polls": [[0.0, null, null, null], [0.26, 18, 1, false], [0.54, 18, 1, false], [0.81, 18, 1, false], [1.09, 18, 1, false], [1.38, 283, 266, true]]}
+{"subject": "vscode", "cond": "a11y-off-flag", "rep": 8, "set_at_s": 0.0, "found_at_s": 1.201, "polls": [[0.0, 17, 0, false], [0.36, 18, 1, false], [0.64, 18, 1, false], [0.92, 18, 1, false], [1.2, 258, 241, true]]}
+{"subject": "vscode", "cond": "a11y-off-flag", "rep": 9, "set_at_s": 0.0, "found_at_s": 1.427, "polls": [[0.0, null, null, null], [0.26, 18, 1, false], [0.55, 18, 1, false], [0.83, 18, 1, false], [1.11, 18, 1, false], [1.43, 282, 265, true]]}

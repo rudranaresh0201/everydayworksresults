@@ -1,0 +1,861 @@
+{
+ "form": {
+  "cmd": "compare",
+  "app_found": true,
+  "app": "Google Chrome",
+  "nodes": 252,
+  "read_ms": 40.7,
+  "windows": [
+   "Habit test form - Google Chrome",
+   "",
+   ""
+  ],
+  "submit": {
+   "role": "button",
+   "name": "Submit",
+   "description": "",
+   "accessible_id": "",
+   "attributes": [
+    "display:inline-block",
+    "id:submit",
+    "name-from:contents",
+    "tag:button",
+    "text-align:center"
+   ],
+   "states": [
+    "enabled",
+    "focusable",
+    "sensitive",
+    "showing",
+    "visible"
+   ],
+   "interfaces": [
+    "Accessible",
+    "Action",
+    "Collection",
+    "Component",
+    "Document",
+    "Hyperlink",
+    "Hypertext",
+    "Text"
+   ],
+   "actions": [
+    "press",
+    "showContextMenu"
+   ],
+   "relations": []
+  },
+  "div_button": {
+   "role": "button",
+   "name": "Fake button made from a div",
+   "description": "",
+   "accessible_id": "",
+   "attributes": [
+    "display:block",
+    "id:fake",
+    "name-from:contents",
+    "tag:div",
+    "text-align:left",
+    "xml-roles:button"
+   ],
+   "states": [
+    "enabled",
+    "focusable",
+    "sensitive",
+    "showing",
+    "visible"
+   ],
+   "interfaces": [
+    "Accessible",
+    "Action",
+    "Collection",
+    "Component",
+    "Document",
+    "Hyperlink",
+    "Hypertext",
+    "Text"
+   ],
+   "actions": [
+    "doDefault",
+    "showContextMenu"
+   ],
+   "relations": []
+  },
+  "amount_field": {
+   "role": "entry",
+   "name": "Amount",
+   "description": "",
+   "accessible_id": "",
+   "attributes": [
+    "display:inline-block",
+    "explicit-name:true",
+    "html-input-name:amount",
+    "id:amount",
+    "name-from:related-element",
+    "tag:input",
+    "text-align:left",
+    "text-input-type:text",
+    "text-model:a1"
+   ],
+   "states": [
+    "editable",
+    "enabled",
+    "focusable",
+    "selectable text",
+    "sensitive",
+    "showing",
+    "single line",
+    "visible"
+   ],
+   "interfaces": [
+    "Accessible",
+    "Action",
+    "Collection",
+    "Component",
+    "Document",
+    "Hyperlink",
+    "Text"
+   ],
+   "actions": [
+    "activate",
+    "showContextMenu"
+   ],
+   "relations": [
+    [
+     "labelled by",
+     [
+      ""
+     ]
+    ]
+   ]
+  },
+  "category": {
+   "role": "combo box",
+   "name": "Category",
+   "description": "",
+   "accessible_id": "",
+   "attributes": [
+    "display:inline-block",
+    "explicit-name:true",
+    "haspopup:menu",
+    "id:cat",
+    "name-from:related-element",
+    "posinset:1",
+    "setsize:2",
+    "tag:select",
+    "text-align:left"
+   ],
+   "states": [
+    "enabled",
+    "expandable",
+    "focusable",
+    "has popup",
+    "sensitive",
+    "showing",
+    "visible"
+   ],
+   "interfaces": [
+    "Accessible",
+    "Action",
+    "Collection",
+    "Component",
+    "Document",
+    "Hyperlink",
+    "Hypertext",
+    "Text"
+   ],
+   "actions": [
+    "open",
+    "showContextMenu"
+   ],
+   "relations": [
+    [
+     "labelled by",
+     [
+      ""
+     ]
+    ]
+   ]
+  }
+ },
+ "press Submit": {
+  "cmd": "press",
+  "app_found": true,
+  "app": "Google Chrome",
+  "nodes": 243,
+  "read_ms": 62.9,
+  "windows": [
+   "Press test - Google Chrome",
+   "",
+   ""
+  ],
+  "action": "press",
+  "node": "button 'Submit'",
+  "pressed": true,
+  "title_after": "Pressed: Submit - Google Chrome"
+ },
+ "press Fake button made from a div": {
+  "cmd": "press",
+  "app_found": true,
+  "app": "Google Chrome",
+  "nodes": 243,
+  "read_ms": 58.6,
+  "windows": [
+   "Press test - Google Chrome",
+   "",
+   ""
+  ],
+  "action": "press",
+  "node": "button 'Fake button made from a div'",
+  "pressed": true,
+  "title_after": "Pressed: Fake - Google Chrome"
+ },
+ "native calc =": {
+  "cmd": "native",
+  "app_found": true,
+  "app": "gnome-calculator",
+  "nodes": 107,
+  "read_ms": 58.5,
+  "windows": [
+   "Calculator"
+  ],
+  "native": {
+   "role": "button",
+   "name": "=",
+   "description": "Calculate Result",
+   "accessible_id": "calc_result_button",
+   "attributes": [
+    "keyshortcuts:",
+    "toolkit:GTK"
+   ],
+   "states": [
+    "focusable",
+    "sensitive",
+    "showing",
+    "visible"
+   ],
+   "interfaces": [
+    "Accessible",
+    "Action",
+    "Component"
+   ],
+   "actions": [
+    "click"
+   ],
+   "relations": [
+    [
+     "labelled by",
+     [
+      "="
+     ]
+    ]
+   ]
+  }
+ },
+ "press calc 7": {
+  "cmd": "press",
+  "app_found": true,
+  "app": "gnome-calculator",
+  "nodes": 107,
+  "read_ms": 42.2,
+  "windows": [
+   "Calculator"
+  ],
+  "action": "click",
+  "node": "button '7'",
+  "pressed": true
+ },
+ "vscode explorer": {
+  "cmd": "summary",
+  "app_found": true,
+  "app": "code",
+  "nodes": 383,
+  "read_ms": 77.8,
+  "windows": [
+   "Welcome - Visual Studio Code"
+  ],
+  "web_docs": 2,
+  "web_doc_descendants": 365,
+  "submit_found": false
+ },
+ "vscode button": {
+  "cmd": "native",
+  "app_found": true,
+  "app": "code",
+  "nodes": 383,
+  "read_ms": 68.4,
+  "windows": [
+   "Welcome - Visual Studio Code"
+  ],
+  "native": null
+ },
+ "aria": {
+  "cmd": "aria",
+  "app_found": true,
+  "app": "Google Chrome",
+  "nodes": 246,
+  "read_ms": 37.0,
+  "windows": [
+   "Habit ARIA test - Google Chrome",
+   "",
+   ""
+  ],
+  "save": {
+   "role": "button",
+   "name": "Save",
+   "description": "Saves the draft",
+   "accessible_id": "",
+   "attributes": [
+    "class:btn primary",
+    "description-from:aria-describedby",
+    "display:inline-block",
+    "haspopup:menu",
+    "id:save-btn",
+    "name-from:contents",
+    "tag:button",
+    "text-align:center"
+   ],
+   "states": [
+    "enabled",
+    "expandable",
+    "focusable",
+    "has popup",
+    "sensitive",
+    "showing",
+    "visible"
+   ],
+   "interfaces": [
+    "Accessible",
+    "Action",
+    "Collection",
+    "Component",
+    "Document",
+    "Hyperlink",
+    "Hypertext",
+    "Text"
+   ],
+   "actions": [
+    "open",
+    "showContextMenu"
+   ],
+   "relations": [
+    [
+     "described by",
+     [
+      ""
+     ]
+    ]
+   ]
+  },
+  "search": {
+   "role": "entry",
+   "name": "Search",
+   "description": "",
+   "accessible_id": "",
+   "attributes": [
+    "display:inline-block",
+    "explicit-name:true",
+    "id:q",
+    "name-from:attribute",
+    "placeholder:type here",
+    "tag:input",
+    "text-align:left",
+    "text-input-type:text",
+    "text-model:a1"
+   ],
+   "states": [
+    "editable",
+    "enabled",
+    "focusable",
+    "invalid entry",
+    "required",
+    "selectable text",
+    "sensitive",
+    "showing",
+    "single line",
+    "visible"
+   ],
+   "interfaces": [
+    "Accessible",
+    "Action",
+    "Collection",
+    "Component",
+    "Document",
+    "Hyperlink",
+    "Text"
+   ],
+   "actions": [
+    "activate",
+    "showContextMenu"
+   ],
+   "relations": []
+  },
+  "shadow_open": {
+   "role": "button",
+   "name": "Shadow button open",
+   "description": "",
+   "accessible_id": "",
+   "attributes": [
+    "display:inline-block",
+    "name-from:contents",
+    "tag:button",
+    "text-align:center"
+   ],
+   "states": [
+    "enabled",
+    "focusable",
+    "sensitive",
+    "showing",
+    "visible"
+   ],
+   "interfaces": [
+    "Accessible",
+    "Action",
+    "Collection",
+    "Component",
+    "Document",
+    "Hyperlink",
+    "Hypertext",
+    "Text"
+   ],
+   "actions": [
+    "press",
+    "showContextMenu"
+   ],
+   "relations": []
+  },
+  "shadow_closed": {
+   "role": "button",
+   "name": "Shadow button closed",
+   "description": "",
+   "accessible_id": "",
+   "attributes": [
+    "display:inline-block",
+    "name-from:contents",
+    "tag:button",
+    "text-align:center"
+   ],
+   "states": [
+    "enabled",
+    "focusable",
+    "sensitive",
+    "showing",
+    "visible"
+   ],
+   "interfaces": [
+    "Accessible",
+    "Action",
+    "Collection",
+    "Component",
+    "Document",
+    "Hyperlink",
+    "Hypertext",
+    "Text"
+   ],
+   "actions": [
+    "press",
+    "showContextMenu"
+   ],
+   "relations": []
+  }
+ },
+ "aria doc": {
+  "cmd": "doc",
+  "app_found": true,
+  "app": "Google Chrome",
+  "nodes": 246,
+  "read_ms": 64.2,
+  "windows": [
+   "Habit ARIA test - Google Chrome",
+   "",
+   ""
+  ],
+  "documents": [
+   {
+    "role": "document web",
+    "name": "Habit ARIA test",
+    "attributes": [
+     "explicit-name:true",
+     "name-from:related-element",
+     "tag:#document",
+     "text-align:left"
+    ],
+    "doc_attributes": [
+     "DocType:html",
+     "MimeType:text/html",
+     "Title:Habit ARIA test",
+     "URI:file:///home/rudra-naresh0201/projects/habit/wt-bea/experiments/browsers-and-electron-apps/code/pages/aria.html"
+    ],
+    "doc[DocURL]": "",
+    "doc[URI]": "file:///home/rudra-naresh0201/projects/habit/wt-bea/experiments/browsers-and-electron-apps/code/pages/aria.html",
+    "doc[MimeType]": "text/html",
+    "doc[Title]": "Habit ARIA test"
+   },
+   {
+    "role": "document web",
+    "name": "",
+    "attributes": [],
+    "doc_attributes": [
+     "DocType:",
+     "MimeType:",
+     "Title:",
+     "URI:"
+    ],
+    "doc[DocURL]": "",
+    "doc[URI]": "",
+    "doc[MimeType]": "",
+    "doc[Title]": ""
+   },
+   {
+    "role": "document web",
+    "name": "",
+    "attributes": [],
+    "doc_attributes": [
+     "DocType:",
+     "MimeType:",
+     "Title:",
+     "URI:"
+    ],
+    "doc[DocURL]": "",
+    "doc[URI]": "",
+    "doc[MimeType]": "",
+    "doc[Title]": ""
+   }
+  ],
+  "headings": [],
+  "entries": [
+   {
+    "role": "entry",
+    "name": "Address and search bar",
+    "description": "",
+    "accessible_id": "",
+    "attributes": [
+     "autocomplete:both",
+     "class:OmniboxViewViews",
+     "explicit-name:true",
+     "id:view_1012",
+     "keyshortcuts:Ctrl+L",
+     "name-from:attribute",
+     "placeholder:Search Google or type a URL",
+     "text-model:a1"
+    ],
+    "states": [
+     "editable",
+     "enabled",
+     "focusable",
+     "selectable text",
+     "sensitive",
+     "showing",
+     "single line",
+     "supports autocompletion",
+     "visible"
+    ],
+    "interfaces": [
+     "Accessible",
+     "Action",
+     "Collection",
+     "Component",
+     "Document",
+     "Hyperlink",
+     "Text"
+    ],
+    "actions": [
+     "activate",
+     "showContextMenu"
+    ],
+    "relations": [],
+    "text": "/home/rudra-naresh0201/projects/habit/wt-bea/experiments/browsers-and-electron-apps/code/pages/aria.html"
+   },
+   {
+    "role": "entry",
+    "name": "Search",
+    "description": "",
+    "accessible_id": "",
+    "attributes": [
+     "display:inline-block",
+     "explicit-name:true",
+     "id:q",
+     "name-from:attribute",
+     "placeholder:type here",
+     "tag:input",
+     "text-align:left",
+     "text-input-type:text",
+     "text-model:a1"
+    ],
+    "states": [
+     "editable",
+     "enabled",
+     "focusable",
+     "invalid entry",
+     "required",
+     "selectable text",
+     "sensitive",
+     "showing",
+     "single line",
+     "visible"
+    ],
+    "interfaces": [
+     "Accessible",
+     "Action",
+     "Collection",
+     "Component",
+     "Document",
+     "Hyperlink",
+     "Text"
+    ],
+    "actions": [
+     "activate",
+     "showContextMenu"
+    ],
+    "relations": [],
+    "text": ""
+   }
+  ]
+ },
+ "wikipedia dumper": [
+  "wikipedia #0 (warm-up): 226 nodes, depth 9, walk 124.3 ms, json 0.1 ms, 62563 B -> gzip 4034 B (6%), 0 failed calls",
+  "wikipedia #1: 226 nodes, depth 9, walk 108.9 ms, json 0.1 ms, 62555 B -> gzip 4031 B (6%), 0 failed calls",
+  "wikipedia #2: 226 nodes, depth 9, walk 105.9 ms, json 0.1 ms, 62555 B -> gzip 4031 B (6%), 0 failed calls",
+  "wikipedia #3: 226 nodes, depth 9, walk 114.2 ms, json 0.1 ms, 62563 B -> gzip 4035 B (6%), 0 failed calls",
+  "wikipedia #4: 226 nodes, depth 9, walk 116.1 ms, json 0.1 ms, 62555 B -> gzip 4030 B (6%), 0 failed calls",
+  "wikipedia #5: 226 nodes, depth 9, walk 116.8 ms, json 0.1 ms, 62555 B -> gzip 4030 B (6%), 0 failed calls",
+  "wikipedia #6: 226 nodes, depth 9, walk 116.1 ms, json 0.1 ms, 62555 B -> gzip 4031 B (6%), 0 failed calls",
+  "wikipedia #7: 226 nodes, depth 9, walk 129.1 ms, json 0.1 ms, 62555 B -> gzip 4032 B (6%), 0 failed calls",
+  "wikipedia #8: 226 nodes, depth 9, walk 112.9 ms, json 0.1 ms, 62555 B -> gzip 4032 B (6%), 0 failed calls",
+  "wikipedia #9: 226 nodes, depth 9, walk 133.5 ms, json 0.2 ms, 62555 B -> gzip 4032 B (6%), 0 failed calls",
+  "wikipedia #10: 226 nodes, depth 9, walk 116.4 ms, json 0.1 ms, 62555 B -> gzip 4031 B (6%), 0 failed calls"
+ ],
+ "wikipedia rss_mb flag": 466,
+ "wikipedia rss_mb noflag": 465,
+ "form rss_mb flag": [
+  477,
+  477
+ ],
+ "form rss_mb noflag": [
+  476,
+  477
+ ],
+ "spa before": {
+  "cmd": "doc",
+  "app_found": true,
+  "app": "Google Chrome",
+  "nodes": 239,
+  "read_ms": 46.1,
+  "windows": [
+   "Untitled - Google Chrome",
+   "",
+   ""
+  ],
+  "documents": [
+   {
+    "role": "document web",
+    "name": "",
+    "attributes": [],
+    "doc_attributes": [
+     "DocType:",
+     "MimeType:",
+     "Title:",
+     "URI:"
+    ],
+    "doc[DocURL]": "",
+    "doc[URI]": "",
+    "doc[MimeType]": "",
+    "doc[Title]": ""
+   },
+   {
+    "role": "document web",
+    "name": "",
+    "attributes": [],
+    "doc_attributes": [
+     "DocType:",
+     "MimeType:",
+     "Title:",
+     "URI:"
+    ],
+    "doc[DocURL]": "",
+    "doc[URI]": "",
+    "doc[MimeType]": "",
+    "doc[Title]": ""
+   },
+   {
+    "role": "document web",
+    "name": "",
+    "attributes": [],
+    "doc_attributes": [
+     "DocType:",
+     "MimeType:",
+     "Title:",
+     "URI:"
+    ],
+    "doc[DocURL]": "",
+    "doc[URI]": "",
+    "doc[MimeType]": "",
+    "doc[Title]": ""
+   }
+  ],
+  "headings": [],
+  "entries": [
+   {
+    "role": "entry",
+    "name": "Address and search bar",
+    "description": "",
+    "accessible_id": "",
+    "attributes": [
+     "autocomplete:both",
+     "class:OmniboxViewViews",
+     "explicit-name:true",
+     "id:view_1012",
+     "keyshortcuts:Ctrl+L",
+     "name-from:attribute",
+     "placeholder:Search Google or type a URL",
+     "text-model:a1"
+    ],
+    "states": [
+     "editable",
+     "enabled",
+     "focusable",
+     "selectable text",
+     "sensitive",
+     "showing",
+     "single line",
+     "supports autocompletion",
+     "visible"
+    ],
+    "interfaces": [
+     "Accessible",
+     "Action",
+     "Collection",
+     "Component",
+     "Document",
+     "Hyperlink",
+     "Text"
+    ],
+    "actions": [
+     "activate",
+     "showContextMenu"
+    ],
+    "relations": [],
+    "text": "github.com/rust-lang/rust"
+   }
+  ]
+ },
+ "spa before title": "Untitled - Google Chrome",
+ "spa press": {
+  "cmd": "press",
+  "app_found": true,
+  "app": "Google Chrome",
+  "nodes": 239,
+  "read_ms": 51.9,
+  "windows": [
+   "Untitled - Google Chrome",
+   "",
+   ""
+  ],
+  "pressed": "not found"
+ },
+ "spa after": {
+  "cmd": "doc",
+  "app_found": true,
+  "app": "Google Chrome",
+  "nodes": 239,
+  "read_ms": 37.8,
+  "windows": [
+   "Untitled - Google Chrome",
+   "",
+   ""
+  ],
+  "documents": [
+   {
+    "role": "document web",
+    "name": "",
+    "attributes": [],
+    "doc_attributes": [
+     "DocType:",
+     "MimeType:",
+     "Title:",
+     "URI:"
+    ],
+    "doc[DocURL]": "",
+    "doc[URI]": "",
+    "doc[MimeType]": "",
+    "doc[Title]": ""
+   },
+   {
+    "role": "document web",
+    "name": "",
+    "attributes": [],
+    "doc_attributes": [
+     "DocType:",
+     "MimeType:",
+     "Title:",
+     "URI:"
+    ],
+    "doc[DocURL]": "",
+    "doc[URI]": "",
+    "doc[MimeType]": "",
+    "doc[Title]": ""
+   },
+   {
+    "role": "document web",
+    "name": "",
+    "attributes": [],
+    "doc_attributes": [
+     "DocType:",
+     "MimeType:",
+     "Title:",
+     "URI:"
+    ],
+    "doc[DocURL]": "",
+    "doc[URI]": "",
+    "doc[MimeType]": "",
+    "doc[Title]": ""
+   }
+  ],
+  "headings": [],
+  "entries": [
+   {
+    "role": "entry",
+    "name": "Address and search bar",
+    "description": "",
+    "accessible_id": "",
+    "attributes": [
+     "autocomplete:both",
+     "class:OmniboxViewViews",
+     "explicit-name:true",
+     "id:view_1012",
+     "keyshortcuts:Ctrl+L",
+     "name-from:attribute",
+     "placeholder:Search Google or type a URL",
+     "text-model:a1"
+    ],
+    "states": [
+     "editable",
+     "enabled",
+     "focusable",
+     "selectable text",
+     "sensitive",
+     "showing",
+     "single line",
+     "supports autocompletion",
+     "visible"
+    ],
+    "interfaces": [
+     "Accessible",
+     "Action",
+     "Collection",
+     "Component",
+     "Document",
+     "Hyperlink",
+     "Text"
+    ],
+    "actions": [
+     "activate",
+     "showContextMenu"
+    ],
+    "relations": [],
+    "text": "github.com/rust-lang/rust"
+   }
+  ]
+ },
+ "spa after title": "Untitled - Google Chrome"
+}

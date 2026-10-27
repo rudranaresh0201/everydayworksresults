@@ -1,0 +1,366 @@
+{"i": 0, "method": "composite", "ok": true, "ms": 3.463, "t_ms": 3.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 0}
+{"i": 0, "method": "composite", "ok": true, "ms": 4.323, "t_ms": 4.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 1}
+{"i": 0, "method": "composite", "ok": true, "ms": 4.818, "t_ms": 5.2, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 2}
+{"i": 0, "method": "composite", "ok": true, "ms": 2.245, "t_ms": 2.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 3}
+{"i": 0, "method": "composite", "ok": true, "ms": 3.875, "t_ms": 4.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 4}
+{"i": 0, "method": "composite", "ok": true, "ms": 5.178, "t_ms": 5.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 5}
+{"i": 0, "method": "composite", "ok": true, "ms": 2.498, "t_ms": 2.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 6}
+{"i": 0, "method": "composite", "ok": true, "ms": 4.115, "t_ms": 4.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 7}
+{"i": 0, "method": "composite", "ok": true, "ms": 4.822, "t_ms": 5.2, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 8}
+{"i": 0, "method": "composite", "ok": true, "ms": 3.777, "t_ms": 4.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 9}
+{"i": 0, "method": "composite", "ok": true, "ms": 3.924, "t_ms": 4.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warmup"}
+{"i": 1, "method": "composite", "ok": true, "ms": 2.445, "t_ms": 6.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 2, "method": "composite", "ok": true, "ms": 3.285, "t_ms": 10.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 3, "method": "composite", "ok": true, "ms": 1.766, "t_ms": 12.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 4, "method": "composite", "ok": true, "ms": 1.768, "t_ms": 13.9, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 5, "method": "composite", "ok": true, "ms": 1.808, "t_ms": 15.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 6, "method": "composite", "ok": true, "ms": 1.777, "t_ms": 17.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 7, "method": "composite", "ok": true, "ms": 2.007, "t_ms": 19.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 8, "method": "composite", "ok": true, "ms": 1.724, "t_ms": 21.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 9, "method": "composite", "ok": true, "ms": 1.77, "t_ms": 23.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 10, "method": "composite", "ok": true, "ms": 1.614, "t_ms": 25.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 11, "method": "composite", "ok": true, "ms": 1.615, "t_ms": 27.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 12, "method": "composite", "ok": true, "ms": 1.669, "t_ms": 28.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 13, "method": "composite", "ok": true, "ms": 1.571, "t_ms": 30.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 14, "method": "composite", "ok": true, "ms": 1.544, "t_ms": 32.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 15, "method": "composite", "ok": true, "ms": 1.541, "t_ms": 33.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 16, "method": "composite", "ok": true, "ms": 1.559, "t_ms": 35.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 17, "method": "composite", "ok": true, "ms": 1.555, "t_ms": 37.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 18, "method": "composite", "ok": true, "ms": 1.605, "t_ms": 38.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 19, "method": "composite", "ok": true, "ms": 1.622, "t_ms": 40.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 20, "method": "composite", "ok": true, "ms": 1.614, "t_ms": 42.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 21, "method": "composite", "ok": true, "ms": 1.6, "t_ms": 43.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 22, "method": "composite", "ok": true, "ms": 1.573, "t_ms": 45.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 23, "method": "composite", "ok": true, "ms": 1.538, "t_ms": 47.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 24, "method": "composite", "ok": true, "ms": 1.58, "t_ms": 48.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 25, "method": "composite", "ok": true, "ms": 1.539, "t_ms": 50.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 26, "method": "composite", "ok": true, "ms": 1.525, "t_ms": 52.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 27, "method": "composite", "ok": true, "ms": 1.638, "t_ms": 53.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 28, "method": "composite", "ok": true, "ms": 1.535, "t_ms": 55.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 29, "method": "composite", "ok": true, "ms": 1.633, "t_ms": 57.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 30, "method": "composite", "ok": true, "ms": 1.594, "t_ms": 58.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 31, "method": "composite", "ok": true, "ms": 1.594, "t_ms": 60.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 32, "method": "composite", "ok": true, "ms": 1.551, "t_ms": 62.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 33, "method": "composite", "ok": true, "ms": 1.588, "t_ms": 63.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 34, "method": "composite", "ok": true, "ms": 1.583, "t_ms": 65.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 35, "method": "composite", "ok": true, "ms": 1.547, "t_ms": 67.2, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 36, "method": "composite", "ok": true, "ms": 1.589, "t_ms": 68.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 37, "method": "composite", "ok": true, "ms": 1.579, "t_ms": 70.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 38, "method": "composite", "ok": true, "ms": 1.575, "t_ms": 72.2, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 39, "method": "composite", "ok": true, "ms": 1.598, "t_ms": 73.9, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 40, "method": "composite", "ok": true, "ms": 1.605, "t_ms": 75.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 41, "method": "composite", "ok": true, "ms": 1.594, "t_ms": 77.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 42, "method": "composite", "ok": true, "ms": 1.592, "t_ms": 79.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 43, "method": "composite", "ok": true, "ms": 1.569, "t_ms": 80.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 44, "method": "composite", "ok": true, "ms": 1.584, "t_ms": 82.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 45, "method": "composite", "ok": true, "ms": 1.567, "t_ms": 84.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 46, "method": "composite", "ok": true, "ms": 1.58, "t_ms": 85.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 47, "method": "composite", "ok": true, "ms": 1.575, "t_ms": 87.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 48, "method": "composite", "ok": true, "ms": 1.579, "t_ms": 89.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 49, "method": "composite", "ok": true, "ms": 1.58, "t_ms": 90.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 50, "method": "composite", "ok": true, "ms": 2.63, "t_ms": 93.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 0, "method": "screen", "ok": true, "ms": 3.848, "t_ms": 4.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 0}
+{"i": 0, "method": "screen", "ok": true, "ms": 4.166, "t_ms": 4.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 1}
+{"i": 0, "method": "screen", "ok": true, "ms": 3.475, "t_ms": 3.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 2}
+{"i": 0, "method": "screen", "ok": true, "ms": 3.784, "t_ms": 4.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 3}
+{"i": 0, "method": "screen", "ok": true, "ms": 4.478, "t_ms": 4.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 4}
+{"i": 0, "method": "screen", "ok": true, "ms": 3.974, "t_ms": 4.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 5}
+{"i": 0, "method": "screen", "ok": true, "ms": 4.068, "t_ms": 4.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 6}
+{"i": 0, "method": "screen", "ok": true, "ms": 4.324, "t_ms": 4.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 7}
+{"i": 0, "method": "screen", "ok": true, "ms": 3.942, "t_ms": 4.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 8}
+{"i": 0, "method": "screen", "ok": true, "ms": 4.726, "t_ms": 4.9, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "cold", "rep": 9}
+{"i": 0, "method": "screen", "ok": true, "ms": 4.605, "t_ms": 4.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warmup"}
+{"i": 1, "method": "screen", "ok": true, "ms": 1.865, "t_ms": 6.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 2, "method": "screen", "ok": true, "ms": 2.067, "t_ms": 9.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 3, "method": "screen", "ok": true, "ms": 1.742, "t_ms": 10.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 4, "method": "screen", "ok": true, "ms": 1.637, "t_ms": 12.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 5, "method": "screen", "ok": true, "ms": 1.71, "t_ms": 14.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 6, "method": "screen", "ok": true, "ms": 1.663, "t_ms": 16.2, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 7, "method": "screen", "ok": true, "ms": 1.658, "t_ms": 17.9, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 8, "method": "screen", "ok": true, "ms": 1.647, "t_ms": 19.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 9, "method": "screen", "ok": true, "ms": 1.529, "t_ms": 21.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 10, "method": "screen", "ok": true, "ms": 1.567, "t_ms": 22.9, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 11, "method": "screen", "ok": true, "ms": 1.59, "t_ms": 24.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 12, "method": "screen", "ok": true, "ms": 1.632, "t_ms": 26.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 13, "method": "screen", "ok": true, "ms": 1.588, "t_ms": 28.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 14, "method": "screen", "ok": true, "ms": 1.612, "t_ms": 29.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 15, "method": "screen", "ok": true, "ms": 1.554, "t_ms": 31.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 16, "method": "screen", "ok": true, "ms": 1.624, "t_ms": 33.2, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 17, "method": "screen", "ok": true, "ms": 1.579, "t_ms": 34.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 18, "method": "screen", "ok": true, "ms": 1.548, "t_ms": 36.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 19, "method": "screen", "ok": true, "ms": 1.615, "t_ms": 38.2, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 20, "method": "screen", "ok": true, "ms": 1.589, "t_ms": 39.9, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 21, "method": "screen", "ok": true, "ms": 1.588, "t_ms": 41.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 22, "method": "screen", "ok": true, "ms": 1.83, "t_ms": 43.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 23, "method": "screen", "ok": true, "ms": 1.749, "t_ms": 45.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 24, "method": "screen", "ok": true, "ms": 1.689, "t_ms": 47.2, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 25, "method": "screen", "ok": true, "ms": 1.571, "t_ms": 48.8, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 26, "method": "screen", "ok": true, "ms": 1.559, "t_ms": 50.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 27, "method": "screen", "ok": true, "ms": 1.573, "t_ms": 52.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 28, "method": "screen", "ok": true, "ms": 1.518, "t_ms": 53.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 29, "method": "screen", "ok": true, "ms": 1.572, "t_ms": 55.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 30, "method": "screen", "ok": true, "ms": 1.529, "t_ms": 57.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 31, "method": "screen", "ok": true, "ms": 1.566, "t_ms": 58.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 32, "method": "screen", "ok": true, "ms": 1.567, "t_ms": 60.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 33, "method": "screen", "ok": true, "ms": 1.564, "t_ms": 62.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 34, "method": "screen", "ok": true, "ms": 1.539, "t_ms": 63.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 35, "method": "screen", "ok": true, "ms": 1.558, "t_ms": 65.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 36, "method": "screen", "ok": true, "ms": 1.551, "t_ms": 66.9, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 37, "method": "screen", "ok": true, "ms": 1.554, "t_ms": 68.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 38, "method": "screen", "ok": true, "ms": 1.564, "t_ms": 70.2, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 39, "method": "screen", "ok": true, "ms": 1.565, "t_ms": 71.9, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 40, "method": "screen", "ok": true, "ms": 1.658, "t_ms": 73.7, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 41, "method": "screen", "ok": true, "ms": 1.56, "t_ms": 75.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 42, "method": "screen", "ok": true, "ms": 1.577, "t_ms": 77.0, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 43, "method": "screen", "ok": true, "ms": 1.545, "t_ms": 78.6, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 44, "method": "screen", "ok": true, "ms": 1.555, "t_ms": 80.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 45, "method": "screen", "ok": true, "ms": 1.533, "t_ms": 81.9, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 46, "method": "screen", "ok": true, "ms": 1.561, "t_ms": 83.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 47, "method": "screen", "ok": true, "ms": 1.862, "t_ms": 85.5, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 48, "method": "screen", "ok": true, "ms": 1.782, "t_ms": 87.4, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 49, "method": "screen", "ok": true, "ms": 1.727, "t_ms": 89.3, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 50, "method": "screen", "ok": true, "ms": 1.722, "t_ms": 91.1, "w": 900, "h": 600, "file": null, "err": "", "window": "editor 900x600", "kind": "warm"}
+{"i": 0, "method": "composite", "ok": true, "ms": 15.352, "t_ms": 16.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 0}
+{"i": 0, "method": "composite", "ok": true, "ms": 17.805, "t_ms": 18.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 1}
+{"i": 0, "method": "composite", "ok": true, "ms": 20.098, "t_ms": 20.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 2}
+{"i": 0, "method": "composite", "ok": true, "ms": 14.74, "t_ms": 15.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 3}
+{"i": 0, "method": "composite", "ok": true, "ms": 14.625, "t_ms": 15.1, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 4}
+{"i": 0, "method": "composite", "ok": true, "ms": 14.831, "t_ms": 15.4, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 5}
+{"i": 0, "method": "composite", "ok": true, "ms": 12.899, "t_ms": 13.1, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 6}
+{"i": 0, "method": "composite", "ok": true, "ms": 16.516, "t_ms": 20.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 7}
+{"i": 0, "method": "composite", "ok": true, "ms": 15.051, "t_ms": 15.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 8}
+{"i": 0, "method": "composite", "ok": true, "ms": 12.265, "t_ms": 12.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 9}
+{"i": 0, "method": "composite", "ok": true, "ms": 13.3, "t_ms": 14.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warmup"}
+{"i": 1, "method": "composite", "ok": true, "ms": 6.657, "t_ms": 20.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 2, "method": "composite", "ok": true, "ms": 10.823, "t_ms": 32.1, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 3, "method": "composite", "ok": true, "ms": 8.113, "t_ms": 41.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 4, "method": "composite", "ok": true, "ms": 7.608, "t_ms": 49.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 5, "method": "composite", "ok": true, "ms": 7.707, "t_ms": 57.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 6, "method": "composite", "ok": true, "ms": 7.952, "t_ms": 66.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 7, "method": "composite", "ok": true, "ms": 7.62, "t_ms": 74.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 8, "method": "composite", "ok": true, "ms": 8.257, "t_ms": 83.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 9, "method": "composite", "ok": true, "ms": 7.71, "t_ms": 91.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 10, "method": "composite", "ok": true, "ms": 7.977, "t_ms": 99.8, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 11, "method": "composite", "ok": true, "ms": 7.827, "t_ms": 108.4, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 12, "method": "composite", "ok": true, "ms": 8.003, "t_ms": 117.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 13, "method": "composite", "ok": true, "ms": 8.006, "t_ms": 125.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 14, "method": "composite", "ok": true, "ms": 8.159, "t_ms": 134.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 15, "method": "composite", "ok": true, "ms": 8.034, "t_ms": 142.9, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 16, "method": "composite", "ok": true, "ms": 8.065, "t_ms": 151.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 17, "method": "composite", "ok": true, "ms": 7.997, "t_ms": 160.1, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 18, "method": "composite", "ok": true, "ms": 7.839, "t_ms": 168.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 19, "method": "composite", "ok": true, "ms": 8.018, "t_ms": 177.1, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 20, "method": "composite", "ok": true, "ms": 8.009, "t_ms": 185.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 21, "method": "composite", "ok": true, "ms": 7.769, "t_ms": 194.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 22, "method": "composite", "ok": true, "ms": 8.223, "t_ms": 202.8, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 23, "method": "composite", "ok": true, "ms": 7.622, "t_ms": 211.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 24, "method": "composite", "ok": true, "ms": 8.111, "t_ms": 219.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 25, "method": "composite", "ok": true, "ms": 7.666, "t_ms": 228.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 26, "method": "composite", "ok": true, "ms": 11.427, "t_ms": 240.1, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 27, "method": "composite", "ok": true, "ms": 7.945, "t_ms": 248.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 28, "method": "composite", "ok": true, "ms": 7.763, "t_ms": 257.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 29, "method": "composite", "ok": true, "ms": 7.623, "t_ms": 265.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 30, "method": "composite", "ok": true, "ms": 7.619, "t_ms": 273.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 31, "method": "composite", "ok": true, "ms": 7.946, "t_ms": 282.1, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 32, "method": "composite", "ok": true, "ms": 20.248, "t_ms": 302.9, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 33, "method": "composite", "ok": true, "ms": 7.411, "t_ms": 311.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 34, "method": "composite", "ok": true, "ms": 7.614, "t_ms": 319.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 35, "method": "composite", "ok": true, "ms": 8.238, "t_ms": 328.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 36, "method": "composite", "ok": true, "ms": 8.815, "t_ms": 337.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 37, "method": "composite", "ok": true, "ms": 7.976, "t_ms": 346.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 38, "method": "composite", "ok": true, "ms": 7.976, "t_ms": 355.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 39, "method": "composite", "ok": true, "ms": 7.846, "t_ms": 363.8, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 40, "method": "composite", "ok": true, "ms": 8.032, "t_ms": 372.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 41, "method": "composite", "ok": true, "ms": 10.206, "t_ms": 383.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 42, "method": "composite", "ok": true, "ms": 8.241, "t_ms": 392.1, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 43, "method": "composite", "ok": true, "ms": 7.706, "t_ms": 400.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 44, "method": "composite", "ok": true, "ms": 7.602, "t_ms": 408.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 45, "method": "composite", "ok": true, "ms": 7.803, "t_ms": 417.1, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 46, "method": "composite", "ok": true, "ms": 7.856, "t_ms": 425.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 47, "method": "composite", "ok": true, "ms": 7.93, "t_ms": 434.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 48, "method": "composite", "ok": true, "ms": 7.832, "t_ms": 442.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 49, "method": "composite", "ok": true, "ms": 7.789, "t_ms": 451.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 50, "method": "composite", "ok": true, "ms": 8.582, "t_ms": 460.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 0, "method": "screen", "ok": true, "ms": 10.994, "t_ms": 11.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 0}
+{"i": 0, "method": "screen", "ok": true, "ms": 11.014, "t_ms": 11.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 1}
+{"i": 0, "method": "screen", "ok": true, "ms": 11.934, "t_ms": 12.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 2}
+{"i": 0, "method": "screen", "ok": true, "ms": 10.655, "t_ms": 11.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 3}
+{"i": 0, "method": "screen", "ok": true, "ms": 11.27, "t_ms": 11.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 4}
+{"i": 0, "method": "screen", "ok": true, "ms": 17.943, "t_ms": 18.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 5}
+{"i": 0, "method": "screen", "ok": true, "ms": 15.951, "t_ms": 16.8, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 6}
+{"i": 0, "method": "screen", "ok": true, "ms": 11.192, "t_ms": 11.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 7}
+{"i": 0, "method": "screen", "ok": true, "ms": 13.117, "t_ms": 13.8, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 8}
+{"i": 0, "method": "screen", "ok": true, "ms": 11.402, "t_ms": 11.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "cold", "rep": 9}
+{"i": 0, "method": "screen", "ok": true, "ms": 14.314, "t_ms": 14.9, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warmup"}
+{"i": 1, "method": "screen", "ok": true, "ms": 6.313, "t_ms": 21.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 2, "method": "screen", "ok": true, "ms": 7.718, "t_ms": 29.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 3, "method": "screen", "ok": true, "ms": 7.953, "t_ms": 38.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 4, "method": "screen", "ok": true, "ms": 7.754, "t_ms": 46.4, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 5, "method": "screen", "ok": true, "ms": 7.697, "t_ms": 54.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 6, "method": "screen", "ok": true, "ms": 8.177, "t_ms": 63.4, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 7, "method": "screen", "ok": true, "ms": 8.105, "t_ms": 72.1, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 8, "method": "screen", "ok": true, "ms": 7.842, "t_ms": 80.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 9, "method": "screen", "ok": true, "ms": 8.301, "t_ms": 89.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 10, "method": "screen", "ok": true, "ms": 8.207, "t_ms": 98.4, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 11, "method": "screen", "ok": true, "ms": 7.876, "t_ms": 106.9, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 12, "method": "screen", "ok": true, "ms": 7.887, "t_ms": 115.4, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 13, "method": "screen", "ok": true, "ms": 8.08, "t_ms": 124.1, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 14, "method": "screen", "ok": true, "ms": 8.309, "t_ms": 133.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 15, "method": "screen", "ok": true, "ms": 8.021, "t_ms": 141.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 16, "method": "screen", "ok": true, "ms": 7.722, "t_ms": 150.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 17, "method": "screen", "ok": true, "ms": 7.617, "t_ms": 158.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 18, "method": "screen", "ok": true, "ms": 8.063, "t_ms": 166.9, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 19, "method": "screen", "ok": true, "ms": 7.993, "t_ms": 175.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 20, "method": "screen", "ok": true, "ms": 8.194, "t_ms": 184.4, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 21, "method": "screen", "ok": true, "ms": 8.515, "t_ms": 193.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 22, "method": "screen", "ok": true, "ms": 7.711, "t_ms": 201.8, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 23, "method": "screen", "ok": true, "ms": 7.958, "t_ms": 210.4, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 24, "method": "screen", "ok": true, "ms": 8.005, "t_ms": 219.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 25, "method": "screen", "ok": true, "ms": 9.796, "t_ms": 229.8, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 26, "method": "screen", "ok": true, "ms": 8.443, "t_ms": 238.9, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 27, "method": "screen", "ok": true, "ms": 7.998, "t_ms": 247.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 28, "method": "screen", "ok": true, "ms": 7.736, "t_ms": 255.9, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 29, "method": "screen", "ok": true, "ms": 7.603, "t_ms": 264.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 30, "method": "screen", "ok": true, "ms": 7.839, "t_ms": 272.6, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 31, "method": "screen", "ok": true, "ms": 8.051, "t_ms": 281.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 32, "method": "screen", "ok": true, "ms": 8.058, "t_ms": 290.0, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 33, "method": "screen", "ok": true, "ms": 8.071, "t_ms": 298.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 34, "method": "screen", "ok": true, "ms": 8.01, "t_ms": 307.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 35, "method": "screen", "ok": true, "ms": 7.71, "t_ms": 315.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 36, "method": "screen", "ok": true, "ms": 7.962, "t_ms": 324.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 37, "method": "screen", "ok": true, "ms": 7.83, "t_ms": 332.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 38, "method": "screen", "ok": true, "ms": 7.952, "t_ms": 341.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 39, "method": "screen", "ok": true, "ms": 7.947, "t_ms": 349.9, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 40, "method": "screen", "ok": true, "ms": 7.788, "t_ms": 358.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 41, "method": "screen", "ok": true, "ms": 7.974, "t_ms": 366.9, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 42, "method": "screen", "ok": true, "ms": 7.994, "t_ms": 375.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 43, "method": "screen", "ok": true, "ms": 8.149, "t_ms": 384.3, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 44, "method": "screen", "ok": true, "ms": 8.575, "t_ms": 393.5, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 45, "method": "screen", "ok": true, "ms": 8.693, "t_ms": 402.8, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 46, "method": "screen", "ok": true, "ms": 8.025, "t_ms": 411.4, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 47, "method": "screen", "ok": true, "ms": 8.776, "t_ms": 420.8, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 48, "method": "screen", "ok": true, "ms": 7.753, "t_ms": 429.2, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 49, "method": "screen", "ok": true, "ms": 7.737, "t_ms": 437.7, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 50, "method": "screen", "ok": true, "ms": 8.468, "t_ms": 446.8, "w": 1920, "h": 1080, "file": null, "err": "", "window": "chrome maximised 1920x1080", "kind": "warm"}
+{"i": 0, "method": "composite", "ok": true, "ms": 62.708, "t_ms": 63.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 0}
+{"i": 0, "method": "composite", "ok": true, "ms": 58.398, "t_ms": 60.6, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 1}
+{"i": 0, "method": "composite", "ok": true, "ms": 56.179, "t_ms": 61.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 2}
+{"i": 0, "method": "composite", "ok": true, "ms": 52.571, "t_ms": 53.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 3}
+{"i": 0, "method": "composite", "ok": true, "ms": 68.21, "t_ms": 71.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 4}
+{"i": 0, "method": "composite", "ok": true, "ms": 108.852, "t_ms": 112.4, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 5}
+{"i": 0, "method": "composite", "ok": true, "ms": 119.924, "t_ms": 120.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 6}
+{"i": 0, "method": "composite", "ok": true, "ms": 58.009, "t_ms": 62.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 7}
+{"i": 0, "method": "composite", "ok": true, "ms": 57.663, "t_ms": 64.2, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 8}
+{"i": 0, "method": "composite", "ok": true, "ms": 63.113, "t_ms": 66.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 9}
+{"i": 0, "method": "composite", "ok": true, "ms": 56.569, "t_ms": 59.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warmup"}
+{"i": 1, "method": "composite", "ok": true, "ms": 34.55, "t_ms": 94.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 2, "method": "composite", "ok": true, "ms": 37.605, "t_ms": 135.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 3, "method": "composite", "ok": true, "ms": 37.275, "t_ms": 174.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 4, "method": "composite", "ok": true, "ms": 90.506, "t_ms": 268.7, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 5, "method": "composite", "ok": true, "ms": 87.284, "t_ms": 359.3, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 6, "method": "composite", "ok": true, "ms": 37.613, "t_ms": 399.6, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 7, "method": "composite", "ok": true, "ms": 43.585, "t_ms": 446.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 8, "method": "composite", "ok": true, "ms": 38.603, "t_ms": 487.4, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 9, "method": "composite", "ok": true, "ms": 38.205, "t_ms": 528.4, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 10, "method": "composite", "ok": true, "ms": 37.97, "t_ms": 569.2, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 11, "method": "composite", "ok": true, "ms": 87.054, "t_ms": 659.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 12, "method": "composite", "ok": true, "ms": 37.893, "t_ms": 699.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 13, "method": "composite", "ok": true, "ms": 40.963, "t_ms": 743.3, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 14, "method": "composite", "ok": true, "ms": 38.504, "t_ms": 785.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 15, "method": "composite", "ok": true, "ms": 52.765, "t_ms": 840.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 16, "method": "composite", "ok": true, "ms": 39.911, "t_ms": 883.6, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 17, "method": "composite", "ok": true, "ms": 107.716, "t_ms": 994.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 18, "method": "composite", "ok": true, "ms": 38.457, "t_ms": 1035.4, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 19, "method": "composite", "ok": true, "ms": 38.334, "t_ms": 1076.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 20, "method": "composite", "ok": true, "ms": 103.917, "t_ms": 1183.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 21, "method": "composite", "ok": true, "ms": 38.011, "t_ms": 1224.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 22, "method": "composite", "ok": true, "ms": 37.302, "t_ms": 1264.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 23, "method": "composite", "ok": true, "ms": 132.544, "t_ms": 1400.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 24, "method": "composite", "ok": true, "ms": 55.3, "t_ms": 1459.2, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 25, "method": "composite", "ok": true, "ms": 82.124, "t_ms": 1544.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 26, "method": "composite", "ok": true, "ms": 39.124, "t_ms": 1586.4, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 27, "method": "composite", "ok": true, "ms": 56.805, "t_ms": 1646.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 28, "method": "composite", "ok": true, "ms": 37.983, "t_ms": 1687.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 29, "method": "composite", "ok": true, "ms": 59.088, "t_ms": 1749.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 30, "method": "composite", "ok": true, "ms": 38.376, "t_ms": 1792.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 31, "method": "composite", "ok": true, "ms": 40.628, "t_ms": 1836.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 32, "method": "composite", "ok": true, "ms": 41.968, "t_ms": 1880.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 33, "method": "composite", "ok": true, "ms": 38.302, "t_ms": 1922.3, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 34, "method": "composite", "ok": true, "ms": 37.721, "t_ms": 1962.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 35, "method": "composite", "ok": true, "ms": 45.885, "t_ms": 2011.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 36, "method": "composite", "ok": true, "ms": 40.57, "t_ms": 2055.2, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 37, "method": "composite", "ok": true, "ms": 38.771, "t_ms": 2096.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 38, "method": "composite", "ok": true, "ms": 37.808, "t_ms": 2137.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 39, "method": "composite", "ok": true, "ms": 38.266, "t_ms": 2179.4, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 40, "method": "composite", "ok": true, "ms": 38.632, "t_ms": 2220.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 41, "method": "composite", "ok": true, "ms": 38.98, "t_ms": 2263.2, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 42, "method": "composite", "ok": true, "ms": 40.138, "t_ms": 2306.7, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 43, "method": "composite", "ok": true, "ms": 38.548, "t_ms": 2348.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 44, "method": "composite", "ok": true, "ms": 69.661, "t_ms": 2422.7, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 45, "method": "composite", "ok": true, "ms": 49.066, "t_ms": 2474.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 46, "method": "composite", "ok": true, "ms": 68.815, "t_ms": 2546.4, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 47, "method": "composite", "ok": true, "ms": 37.773, "t_ms": 2587.3, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 48, "method": "composite", "ok": true, "ms": 84.853, "t_ms": 2675.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 49, "method": "composite", "ok": true, "ms": 41.844, "t_ms": 2719.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 50, "method": "composite", "ok": true, "ms": 41.578, "t_ms": 2764.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 0, "method": "screen", "ok": true, "ms": 48.216, "t_ms": 53.3, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 0}
+{"i": 0, "method": "screen", "ok": true, "ms": 61.331, "t_ms": 61.6, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 1}
+{"i": 0, "method": "screen", "ok": true, "ms": 131.663, "t_ms": 132.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 2}
+{"i": 0, "method": "screen", "ok": true, "ms": 48.055, "t_ms": 48.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 3}
+{"i": 0, "method": "screen", "ok": true, "ms": 47.791, "t_ms": 48.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 4}
+{"i": 0, "method": "screen", "ok": true, "ms": 52.75, "t_ms": 53.4, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 5}
+{"i": 0, "method": "screen", "ok": true, "ms": 45.913, "t_ms": 46.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 6}
+{"i": 0, "method": "screen", "ok": true, "ms": 51.523, "t_ms": 52.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 7}
+{"i": 0, "method": "screen", "ok": true, "ms": 61.76, "t_ms": 62.2, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 8}
+{"i": 0, "method": "screen", "ok": true, "ms": 47.633, "t_ms": 48.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "cold", "rep": 9}
+{"i": 0, "method": "screen", "ok": true, "ms": 51.989, "t_ms": 52.7, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warmup"}
+{"i": 1, "method": "screen", "ok": true, "ms": 28.977, "t_ms": 81.7, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 2, "method": "screen", "ok": true, "ms": 39.369, "t_ms": 123.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 3, "method": "screen", "ok": true, "ms": 38.448, "t_ms": 165.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 4, "method": "screen", "ok": true, "ms": 41.662, "t_ms": 210.2, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 5, "method": "screen", "ok": true, "ms": 37.723, "t_ms": 250.7, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 6, "method": "screen", "ok": true, "ms": 75.653, "t_ms": 328.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 7, "method": "screen", "ok": true, "ms": 83.743, "t_ms": 415.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 8, "method": "screen", "ok": true, "ms": 67.216, "t_ms": 485.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 9, "method": "screen", "ok": true, "ms": 37.949, "t_ms": 526.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 10, "method": "screen", "ok": true, "ms": 104.247, "t_ms": 633.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 11, "method": "screen", "ok": true, "ms": 121.892, "t_ms": 759.2, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 12, "method": "screen", "ok": true, "ms": 59.076, "t_ms": 820.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 13, "method": "screen", "ok": true, "ms": 57.112, "t_ms": 881.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 14, "method": "screen", "ok": true, "ms": 41.846, "t_ms": 925.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 15, "method": "screen", "ok": true, "ms": 37.088, "t_ms": 965.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 16, "method": "screen", "ok": true, "ms": 75.476, "t_ms": 1044.4, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 17, "method": "screen", "ok": true, "ms": 64.435, "t_ms": 1111.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 18, "method": "screen", "ok": true, "ms": 50.722, "t_ms": 1165.3, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 19, "method": "screen", "ok": true, "ms": 38.094, "t_ms": 1206.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 20, "method": "screen", "ok": true, "ms": 126.079, "t_ms": 1334.7, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 21, "method": "screen", "ok": true, "ms": 90.044, "t_ms": 1427.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 22, "method": "screen", "ok": true, "ms": 82.411, "t_ms": 1512.5, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 23, "method": "screen", "ok": true, "ms": 111.705, "t_ms": 1627.2, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 24, "method": "screen", "ok": true, "ms": 64.985, "t_ms": 1695.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 25, "method": "screen", "ok": true, "ms": 38.073, "t_ms": 1736.6, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 26, "method": "screen", "ok": true, "ms": 104.579, "t_ms": 1844.3, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 27, "method": "screen", "ok": true, "ms": 39.106, "t_ms": 1886.3, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 28, "method": "screen", "ok": true, "ms": 98.33, "t_ms": 1987.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 29, "method": "screen", "ok": true, "ms": 69.861, "t_ms": 2060.6, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 30, "method": "screen", "ok": true, "ms": 37.842, "t_ms": 2101.4, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 31, "method": "screen", "ok": true, "ms": 37.827, "t_ms": 2142.3, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 32, "method": "screen", "ok": true, "ms": 72.309, "t_ms": 2217.6, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 33, "method": "screen", "ok": true, "ms": 40.591, "t_ms": 2261.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 34, "method": "screen", "ok": true, "ms": 81.208, "t_ms": 2345.3, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 35, "method": "screen", "ok": true, "ms": 81.83, "t_ms": 2429.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 36, "method": "screen", "ok": true, "ms": 47.438, "t_ms": 2480.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 37, "method": "screen", "ok": true, "ms": 79.289, "t_ms": 2562.7, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 38, "method": "screen", "ok": true, "ms": 41.921, "t_ms": 2607.2, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 39, "method": "screen", "ok": true, "ms": 129.13, "t_ms": 2739.2, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 40, "method": "screen", "ok": true, "ms": 37.869, "t_ms": 2780.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 41, "method": "screen", "ok": true, "ms": 87.111, "t_ms": 2869.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 42, "method": "screen", "ok": true, "ms": 37.591, "t_ms": 2911.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 43, "method": "screen", "ok": true, "ms": 47.941, "t_ms": 2961.9, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 44, "method": "screen", "ok": true, "ms": 126.803, "t_ms": 3091.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 45, "method": "screen", "ok": true, "ms": 37.222, "t_ms": 3132.1, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 46, "method": "screen", "ok": true, "ms": 54.754, "t_ms": 3189.7, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 47, "method": "screen", "ok": true, "ms": 37.3, "t_ms": 3230.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 48, "method": "screen", "ok": true, "ms": 37.02, "t_ms": 3270.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 49, "method": "screen", "ok": true, "ms": 80.825, "t_ms": 3354.0, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}
+{"i": 50, "method": "screen", "ok": true, "ms": 39.788, "t_ms": 3396.8, "w": 3840, "h": 2160, "file": null, "err": "", "window": "chrome maximised 3840x2160", "kind": "warm"}

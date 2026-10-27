@@ -1,0 +1,66 @@
+#!/usr/bin/env bash
+# A private, invisible X11 desktop for unattended runs, so the user's own
+# (Wayland) desktop is never touched:
+#   Xvfb :N (1920x1080, 24-bit, Composite on) + Openbox as window manager,
+#   its own D-Bus session bus (so its own AT-SPI accessibility bus and
+#   registry), its own HOME and XDG_RUNTIME_DIR (fresh profiles, fresh
+#   gsettings).
+#
+#   xs start N [a11y-on|a11y-off]   start display :N (default a11y-on = the GNOME
+#                                   setting org.gnome.desktop.interface toolkit-accessibility)
+#   xs run N CMD...                 run CMD inside :N (DISPLAY, bus, HOME set)
+#   xs stop N                       kill everything that belongs to :N
+#
+# Everything for :N lives in /var/tmp/xs-N (home/, run/, env, logs).
+set -u
+cmd="$1"; N="$2"; shift 2
+D=/var/tmp/xs-$N
+case "$cmd" in
+start)
+    a11y="${1:-a11y-on}"
+    "$0" stop "$N" 2>/dev/null
+    rm -rf "$D"; mkdir -p "$D/home" "$D/run"; chmod 700 "$D/run"
+    Xvfb ":$N" -screen 0 ${XS_SIZE:-1920x1080}x24 -dpi 96 +extension Composite -nolisten tcp -noreset >"$D/xvfb.log" 2>&1 &
+    echo $! > "$D/xvfb.pid"
+    for _ in $(seq 50); do [ -e "/tmp/.X11-unix/X$N" ] && break; sleep 0.1; done
+    # Inside the private bus: write the environment for "xs run", set the
+    # accessibility setting, start Openbox, then stay alive.
+    env -i PATH="$PATH" USER="$USER" LOGNAME="$USER" SHELL=/bin/bash LANG=en_US.UTF-8 \
+        HOME="$D/home" XDG_RUNTIME_DIR="$D/run" DISPLAY=":$N" XDG_SESSION_TYPE=x11 \
+        dbus-run-session -- bash -c '
+            env | grep -E "^(DBUS_SESSION_BUS_ADDRESS|DISPLAY|HOME|XDG_RUNTIME_DIR|XDG_SESSION_TYPE|PATH|LANG|USER)=" > "'"$D"'/env"
+            if [ "'"$a11y"'" = a11y-on ]; then v=true; else v=false; fi
+            gsettings set org.gnome.desktop.interface toolkit-accessibility $v
+            gsettings set org.gnome.desktop.interface enable-animations true
+            openbox >"'"$D"'/openbox.log" 2>&1 &
+            exec sleep infinity' >"$D/session.log" 2>&1 &
+    echo $! > "$D/session.pid"
+    for _ in $(seq 50); do [ -s "$D/env" ] && break; sleep 0.1; done
+    sleep 1
+    echo "display :$N up ($a11y), files in $D"
+    ;;
+run)
+    set -a; . "$D/env"; set +a
+    unset WAYLAND_DISPLAY
+    export MOZ_ENABLE_WAYLAND=0 GDK_BACKEND=x11 NO_AT_BRIDGE=0
+    exec "$@"
+    ;;
+kill)
+    # Only processes of THIS display (HOME=$D/home) whose command line matches:
+    # the user's own apps on their desktop are never touched.
+    for p in $(pgrep -u "$USER" -f "$1"); do
+        grep -qz "^HOME=$D/home$" /proc/$p/environ 2>/dev/null && kill "${2:--TERM}" "$p" 2>/dev/null
+    done
+    sleep 1
+    ;;
+stop)
+    # every process whose environment points at this display's HOME
+    for p in $(pgrep -u "$USER"); do
+        grep -qz "^HOME=$D/home$" /proc/$p/environ 2>/dev/null && kill "$p" 2>/dev/null
+    done
+    [ -f "$D/session.pid" ] && kill "$(cat "$D/session.pid")" 2>/dev/null
+    [ -f "$D/xvfb.pid" ] && kill "$(cat "$D/xvfb.pid")" 2>/dev/null
+    sleep 1
+    ;;
+*) echo "usage: xs start|run|kill|stop N ..."; exit 1 ;;
+esac

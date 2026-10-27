@@ -1,0 +1,3 @@
+{"ready":true,"mono_ms":10842059.158,"targets":[":1.2"]}
+{"mono_ms":10843462.482,"event":"object:text-changed:insert","d1":0,"d2":1,"handle":":1.2/org/gnome/TextEditor/a11y/358e419d_1813_4537_9b68_81a8c5e2660a"}
+{"mono_ms":10847351.033,"event":"object:children-changed:remove","d1":1,"d2":0,"handle":":1.2/org/gnome/TextEditor/a11y/5c933832_8fe6_4699_91d9_3802828909ce"}

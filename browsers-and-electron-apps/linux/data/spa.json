@@ -1,0 +1,37 @@
+{
+ "before": {
+  "window": "GitHub - rust-lang/rust: Empowering everyone to build reliable and efficient software. \u00b7 GitHub - Google Chrome",
+  "nodes": 1084,
+  "document_name": "GitHub - rust-lang/rust: Empowering everyone to build reliable and efficient software. \u00b7 GitHub",
+  "document_URI": "https://github.com/rust-lang/rust",
+  "address_bar": [
+   "github.com/rust-lang/rust"
+  ],
+  "headings": [
+   "Navigation Menu",
+   "Repository navigation",
+   "Latest commit",
+   "History",
+   "Folders and files",
+   "Repository files navigation"
+  ]
+ },
+ "pressed": "link 'library', action 'jump' -> True",
+ "after": {
+  "window": "rust/library at main \u00b7 rust-lang/rust \u00b7 GitHub - Google Chrome",
+  "nodes": 741,
+  "document_name": "rust/library at main \u00b7 rust-lang/rust \u00b7 GitHub",
+  "document_URI": "https://github.com/rust-lang/rust/tree/main/library",
+  "address_bar": [
+   "github.com/rust-lang/rust/tree/main/library"
+  ],
+  "headings": [
+   "Navigation Menu",
+   "Repository navigation",
+   "Expand file tree",
+   "Breadcrumbs",
+   "library",
+   "Directory actions"
+  ]
+ }
+}

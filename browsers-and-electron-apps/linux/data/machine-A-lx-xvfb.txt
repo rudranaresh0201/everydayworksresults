@@ -1,0 +1,11 @@
+Ubuntu 26.04.1 LTS
+7.0.0-38-generic
+Model name:                              Intel(R) Core(TM) Ultra 5 125H
+power: AC=1 balanced
+chrome: Google Chrome 156.0.8078.47 
+vscode: 1.143.1 (tarball)
+at-spi2-core 2.60.4-0ubuntu0.1
+libgtk-4-1 4.22.4+ds-0ubuntu0.1
+openbox 3.6.1-12ubuntu3
+python3-pyatspi 2.58.1-1
+xvfb 2:21.1.22-1ubuntu1.2

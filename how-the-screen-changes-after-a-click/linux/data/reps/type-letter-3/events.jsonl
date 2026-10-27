@@ -1,0 +1,8 @@
+{"ready":true,"mono_ms":10874098.943,"targets":[":1.2"]}
+{"mono_ms":10874355.027,"event":"object:children-changed:add","d1":1,"d2":0,"handle":":1.2/org/gnome/TextEditor/a11y/5c933832_8fe6_4699_91d9_3802828909ce"}
+{"mono_ms":10874368.605,"event":"object:bounds-changed:","d1":0,"d2":0,"handle":":1.2/org/gnome/TextEditor/a11y/0086bf68_aaf2_4293_902f_0154a279439c"}
+{"mono_ms":10875351.143,"event":"object:children-changed:remove","d1":1,"d2":0,"handle":":1.2/org/gnome/TextEditor/a11y/5c933832_8fe6_4699_91d9_3802828909ce"}
+{"mono_ms":10875503.923,"event":"object:text-changed:insert","d1":0,"d2":1,"handle":":1.2/org/gnome/TextEditor/a11y/358e419d_1813_4537_9b68_81a8c5e2660a"}
+{"mono_ms":10878354.995,"event":"object:children-changed:add","d1":1,"d2":0,"handle":":1.2/org/gnome/TextEditor/a11y/5c933832_8fe6_4699_91d9_3802828909ce"}
+{"mono_ms":10878369.501,"event":"object:bounds-changed:","d1":0,"d2":0,"handle":":1.2/org/gnome/TextEditor/a11y/0086bf68_aaf2_4293_902f_0154a279439c"}
+{"mono_ms":10879352.020,"event":"object:children-changed:remove","d1":1,"d2":0,"handle":":1.2/org/gnome/TextEditor/a11y/5c933832_8fe6_4699_91d9_3802828909ce"}
