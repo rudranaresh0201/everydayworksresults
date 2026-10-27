@@ -1,0 +1,42 @@
+waiting 0 s: click the window to read
+reading "Mid table" (process chrome, pid 11329)
+PR4-lx-plain-chrome-midtable #0 (warm-up): 3783 nodes, depth 10, walk 1860.6 ms, json 1.8 ms, 1143636 B -> gzip 61167 B (5%), 0 failed calls
+PR4-lx-plain-chrome-midtable #1: 3783 nodes, depth 10, walk 1826.3 ms, json 1.4 ms, 1143636 B -> gzip 61166 B (5%), 0 failed calls
+PR4-lx-plain-chrome-midtable #2: 3783 nodes, depth 10, walk 1918.3 ms, json 1.7 ms, 1143636 B -> gzip 61167 B (5%), 0 failed calls
+PR4-lx-plain-chrome-midtable #3: 3783 nodes, depth 10, walk 1990.7 ms, json 1.8 ms, 1143635 B -> gzip 61166 B (5%), 0 failed calls
+PR4-lx-plain-chrome-midtable #4: 3783 nodes, depth 10, walk 2016.4 ms, json 1.3 ms, 1143636 B -> gzip 61165 B (5%), 0 failed calls
+PR4-lx-plain-chrome-midtable #5: 3783 nodes, depth 10, walk 1982.3 ms, json 1.1 ms, 1143636 B -> gzip 61167 B (5%), 0 failed calls
+PR4-lx-plain-chrome-midtable #6: 3783 nodes, depth 10, walk 1904.0 ms, json 1.8 ms, 1143636 B -> gzip 61164 B (5%), 0 failed calls
+PR4-lx-plain-chrome-midtable #7: 3783 nodes, depth 10, walk 1991.3 ms, json 1.2 ms, 1143636 B -> gzip 61163 B (5%), 0 failed calls
+PR4-lx-plain-chrome-midtable #8: 3783 nodes, depth 10, walk 1836.4 ms, json 1.2 ms, 1143636 B -> gzip 61164 B (5%), 0 failed calls
+PR4-lx-plain-chrome-midtable #9: 3783 nodes, depth 10, walk 1917.4 ms, json 1.1 ms, 1143635 B -> gzip 61165 B (5%), 0 failed calls
+PR4-lx-plain-chrome-midtable #10: 3783 nodes, depth 10, walk 1914.3 ms, json 1.1 ms, 1143643 B -> gzip 61170 B (5%), 0 failed calls
+tree written in 2.4 ms
+waiting 0 s: click the window to read
+reading "Big table" (process chrome, pid 12070)
+PR4-lx-plain-chrome-bigtable #0 (warm-up): 22683 nodes, depth 10, walk 11830.3 ms, json 8.4 ms, 6952629 B -> gzip 362007 B (5%), 0 failed calls
+PR4-lx-plain-chrome-bigtable #1: 22683 nodes, depth 10, walk 11134.4 ms, json 8.6 ms, 6952629 B -> gzip 362008 B (5%), 0 failed calls
+PR4-lx-plain-chrome-bigtable #2: 22683 nodes, depth 10, walk 11432.5 ms, json 8.4 ms, 6952635 B -> gzip 362010 B (5%), 0 failed calls
+PR4-lx-plain-chrome-bigtable #3: 22683 nodes, depth 10, walk 11037.3 ms, json 9.9 ms, 6952635 B -> gzip 362008 B (5%), 0 failed calls
+PR4-lx-plain-chrome-bigtable #4: 22683 nodes, depth 10, walk 11306.8 ms, json 6.9 ms, 6952629 B -> gzip 362008 B (5%), 0 failed calls
+PR4-lx-plain-chrome-bigtable #5: 22683 nodes, depth 10, walk 10955.3 ms, json 8.7 ms, 6952635 B -> gzip 362011 B (5%), 0 failed calls
+PR4-lx-plain-chrome-bigtable #6: 22683 nodes, depth 10, walk 11367.7 ms, json 7.1 ms, 6952629 B -> gzip 362008 B (5%), 0 failed calls
+PR4-lx-plain-chrome-bigtable #7: 22683 nodes, depth 10, walk 11231.4 ms, json 9.6 ms, 6952629 B -> gzip 362008 B (5%), 0 failed calls
+PR4-lx-plain-chrome-bigtable #8: 22683 nodes, depth 10, walk 11791.8 ms, json 7.0 ms, 6952629 B -> gzip 362008 B (5%), 0 failed calls
+PR4-lx-plain-chrome-bigtable #9: 22683 nodes, depth 10, walk 11396.0 ms, json 8.8 ms, 6952630 B -> gzip 362010 B (5%), 0 failed calls
+PR4-lx-plain-chrome-bigtable #10: 22683 nodes, depth 10, walk 11385.6 ms, json 7.7 ms, 6952630 B -> gzip 362011 B (5%), 0 failed calls
+tree written in 19.0 ms
+waiting 0 s: click the window to read
+reading "sheet-100000x52.xlsx — LibreOffice Calc" (process soffice.bin, pid 13304)
+PR4-lx-plain-sheet100k #0 (warm-up): 2019 nodes, depth 17, walk 915.2 ms, json 0.9 ms, 642234 B -> gzip 33647 B (5%), 0 failed calls
+PR4-lx-plain-sheet100k #1: 2019 nodes, depth 17, walk 846.3 ms, json 0.8 ms, 642234 B -> gzip 33647 B (5%), 0 failed calls
+PR4-lx-plain-sheet100k #2: 2019 nodes, depth 17, walk 805.3 ms, json 0.8 ms, 642234 B -> gzip 33647 B (5%), 0 failed calls
+PR4-lx-plain-sheet100k #3: 2019 nodes, depth 17, walk 812.9 ms, json 0.6 ms, 642234 B -> gzip 33647 B (5%), 0 failed calls
+PR4-lx-plain-sheet100k #4: 2019 nodes, depth 17, walk 841.5 ms, json 0.6 ms, 642234 B -> gzip 33648 B (5%), 0 failed calls
+PR4-lx-plain-sheet100k #5: 2019 nodes, depth 17, walk 875.7 ms, json 0.6 ms, 642234 B -> gzip 33648 B (5%), 0 failed calls
+PR4-lx-plain-sheet100k #6: 2019 nodes, depth 17, walk 860.3 ms, json 0.6 ms, 642234 B -> gzip 33647 B (5%), 0 failed calls
+PR4-lx-plain-sheet100k #7: 2019 nodes, depth 17, walk 809.1 ms, json 0.6 ms, 642234 B -> gzip 33648 B (5%), 0 failed calls
+PR4-lx-plain-sheet100k #8: 2019 nodes, depth 17, walk 822.2 ms, json 0.6 ms, 642234 B -> gzip 33648 B (5%), 0 failed calls
+PR4-lx-plain-sheet100k #9: 2019 nodes, depth 17, walk 827.5 ms, json 0.6 ms, 642234 B -> gzip 33647 B (5%), 0 failed calls
+PR4-lx-plain-sheet100k #10: 2019 nodes, depth 17, walk 860.1 ms, json 0.6 ms, 642241 B -> gzip 33655 B (5%), 0 failed calls
+tree written in 1.7 ms

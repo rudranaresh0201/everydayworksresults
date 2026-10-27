@@ -3,7 +3,7 @@ Results of the everyday-habit experiments, one folder per experiment (Windows an
 
 - `accessibility-tree-first-look/windows/` — Windows (UIA) side: findings, analysis, raw data, code used.
 - `accessibility-tree-first-look/linux/` — Linux (AT-SPI, X11) side: notes, raw data, analysis.
-- `accessibility-tree-first-look/pr4-followup/` — the PR 4 review: a 15,043-node window and a 100,000 × 52 xlsx read through UIA (Windows done; Linux kit not yet run).
+- `accessibility-tree-first-look/pr4-followup/` — the PR 4 review: a 15,043-node window and a 100,000 × 52 xlsx read through UIA and AT-SPI (Windows and Linux done).
 - `finding-the-same-button-again/linux/` — Linux side: findings F1–F9, notes, recordings, analysis.
 - `browsers-and-electron-apps/linux/` — Linux side: findings F1–F7 (Chrome, VS Code; Firefox untested), notes, cold-start table, code.
 - `photographing-one-window/linux/` — Linux side (X11 Composite on Xvfb): findings F1–F8, notes, pictures, σ corpus, code.

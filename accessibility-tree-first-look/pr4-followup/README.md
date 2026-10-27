@@ -50,10 +50,27 @@ The dumper's own 10,000-cell guard was switched off (`--grid-limit 100000000`), 
   - So for LibreOffice on Windows, "Excel or a complex web page can have 10,000–20,000 nodes" is the wrong worry. **A spreadsheet's cells are not in the tree at all.**
   - **Excel itself is still not measured** (not installed). Excel is known to expose its cells through UIA's Grid/Table patterns, so it may behave quite differently, and it is the next thing to measure if a licence is available.
 
+## Linux (run 2026-10-28, A-lx-xvfb: a private Xvfb, the same laptop, plugged in)
+
+`linux/analysis-pr4-linux.md` has every table. One read mode only: AT-SPI has no cache request.
+
+| Window | Nodes | Depth | Median read | p10–p90 | ms per node |
+|---|---|---|---|---|---|
+| Chrome, `midtable.html` | 3,783 | 10 | 1,918 ms | 1,835–1,994 | 0.51 |
+| Chrome, `bigtable.html` | **22,683** | 10 | **11,337 ms** | 11,029–11,469 | 0.50 |
+| LibreOffice Calc, `sheet-100000x52.xlsx` | 2,019 | 17 | 835 ms | 809–862 | 0.41 |
+
+- **Over 10,000 nodes, AT-SPI reads everything (0 failed calls), but one snapshot takes 11.3 s,** about 25–40× the spec's 300–500 ms for 20,000+ nodes. There is no batching to fall back on.
+- **The hard cap would drop all 2,500 row buttons** (depth 10), and pruning removes 98–99% of the window, including 2,467–2,506 of its buttons.
+- **The sheet's cells are not in the tree either.** The `table` "Sheet Data" reports **2,147,483,647 children** and `managesdescendants`. The walk does not expand it, and the window is the same 2,019 nodes as with the 1,000 × 10 sheet (2,025). The size of the sheet changes nothing.
+- **Two changes to the kit, both needed on Linux:**
+  - `--password-store=basic` for Chrome. Without it, the keyring prompt (`gcr-prompter`) blocked the registry and neither Chrome window was found (the first try, kept out of the data). This is browsers-and-electron-apps F5.
+  - The analysis counts Chrome's buttons as clickable from their role, because Chrome's AT-SPI action names come back empty through `GetActions`. LibreOffice keeps the experiment's rule.
+- **The `.xlsx` hash differs from Windows** (`c0146bd6…` here vs `df371a1d…`) at the same size (21.7 MB). Python's zlib compresses differently on each OS. The CRC-32 of every unpacked part is in `linux/sheet-100000x52-entry-crc32.txt`, to compare against the Windows file.
+
 ## Not measured
 
 - **Excel** (not installed).
-- **Linux:** `linux-kit/run_linux_pr4.sh` runs the same two windows through AT-SPI. It was written on Windows and has not been run; the Linux boot is needed.
 - **macOS.**
 
 ## Files

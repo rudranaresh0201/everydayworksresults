@@ -1,0 +1,9 @@
+label: PR4-lx
+2026-10-28T01:17:49+05:30
+7.0.0-38-generic
+Ubuntu 26.04.1 LTS
+power: 1
+dumper: 226701b3856e924c
+sheet: c0146bd6830f912b540949b458c7054b1308ade9e186bd08200f2ed8f4b97ac8
+LibreOffice 26.8.1.1 bf6ef2662401c7d6dce671ab4deb26ee0af3a7c1
+
