@@ -1,0 +1,4 @@
+label: A-win
+2026-10-27T18:40:38+0530
+power: AC
+screen (physical): (1920, 1080)

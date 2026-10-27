@@ -1,0 +1,366 @@
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 73.439, "t_ms": 113.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 40.095, "rep": 0}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 74.652, "t_ms": 112.4, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 37.668, "rep": 1}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 74.533, "t_ms": 112.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 38.058, "rep": 2}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 75.064, "t_ms": 114.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 38.877, "rep": 3}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 74.464, "t_ms": 113.2, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 38.707, "rep": 4}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 81.619, "t_ms": 129.7, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 48.014, "rep": 5}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 93.577, "t_ms": 146.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 53.253, "rep": 6}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 98.592, "t_ms": 159.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 60.385, "rep": 7}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 107.971, "t_ms": 170.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 62.027, "rep": 8}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 103.5, "t_ms": 166.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 63.01, "rep": 9}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 115.988, "t_ms": 185.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 1, "method": "wgc", "kind": "warm", "ok": true, "ms": 97.648, "t_ms": 283.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 2, "method": "wgc", "kind": "warm", "ok": true, "ms": 99.271, "t_ms": 383.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 3, "method": "wgc", "kind": "warm", "ok": true, "ms": 98.708, "t_ms": 482.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 4, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.155, "t_ms": 565.4, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 5, "method": "wgc", "kind": "warm", "ok": true, "ms": 98.957, "t_ms": 664.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 6, "method": "wgc", "kind": "warm", "ok": true, "ms": 85.544, "t_ms": 750.2, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 7, "method": "wgc", "kind": "warm", "ok": true, "ms": 81.888, "t_ms": 832.2, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 8, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.769, "t_ms": 916.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 9, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.533, "t_ms": 999.8, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 10, "method": "wgc", "kind": "warm", "ok": true, "ms": 81.07, "t_ms": 1081.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 11, "method": "wgc", "kind": "warm", "ok": true, "ms": 85.413, "t_ms": 1166.8, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 12, "method": "wgc", "kind": "warm", "ok": true, "ms": 81.481, "t_ms": 1248.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 13, "method": "wgc", "kind": "warm", "ok": true, "ms": 82.934, "t_ms": 1331.7, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 14, "method": "wgc", "kind": "warm", "ok": true, "ms": 84.616, "t_ms": 1416.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 15, "method": "wgc", "kind": "warm", "ok": true, "ms": 82.296, "t_ms": 1498.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 16, "method": "wgc", "kind": "warm", "ok": true, "ms": 82.994, "t_ms": 1582.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 17, "method": "wgc", "kind": "warm", "ok": true, "ms": 82.201, "t_ms": 1664.4, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 18, "method": "wgc", "kind": "warm", "ok": true, "ms": 84.218, "t_ms": 1748.8, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 19, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.058, "t_ms": 1832.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 20, "method": "wgc", "kind": "warm", "ok": true, "ms": 82.554, "t_ms": 1914.8, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 21, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.463, "t_ms": 1998.4, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 22, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.96, "t_ms": 2082.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 23, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.81, "t_ms": 2166.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 24, "method": "wgc", "kind": "warm", "ok": true, "ms": 79.532, "t_ms": 2246.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 25, "method": "wgc", "kind": "warm", "ok": true, "ms": 86.501, "t_ms": 2332.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 26, "method": "wgc", "kind": "warm", "ok": true, "ms": 99.841, "t_ms": 2433.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 27, "method": "wgc", "kind": "warm", "ok": true, "ms": 99.574, "t_ms": 2532.8, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 28, "method": "wgc", "kind": "warm", "ok": true, "ms": 81.928, "t_ms": 2614.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 29, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.341, "t_ms": 2698.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 30, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.803, "t_ms": 2782.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 31, "method": "wgc", "kind": "warm", "ok": true, "ms": 81.945, "t_ms": 2864.7, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 32, "method": "wgc", "kind": "warm", "ok": true, "ms": 84.551, "t_ms": 2949.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 33, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.788, "t_ms": 3033.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 34, "method": "wgc", "kind": "warm", "ok": true, "ms": 82.548, "t_ms": 3116.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 35, "method": "wgc", "kind": "warm", "ok": true, "ms": 82.913, "t_ms": 3199.2, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 36, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.277, "t_ms": 3282.7, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 37, "method": "wgc", "kind": "warm", "ok": true, "ms": 82.439, "t_ms": 3365.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 38, "method": "wgc", "kind": "warm", "ok": true, "ms": 84.154, "t_ms": 3449.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 39, "method": "wgc", "kind": "warm", "ok": true, "ms": 81.396, "t_ms": 3531.2, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 40, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.936, "t_ms": 3615.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 41, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.344, "t_ms": 3698.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 42, "method": "wgc", "kind": "warm", "ok": true, "ms": 99.206, "t_ms": 3798.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 43, "method": "wgc", "kind": "warm", "ok": true, "ms": 101.015, "t_ms": 3899.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 44, "method": "wgc", "kind": "warm", "ok": true, "ms": 82.724, "t_ms": 3982.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 45, "method": "wgc", "kind": "warm", "ok": true, "ms": 82.045, "t_ms": 4064.7, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 46, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.099, "t_ms": 4147.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 47, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.344, "t_ms": 4231.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 48, "method": "wgc", "kind": "warm", "ok": true, "ms": 81.684, "t_ms": 4313.4, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 49, "method": "wgc", "kind": "warm", "ok": true, "ms": 84.385, "t_ms": 4398.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 50, "method": "wgc", "kind": "warm", "ok": true, "ms": 83.65, "t_ms": 4481.8, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "device_ms": 69.58, "rep": "warm-run"}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 19.624, "t_ms": 19.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": 0}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 27.637, "t_ms": 27.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": 1}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 26.063, "t_ms": 26.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": 2}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 12.118, "t_ms": 12.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": 3}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 8.563, "t_ms": 8.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": 4}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 9.042, "t_ms": 9.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": 5}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 24.915, "t_ms": 24.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": 6}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 24.925, "t_ms": 24.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": 7}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 24.766, "t_ms": 24.8, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": 8}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 8.254, "t_ms": 8.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": 9}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 9.52, "t_ms": 9.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 1, "method": "screen", "kind": "warm", "ok": true, "ms": 15.593, "t_ms": 25.2, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 2, "method": "screen", "kind": "warm", "ok": true, "ms": 16.544, "t_ms": 41.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 3, "method": "screen", "kind": "warm", "ok": true, "ms": 16.772, "t_ms": 58.7, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 4, "method": "screen", "kind": "warm", "ok": true, "ms": 16.587, "t_ms": 75.4, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 5, "method": "screen", "kind": "warm", "ok": true, "ms": 17.182, "t_ms": 92.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 6, "method": "screen", "kind": "warm", "ok": true, "ms": 16.096, "t_ms": 108.8, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 7, "method": "screen", "kind": "warm", "ok": true, "ms": 16.687, "t_ms": 125.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 8, "method": "screen", "kind": "warm", "ok": true, "ms": 17.392, "t_ms": 143.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 9, "method": "screen", "kind": "warm", "ok": true, "ms": 16.134, "t_ms": 159.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 10, "method": "screen", "kind": "warm", "ok": true, "ms": 16.829, "t_ms": 176.2, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 11, "method": "screen", "kind": "warm", "ok": true, "ms": 15.959, "t_ms": 192.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 12, "method": "screen", "kind": "warm", "ok": true, "ms": 16.604, "t_ms": 209.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 13, "method": "screen", "kind": "warm", "ok": true, "ms": 17.829, "t_ms": 226.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 14, "method": "screen", "kind": "warm", "ok": true, "ms": 15.2, "t_ms": 242.2, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 15, "method": "screen", "kind": "warm", "ok": true, "ms": 16.663, "t_ms": 258.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 16, "method": "screen", "kind": "warm", "ok": true, "ms": 16.128, "t_ms": 275.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 17, "method": "screen", "kind": "warm", "ok": true, "ms": 17.817, "t_ms": 293.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 18, "method": "screen", "kind": "warm", "ok": true, "ms": 16.136, "t_ms": 309.2, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 19, "method": "screen", "kind": "warm", "ok": true, "ms": 16.02, "t_ms": 325.4, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 20, "method": "screen", "kind": "warm", "ok": true, "ms": 16.539, "t_ms": 342.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 21, "method": "screen", "kind": "warm", "ok": true, "ms": 16.551, "t_ms": 358.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 22, "method": "screen", "kind": "warm", "ok": true, "ms": 16.444, "t_ms": 375.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 23, "method": "screen", "kind": "warm", "ok": true, "ms": 16.356, "t_ms": 391.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 24, "method": "screen", "kind": "warm", "ok": true, "ms": 17.606, "t_ms": 409.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 25, "method": "screen", "kind": "warm", "ok": true, "ms": 16.725, "t_ms": 426.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 26, "method": "screen", "kind": "warm", "ok": true, "ms": 15.896, "t_ms": 442.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 27, "method": "screen", "kind": "warm", "ok": true, "ms": 16.375, "t_ms": 458.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 28, "method": "screen", "kind": "warm", "ok": true, "ms": 16.601, "t_ms": 475.2, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 29, "method": "screen", "kind": "warm", "ok": true, "ms": 16.253, "t_ms": 491.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 30, "method": "screen", "kind": "warm", "ok": true, "ms": 16.89, "t_ms": 508.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 31, "method": "screen", "kind": "warm", "ok": true, "ms": 16.759, "t_ms": 525.4, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 32, "method": "screen", "kind": "warm", "ok": true, "ms": 17.181, "t_ms": 542.7, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 33, "method": "screen", "kind": "warm", "ok": true, "ms": 15.956, "t_ms": 558.7, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 34, "method": "screen", "kind": "warm", "ok": true, "ms": 16.504, "t_ms": 575.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 35, "method": "screen", "kind": "warm", "ok": true, "ms": 16.103, "t_ms": 591.5, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 36, "method": "screen", "kind": "warm", "ok": true, "ms": 17.502, "t_ms": 609.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 37, "method": "screen", "kind": "warm", "ok": true, "ms": 16.137, "t_ms": 625.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 38, "method": "screen", "kind": "warm", "ok": true, "ms": 16.706, "t_ms": 642.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 39, "method": "screen", "kind": "warm", "ok": true, "ms": 16.765, "t_ms": 658.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 40, "method": "screen", "kind": "warm", "ok": true, "ms": 17.015, "t_ms": 676.1, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 41, "method": "screen", "kind": "warm", "ok": true, "ms": 15.625, "t_ms": 691.8, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 42, "method": "screen", "kind": "warm", "ok": true, "ms": 17.411, "t_ms": 709.3, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 43, "method": "screen", "kind": "warm", "ok": true, "ms": 16.495, "t_ms": 725.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 44, "method": "screen", "kind": "warm", "ok": true, "ms": 16.435, "t_ms": 742.4, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 45, "method": "screen", "kind": "warm", "ok": true, "ms": 16.559, "t_ms": 759.0, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 46, "method": "screen", "kind": "warm", "ok": true, "ms": 16.611, "t_ms": 775.7, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 47, "method": "screen", "kind": "warm", "ok": true, "ms": 17.061, "t_ms": 792.9, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 48, "method": "screen", "kind": "warm", "ok": true, "ms": 15.466, "t_ms": 808.4, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 49, "method": "screen", "kind": "warm", "ok": true, "ms": 17.054, "t_ms": 825.6, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 50, "method": "screen", "kind": "warm", "ok": true, "ms": 16.732, "t_ms": 842.4, "w": 886, "h": 593, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 13.47, "t_ms": 13.5, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": 0}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 11.498, "t_ms": 11.5, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": 1}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 10.133, "t_ms": 10.1, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": 2}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 10.061, "t_ms": 10.1, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": 3}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 10.784, "t_ms": 10.8, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": 4}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 11.083, "t_ms": 11.1, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": 5}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 10.473, "t_ms": 10.5, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": 6}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 10.538, "t_ms": 10.5, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": 7}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 13.78, "t_ms": 13.8, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": 8}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 9.554, "t_ms": 9.6, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": 9}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 11.142, "t_ms": 11.1, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 1, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.721, "t_ms": 28.0, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 2, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.062, "t_ms": 44.1, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 3, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.579, "t_ms": 60.8, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 4, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.325, "t_ms": 77.2, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 5, "method": "printfull", "kind": "warm", "ok": true, "ms": 18.234, "t_ms": 95.5, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 6, "method": "printfull", "kind": "warm", "ok": true, "ms": 19.354, "t_ms": 115.0, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 7, "method": "printfull", "kind": "warm", "ok": true, "ms": 13.397, "t_ms": 128.5, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 8, "method": "printfull", "kind": "warm", "ok": true, "ms": 15.943, "t_ms": 144.6, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 9, "method": "printfull", "kind": "warm", "ok": true, "ms": 15.929, "t_ms": 160.6, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 10, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.365, "t_ms": 177.0, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 11, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.658, "t_ms": 193.8, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 12, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.885, "t_ms": 210.7, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 13, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.684, "t_ms": 227.5, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 14, "method": "printfull", "kind": "warm", "ok": true, "ms": 18.22, "t_ms": 245.8, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 15, "method": "printfull", "kind": "warm", "ok": true, "ms": 14.387, "t_ms": 260.3, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 16, "method": "printfull", "kind": "warm", "ok": true, "ms": 17.302, "t_ms": 277.7, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 17, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.686, "t_ms": 294.5, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 18, "method": "printfull", "kind": "warm", "ok": true, "ms": 15.913, "t_ms": 310.4, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 19, "method": "printfull", "kind": "warm", "ok": true, "ms": 17.252, "t_ms": 327.8, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 20, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.593, "t_ms": 344.6, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 21, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.297, "t_ms": 361.0, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 22, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.813, "t_ms": 377.9, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 23, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.618, "t_ms": 394.6, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 24, "method": "printfull", "kind": "warm", "ok": true, "ms": 15.757, "t_ms": 410.4, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 25, "method": "printfull", "kind": "warm", "ok": true, "ms": 18.28, "t_ms": 428.8, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 26, "method": "printfull", "kind": "warm", "ok": true, "ms": 15.998, "t_ms": 444.9, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 27, "method": "printfull", "kind": "warm", "ok": true, "ms": 17.562, "t_ms": 462.5, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 28, "method": "printfull", "kind": "warm", "ok": true, "ms": 14.38, "t_ms": 477.0, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 29, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.634, "t_ms": 493.7, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 30, "method": "printfull", "kind": "warm", "ok": true, "ms": 17.136, "t_ms": 511.0, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 31, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.295, "t_ms": 527.3, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 32, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.82, "t_ms": 544.2, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 33, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.856, "t_ms": 561.2, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 34, "method": "printfull", "kind": "warm", "ok": true, "ms": 17.887, "t_ms": 579.2, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 35, "method": "printfull", "kind": "warm", "ok": true, "ms": 14.473, "t_ms": 593.8, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 36, "method": "printfull", "kind": "warm", "ok": true, "ms": 17.572, "t_ms": 611.4, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 37, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.524, "t_ms": 628.0, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 38, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.279, "t_ms": 644.4, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 39, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.775, "t_ms": 661.3, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 40, "method": "printfull", "kind": "warm", "ok": true, "ms": 15.982, "t_ms": 677.3, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 41, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.726, "t_ms": 694.1, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 42, "method": "printfull", "kind": "warm", "ok": true, "ms": 17.194, "t_ms": 711.4, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 43, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.664, "t_ms": 728.2, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 44, "method": "printfull", "kind": "warm", "ok": true, "ms": 15.783, "t_ms": 744.0, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 45, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.883, "t_ms": 761.0, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 46, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.985, "t_ms": 778.1, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 47, "method": "printfull", "kind": "warm", "ok": true, "ms": 15.424, "t_ms": 793.6, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 48, "method": "printfull", "kind": "warm", "ok": true, "ms": 17.245, "t_ms": 810.9, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 49, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.629, "t_ms": 827.6, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 50, "method": "printfull", "kind": "warm", "ok": true, "ms": 16.302, "t_ms": 844.0, "w": 900, "h": 600, "file": null, "err": "", "window": "notepad 900x600", "rep": "warm-run"}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 64.219, "t_ms": 112.8, "w": 1920, "h": 1008, "file": "C:/Users/Rudra/exp-win/out/pow\\speed-chrome-max.png", "err": "", "window": "chrome maximised", "device_ms": 36.673, "rep": 0}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 62.035, "t_ms": 100.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 38.783, "rep": 1}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 77.641, "t_ms": 113.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.289, "rep": 2}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 74.263, "t_ms": 110.3, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 36.038, "rep": 3}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 77.936, "t_ms": 113.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.158, "rep": 4}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 60.872, "t_ms": 95.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 34.317, "rep": 5}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 63.917, "t_ms": 99.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 34.992, "rep": 6}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 59.688, "t_ms": 95.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.475, "rep": 7}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 75.81, "t_ms": 110.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 34.862, "rep": 8}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 62.759, "t_ms": 97.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 34.291, "rep": 9}
+{"i": 0, "method": "wgc", "kind": "cold", "ok": true, "ms": 60.372, "t_ms": 95.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 1, "method": "wgc", "kind": "warm", "ok": true, "ms": 65.966, "t_ms": 162.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 2, "method": "wgc", "kind": "warm", "ok": true, "ms": 48.839, "t_ms": 211.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 3, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.684, "t_ms": 261.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 4, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.132, "t_ms": 311.5, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 5, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.33, "t_ms": 362.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 6, "method": "wgc", "kind": "warm", "ok": true, "ms": 65.607, "t_ms": 427.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 7, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.323, "t_ms": 478.5, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 8, "method": "wgc", "kind": "warm", "ok": true, "ms": 48.63, "t_ms": 527.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 9, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.086, "t_ms": 577.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 10, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.98, "t_ms": 627.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 11, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.716, "t_ms": 677.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 12, "method": "wgc", "kind": "warm", "ok": true, "ms": 67.426, "t_ms": 745.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 13, "method": "wgc", "kind": "warm", "ok": true, "ms": 65.219, "t_ms": 811.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 14, "method": "wgc", "kind": "warm", "ok": true, "ms": 66.772, "t_ms": 878.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 15, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.119, "t_ms": 928.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 16, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.215, "t_ms": 977.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 17, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.682, "t_ms": 1028.8, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 18, "method": "wgc", "kind": "warm", "ok": true, "ms": 66.684, "t_ms": 1095.8, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 19, "method": "wgc", "kind": "warm", "ok": true, "ms": 65.171, "t_ms": 1161.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 20, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.089, "t_ms": 1211.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 21, "method": "wgc", "kind": "warm", "ok": true, "ms": 66.785, "t_ms": 1278.8, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 22, "method": "wgc", "kind": "warm", "ok": true, "ms": 66.119, "t_ms": 1345.3, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 23, "method": "wgc", "kind": "warm", "ok": true, "ms": 67.013, "t_ms": 1412.5, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 24, "method": "wgc", "kind": "warm", "ok": true, "ms": 48.193, "t_ms": 1461.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 25, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.329, "t_ms": 1511.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 26, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.32, "t_ms": 1562.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 27, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.098, "t_ms": 1611.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 28, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.459, "t_ms": 1661.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 29, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.216, "t_ms": 1711.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 30, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.935, "t_ms": 1761.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 31, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.758, "t_ms": 1811.8, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 32, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.57, "t_ms": 1861.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 33, "method": "wgc", "kind": "warm", "ok": true, "ms": 65.904, "t_ms": 1927.8, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 34, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.321, "t_ms": 1977.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 35, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.619, "t_ms": 2028.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 36, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.636, "t_ms": 2078.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 37, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.438, "t_ms": 2127.8, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 38, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.391, "t_ms": 2178.5, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 39, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.391, "t_ms": 2228.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 40, "method": "wgc", "kind": "warm", "ok": true, "ms": 65.825, "t_ms": 2294.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 41, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.686, "t_ms": 2345.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 42, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.185, "t_ms": 2394.5, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 43, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.404, "t_ms": 2444.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 44, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.838, "t_ms": 2495.3, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 45, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.073, "t_ms": 2545.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 46, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.07, "t_ms": 2595.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 47, "method": "wgc", "kind": "warm", "ok": true, "ms": 50.0, "t_ms": 2645.3, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 48, "method": "wgc", "kind": "warm", "ok": true, "ms": 49.303, "t_ms": 2694.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 49, "method": "wgc", "kind": "warm", "ok": true, "ms": 48.947, "t_ms": 2744.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 50, "method": "wgc", "kind": "warm", "ok": true, "ms": 51.326, "t_ms": 2795.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "device_ms": 35.302, "rep": "warm-run"}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 38.705, "t_ms": 38.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": 0}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 44.155, "t_ms": 44.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": 1}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 25.548, "t_ms": 25.5, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": 2}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 44.388, "t_ms": 44.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": 3}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 25.103, "t_ms": 25.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": 4}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 44.375, "t_ms": 44.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": 5}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 24.704, "t_ms": 24.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": 6}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 24.738, "t_ms": 24.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": 7}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 27.84, "t_ms": 27.8, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": 8}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 22.472, "t_ms": 22.5, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": 9}
+{"i": 0, "method": "screen", "kind": "cold", "ok": true, "ms": 38.446, "t_ms": 38.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 1, "method": "screen", "kind": "warm", "ok": true, "ms": 30.423, "t_ms": 69.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 2, "method": "screen", "kind": "warm", "ok": true, "ms": 33.271, "t_ms": 102.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 3, "method": "screen", "kind": "warm", "ok": true, "ms": 35.169, "t_ms": 137.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 4, "method": "screen", "kind": "warm", "ok": true, "ms": 32.518, "t_ms": 170.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 5, "method": "screen", "kind": "warm", "ok": true, "ms": 32.742, "t_ms": 203.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 6, "method": "screen", "kind": "warm", "ok": true, "ms": 31.775, "t_ms": 235.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 7, "method": "screen", "kind": "warm", "ok": true, "ms": 34.242, "t_ms": 270.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 8, "method": "screen", "kind": "warm", "ok": true, "ms": 32.145, "t_ms": 302.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 9, "method": "screen", "kind": "warm", "ok": true, "ms": 32.721, "t_ms": 335.3, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 10, "method": "screen", "kind": "warm", "ok": true, "ms": 34.844, "t_ms": 370.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 11, "method": "screen", "kind": "warm", "ok": true, "ms": 31.324, "t_ms": 401.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 12, "method": "screen", "kind": "warm", "ok": true, "ms": 33.271, "t_ms": 435.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 13, "method": "screen", "kind": "warm", "ok": true, "ms": 34.929, "t_ms": 470.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 14, "method": "screen", "kind": "warm", "ok": true, "ms": 32.093, "t_ms": 502.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 15, "method": "screen", "kind": "warm", "ok": true, "ms": 31.914, "t_ms": 535.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 16, "method": "screen", "kind": "warm", "ok": true, "ms": 33.617, "t_ms": 568.8, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 17, "method": "screen", "kind": "warm", "ok": true, "ms": 34.078, "t_ms": 603.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 18, "method": "screen", "kind": "warm", "ok": true, "ms": 34.066, "t_ms": 637.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 19, "method": "screen", "kind": "warm", "ok": true, "ms": 32.596, "t_ms": 670.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 20, "method": "screen", "kind": "warm", "ok": true, "ms": 32.847, "t_ms": 703.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 21, "method": "screen", "kind": "warm", "ok": true, "ms": 34.066, "t_ms": 737.5, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 22, "method": "screen", "kind": "warm", "ok": true, "ms": 32.238, "t_ms": 769.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 23, "method": "screen", "kind": "warm", "ok": true, "ms": 32.585, "t_ms": 802.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 24, "method": "screen", "kind": "warm", "ok": true, "ms": 32.502, "t_ms": 835.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 25, "method": "screen", "kind": "warm", "ok": true, "ms": 34.925, "t_ms": 870.5, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 26, "method": "screen", "kind": "warm", "ok": true, "ms": 31.501, "t_ms": 902.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 27, "method": "screen", "kind": "warm", "ok": true, "ms": 32.494, "t_ms": 934.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 28, "method": "screen", "kind": "warm", "ok": true, "ms": 34.828, "t_ms": 970.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 29, "method": "screen", "kind": "warm", "ok": true, "ms": 33.711, "t_ms": 1003.9, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 30, "method": "screen", "kind": "warm", "ok": true, "ms": 31.478, "t_ms": 1035.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 31, "method": "screen", "kind": "warm", "ok": true, "ms": 35.688, "t_ms": 1071.5, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 32, "method": "screen", "kind": "warm", "ok": true, "ms": 31.493, "t_ms": 1103.2, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 33, "method": "screen", "kind": "warm", "ok": true, "ms": 32.387, "t_ms": 1135.8, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 34, "method": "screen", "kind": "warm", "ok": true, "ms": 32.545, "t_ms": 1168.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 35, "method": "screen", "kind": "warm", "ok": true, "ms": 34.26, "t_ms": 1203.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 36, "method": "screen", "kind": "warm", "ok": true, "ms": 33.342, "t_ms": 1236.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 37, "method": "screen", "kind": "warm", "ok": true, "ms": 32.01, "t_ms": 1268.8, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 38, "method": "screen", "kind": "warm", "ok": true, "ms": 34.069, "t_ms": 1303.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 39, "method": "screen", "kind": "warm", "ok": true, "ms": 33.044, "t_ms": 1336.3, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 40, "method": "screen", "kind": "warm", "ok": true, "ms": 33.099, "t_ms": 1369.6, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 41, "method": "screen", "kind": "warm", "ok": true, "ms": 33.59, "t_ms": 1403.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 42, "method": "screen", "kind": "warm", "ok": true, "ms": 34.649, "t_ms": 1438.3, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 43, "method": "screen", "kind": "warm", "ok": true, "ms": 31.223, "t_ms": 1469.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 44, "method": "screen", "kind": "warm", "ok": true, "ms": 32.461, "t_ms": 1502.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 45, "method": "screen", "kind": "warm", "ok": true, "ms": 33.4, "t_ms": 1536.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 46, "method": "screen", "kind": "warm", "ok": true, "ms": 33.547, "t_ms": 1569.7, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 47, "method": "screen", "kind": "warm", "ok": true, "ms": 33.031, "t_ms": 1603.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 48, "method": "screen", "kind": "warm", "ok": true, "ms": 33.945, "t_ms": 1637.1, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 49, "method": "screen", "kind": "warm", "ok": true, "ms": 34.139, "t_ms": 1671.4, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 50, "method": "screen", "kind": "warm", "ok": true, "ms": 33.405, "t_ms": 1705.0, "w": 1920, "h": 1008, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 57.239, "t_ms": 57.2, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": 0}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 39.078, "t_ms": 39.1, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": 1}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 36.836, "t_ms": 36.8, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": 2}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 28.404, "t_ms": 28.4, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": 3}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 25.948, "t_ms": 25.9, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": 4}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 28.296, "t_ms": 28.3, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": 5}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 21.193, "t_ms": 21.2, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": 6}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 27.82, "t_ms": 27.8, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": 7}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 25.638, "t_ms": 25.6, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": 8}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 23.526, "t_ms": 23.5, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": 9}
+{"i": 0, "method": "printfull", "kind": "cold", "ok": true, "ms": 23.34, "t_ms": 23.3, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 1, "method": "printfull", "kind": "warm", "ok": true, "ms": 35.079, "t_ms": 58.7, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 2, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.979, "t_ms": 91.8, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 3, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.299, "t_ms": 124.4, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 4, "method": "printfull", "kind": "warm", "ok": true, "ms": 35.54, "t_ms": 160.1, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 5, "method": "printfull", "kind": "warm", "ok": true, "ms": 31.503, "t_ms": 191.8, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 6, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.844, "t_ms": 225.9, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 7, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.625, "t_ms": 258.7, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 8, "method": "printfull", "kind": "warm", "ok": true, "ms": 31.67, "t_ms": 290.6, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 9, "method": "printfull", "kind": "warm", "ok": true, "ms": 34.673, "t_ms": 325.5, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 10, "method": "printfull", "kind": "warm", "ok": true, "ms": 31.677, "t_ms": 357.4, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 11, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.331, "t_ms": 390.9, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 12, "method": "printfull", "kind": "warm", "ok": true, "ms": 35.281, "t_ms": 426.4, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 13, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.95, "t_ms": 459.6, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 14, "method": "printfull", "kind": "warm", "ok": true, "ms": 30.346, "t_ms": 490.2, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 15, "method": "printfull", "kind": "warm", "ok": true, "ms": 34.959, "t_ms": 525.3, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 16, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.002, "t_ms": 557.6, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 17, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.714, "t_ms": 590.5, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 18, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.55, "t_ms": 624.3, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 19, "method": "printfull", "kind": "warm", "ok": true, "ms": 34.323, "t_ms": 658.8, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 20, "method": "printfull", "kind": "warm", "ok": true, "ms": 31.832, "t_ms": 690.9, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 21, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.671, "t_ms": 723.8, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 22, "method": "printfull", "kind": "warm", "ok": true, "ms": 37.326, "t_ms": 761.3, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 23, "method": "printfull", "kind": "warm", "ok": true, "ms": 29.5, "t_ms": 791.0, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 24, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.475, "t_ms": 824.8, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 25, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.732, "t_ms": 858.7, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 26, "method": "printfull", "kind": "warm", "ok": true, "ms": 31.967, "t_ms": 890.9, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 27, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.819, "t_ms": 924.0, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 28, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.435, "t_ms": 957.6, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 29, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.345, "t_ms": 991.2, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 30, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.99, "t_ms": 1024.4, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 31, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.917, "t_ms": 1057.6, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 32, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.398, "t_ms": 1090.2, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 33, "method": "printfull", "kind": "warm", "ok": true, "ms": 35.927, "t_ms": 1126.4, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 34, "method": "printfull", "kind": "warm", "ok": true, "ms": 31.149, "t_ms": 1157.7, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 35, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.017, "t_ms": 1191.0, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 36, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.477, "t_ms": 1224.7, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 37, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.034, "t_ms": 1257.9, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 38, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.224, "t_ms": 1291.4, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 39, "method": "printfull", "kind": "warm", "ok": true, "ms": 34.196, "t_ms": 1325.8, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 40, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.692, "t_ms": 1359.7, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 41, "method": "printfull", "kind": "warm", "ok": true, "ms": 31.307, "t_ms": 1391.3, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 42, "method": "printfull", "kind": "warm", "ok": true, "ms": 35.504, "t_ms": 1427.0, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 43, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.347, "t_ms": 1460.6, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 44, "method": "printfull", "kind": "warm", "ok": true, "ms": 31.113, "t_ms": 1491.9, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 45, "method": "printfull", "kind": "warm", "ok": true, "ms": 31.685, "t_ms": 1523.8, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 46, "method": "printfull", "kind": "warm", "ok": true, "ms": 34.66, "t_ms": 1558.7, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 47, "method": "printfull", "kind": "warm", "ok": true, "ms": 32.643, "t_ms": 1591.5, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 48, "method": "printfull", "kind": "warm", "ok": true, "ms": 33.698, "t_ms": 1625.4, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 49, "method": "printfull", "kind": "warm", "ok": true, "ms": 31.141, "t_ms": 1656.8, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
+{"i": 50, "method": "printfull", "kind": "warm", "ok": true, "ms": 34.702, "t_ms": 1691.7, "w": 1942, "h": 1030, "file": null, "err": "", "window": "chrome maximised", "rep": "warm-run"}
