@@ -1,0 +1,9 @@
+{"ready":true,"mono_ms":7461637.439,"pids":[70224, 64692],"failed":[]}
+{"mono_ms":7470360.830,"event":"automation:window-closed","role":50025,"name":"","pid":0}
+{"mono_ms":7470361.012,"event":"structure-changed:child-removed","role":50025,"name":"","pid":0}
+{"mono_ms":7486019.521,"event":"automation:window-closed","role":50025,"name":"","pid":0}
+{"mono_ms":7486021.010,"event":"structure-changed:child-removed","role":50025,"name":"","pid":0}
+{"mono_ms":7486021.496,"event":"automation:window-closed","role":50025,"name":"","pid":0}
+{"mono_ms":7486021.705,"event":"structure-changed:child-removed","role":50025,"name":"","pid":0}
+{"mono_ms":7486021.858,"event":"automation:window-closed","role":50025,"name":"","pid":0}
+{"mono_ms":7486021.953,"event":"structure-changed:child-removed","role":50025,"name":"","pid":0}

@@ -1,0 +1,19 @@
+{"ready":true,"mono_ms":7104559.052,"pids":[67720, 70224],"failed":[]}
+{"mono_ms":7127322.469,"event":"focus-changed","role":50000,"name":"Seven","pid":67720}
+{"mono_ms":7127325.251,"event":"automation:invoked","role":50000,"name":"Seven","pid":67720}
+{"mono_ms":7127325.583,"event":"notification","role":50020,"name":"","pid":67720,"new":"Display is 7"}
+{"mono_ms":7127338.115,"event":"property-changed:name","role":50020,"name":"Display is 7","pid":67720,"new":"Display is 7"}
+{"mono_ms":7127338.196,"event":"property-changed:name","role":50020,"name":"Display is 7","pid":67720,"new":"7"}
+{"mono_ms":7127338.340,"event":"property-changed:name","role":50020,"name":"Display is 7","pid":67720,"new":"7"}
+{"mono_ms":7127338.386,"event":"property-changed:is-offscreen","role":50000,"name":"Clear entry","pid":67720,"new":"false"}
+{"mono_ms":7127338.493,"event":"property-changed:is-offscreen","role":50000,"name":"Clear","pid":67720,"new":"true"}
+{"mono_ms":7127339.347,"event":"structure-changed:child-added","role":50000,"name":"Clear entry","pid":67720}
+{"mono_ms":7127339.491,"event":"structure-changed:child-removed","role":50026,"name":"Display controls","pid":67720}
+{"mono_ms":7127339.753,"event":"structure-changed:child-removed","role":50000,"name":"Clear","pid":67720}
+{"mono_ms":7127339.786,"event":"structure-changed:child-added","role":50000,"name":"Clear entry","pid":67720}
+{"mono_ms":7128881.619,"event":"automation:window-closed","role":50025,"name":"","pid":0}
+{"mono_ms":7128881.817,"event":"structure-changed:child-removed","role":50025,"name":"","pid":0}
+{"mono_ms":7128881.926,"event":"automation:window-closed","role":50025,"name":"","pid":0}
+{"mono_ms":7128882.014,"event":"structure-changed:child-removed","role":50025,"name":"","pid":0}
+{"mono_ms":7128882.082,"event":"automation:window-closed","role":50025,"name":"","pid":0}
+{"mono_ms":7128882.131,"event":"structure-changed:child-removed","role":50025,"name":"","pid":0}

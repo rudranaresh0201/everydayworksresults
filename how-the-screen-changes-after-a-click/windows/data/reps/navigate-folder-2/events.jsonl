@@ -1,0 +1,227 @@
+{"ready": true, "mono_ms": 7223893.571, "pids": [], "failed": []}
+{"mono_ms": 7249960.444, "event": "property-changed:name", "role": 50026, "name": "h:85a003874595", "pid": 71352, "new": "h:85a003874595"}
+{"mono_ms": 7249963.061, "event": "property-changed:name", "role": 50026, "name": "h:85a003874595", "pid": 71352, "new": "h:85a003874595"}
+{"mono_ms": 7249965.124, "event": "property-changed:bounding-rectangle", "role": 50020, "name": "h:294fbb58237d", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7249966.933, "event": "property-changed:is-offscreen", "role": 50020, "name": "h:294fbb58237d", "pid": 71352, "new": "h:2ed9871b9a24"}
+{"mono_ms": 7249969.267, "event": "property-changed:bounding-rectangle", "role": 50026, "name": "h:85a003874595", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7249972.669, "event": "property-changed:is-offscreen", "role": 50026, "name": "h:85a003874595", "pid": 71352, "new": "h:2ed9871b9a24"}
+{"mono_ms": 7249974.187, "event": "property-changed:bounding-rectangle", "role": 50020, "name": "h:7c53c240a355", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7249975.461, "event": "property-changed:is-offscreen", "role": 50020, "name": "h:7c53c240a355", "pid": 71352, "new": "h:2ed9871b9a24"}
+{"mono_ms": 7249976.482, "event": "property-changed:bounding-rectangle", "role": 50026, "name": "h:85a003874595", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7249977.097, "event": "property-changed:is-offscreen", "role": 50026, "name": "h:85a003874595", "pid": 71352, "new": "h:2ed9871b9a24"}
+{"mono_ms": 7249978.069, "event": "property-changed:bounding-rectangle", "role": 50020, "name": "h:294fbb58237d", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7249979.111, "event": "property-changed:is-offscreen", "role": 50020, "name": "h:294fbb58237d", "pid": 71352, "new": "h:2ed9871b9a24"}
+{"mono_ms": 7249981.13, "event": "property-changed:bounding-rectangle", "role": 50020, "name": "h:7c53c240a355", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7249983.119, "event": "property-changed:is-offscreen", "role": 50020, "name": "h:7c53c240a355", "pid": 71352, "new": "h:2ed9871b9a24"}
+{"mono_ms": 7249984.318, "event": "structure-changed:child-removed", "role": 50026, "name": "h:85a003874595", "pid": 71352}
+{"mono_ms": 7249986.17, "event": "structure-changed:child-removed", "role": 50026, "name": "h:85a003874595", "pid": 71352}
+{"mono_ms": 7250010.055, "event": "structure-changed:child-added", "role": 50026, "name": "h:85a003874595", "pid": 71352}
+{"mono_ms": 7250169.363, "event": "structure-changed:child-removed", "role": 50017, "name": "h:1cac0bc9d689", "pid": 71352}
+{"mono_ms": 7250172.539, "event": "structure-changed:child-removed", "role": 50017, "name": "h:1cac0bc9d689", "pid": 71352}
+{"mono_ms": 7250179.958, "event": "structure-changed:child-added", "role": 50025, "name": "", "pid": 71352}
+{"mono_ms": 7250183.545, "event": "structure-changed:child-removed", "role": 50025, "name": "", "pid": 71352}
+{"mono_ms": 7250188.217, "event": "structure-changed:child-added", "role": 50025, "name": "", "pid": 71352}
+{"mono_ms": 7250190.993, "event": "property-changed:name", "role": 50025, "name": "", "pid": 71352, "new": "h:85a003874595"}
+{"mono_ms": 7250193.528, "event": "structure-changed:child-added", "role": 50025, "name": "", "pid": 71352}
+{"mono_ms": 7250198.282, "event": "structure-changed:child-removed", "role": 50025, "name": "", "pid": 71352}
+{"mono_ms": 7250199.678, "event": "structure-changed:child-added", "role": 50025, "name": "", "pid": 71352}
+{"mono_ms": 7250200.746, "event": "property-changed:name", "role": 50025, "name": "", "pid": 71352, "new": "h:85a003874595"}
+{"mono_ms": 7250202.947, "event": "structure-changed:child-added", "role": 50033, "name": "", "pid": 71352}
+{"mono_ms": 7250211.084, "event": "property-changed:bounding-rectangle", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250218.653, "event": "structure-changed:child-added", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352}
+{"mono_ms": 7250222.356, "event": "property-changed:bounding-rectangle", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250231.973, "event": "property-changed:name", "role": 50014, "name": "h:12068986fa5f", "pid": 71352, "new": "h:12068986fa5f"}
+{"mono_ms": 7250239.857, "event": "property-changed:name", "role": 50014, "name": "h:51131983560d", "pid": 71352, "new": "h:51131983560d"}
+{"mono_ms": 7250246.216, "event": "property-changed:name", "role": 50034, "name": "h:b6bed316458d", "pid": 71352, "new": "h:b6bed316458d"}
+{"mono_ms": 7250247.427, "event": "property-changed:name", "role": 50020, "name": "h:693a441b2fb9", "pid": 71352, "new": "h:693a441b2fb9"}
+{"mono_ms": 7250249.356, "event": "property-changed:name", "role": 50000, "name": "h:25f5751f89df", "pid": 71352, "new": "h:25f5751f89df"}
+{"mono_ms": 7250251.139, "event": "property-changed:name", "role": 50031, "name": "h:8584e190bf6c", "pid": 71352, "new": "h:8584e190bf6c"}
+{"mono_ms": 7250252.436, "event": "property-changed:name", "role": 50000, "name": "h:25f5751f89df", "pid": 71352, "new": "h:25f5751f89df"}
+{"mono_ms": 7250253.491, "event": "property-changed:name", "role": 50031, "name": "h:93a37b21669d", "pid": 71352, "new": "h:93a37b21669d"}
+{"mono_ms": 7250255.287, "event": "property-changed:name", "role": 50000, "name": "h:25f5751f89df", "pid": 71352, "new": "h:25f5751f89df"}
+{"mono_ms": 7250256.784, "event": "property-changed:name", "role": 50031, "name": "h:f8b5e2a4cbdb", "pid": 71352, "new": "h:f8b5e2a4cbdb"}
+{"mono_ms": 7250258.337, "event": "property-changed:name", "role": 50000, "name": "h:25f5751f89df", "pid": 71352, "new": "h:25f5751f89df"}
+{"mono_ms": 7250274.332, "event": "property-changed:name", "role": 50031, "name": "h:f500a596d025", "pid": 71352, "new": "h:f500a596d025"}
+{"mono_ms": 7250275.497, "event": "structure-changed:children-reordered", "role": 50034, "name": "h:b6bed316458d", "pid": 71352}
+{"mono_ms": 7250276.66, "event": "automation:layout-invalidated", "role": 50034, "name": "h:b6bed316458d", "pid": 71352}
+{"mono_ms": 7250286.599, "event": "structure-changed:children-reordered", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352}
+{"mono_ms": 7250287.509, "event": "structure-changed:child-added", "role": 50031, "name": "h:8584e190bf6c", "pid": 71352}
+{"mono_ms": 7250288.822, "event": "structure-changed:child-added", "role": 50031, "name": "h:93a37b21669d", "pid": 71352}
+{"mono_ms": 7250289.087, "event": "structure-changed:child-added", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352}
+{"mono_ms": 7250289.742, "event": "structure-changed:child-added", "role": 50031, "name": "h:f8b5e2a4cbdb", "pid": 71352}
+{"mono_ms": 7250291.599, "event": "structure-changed:child-added", "role": 50031, "name": "h:f500a596d025", "pid": 71352}
+{"mono_ms": 7250294.199, "event": "structure-changed:children-reordered", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352}
+{"mono_ms": 7250297.259, "event": "structure-changed:children-reordered", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352}
+{"mono_ms": 7250299.648, "event": "structure-changed:children-reordered", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352}
+{"mono_ms": 7250301.787, "event": "automation:layout-invalidated", "role": 50020, "name": "h:693a441b2fb9", "pid": 71352}
+{"mono_ms": 7250304.334, "event": "automation:layout-invalidated", "role": 50034, "name": "h:b6bed316458d", "pid": 71352}
+{"mono_ms": 7250307.938, "event": "automation:layout-invalidated", "role": 50014, "name": "h:12068986fa5f", "pid": 71352}
+{"mono_ms": 7250313.711, "event": "automation:layout-invalidated", "role": 50033, "name": "h:b242a302bc8a", "pid": 71352}
+{"mono_ms": 7250316.991, "event": "structure-changed:child-added", "role": 50033, "name": "h:b242a302bc8a", "pid": 71352}
+{"mono_ms": 7250321.744, "event": "structure-changed:child-removed", "role": 50033, "name": "", "pid": 71352}
+{"mono_ms": 7250321.941, "event": "focus-changed", "role": 50020, "name": "h:693a441b2fb9", "pid": 71352}
+{"mono_ms": 7250321.961, "event": "focus-changed", "role": 50020, "name": "h:693a441b2fb9", "pid": 71352}
+{"mono_ms": 7250324.094, "event": "property-changed:name", "role": 50014, "name": "h:12068986fa5f", "pid": 71352, "new": "h:12068986fa5f"}
+{"mono_ms": 7250326.18, "event": "property-changed:name", "role": 50014, "name": "h:51131983560d", "pid": 71352, "new": "h:51131983560d"}
+{"mono_ms": 7250327.625, "event": "property-changed:name", "role": 50034, "name": "h:b6bed316458d", "pid": 71352, "new": "h:b6bed316458d"}
+{"mono_ms": 7250339.132, "event": "property-changed:name", "role": 50020, "name": "h:693a441b2fb9", "pid": 71352, "new": "h:693a441b2fb9"}
+{"mono_ms": 7250340.31, "event": "property-changed:name", "role": 50000, "name": "h:25f5751f89df", "pid": 71352, "new": "h:25f5751f89df"}
+{"mono_ms": 7250341.624, "event": "property-changed:name", "role": 50031, "name": "h:8584e190bf6c", "pid": 71352, "new": "h:8584e190bf6c"}
+{"mono_ms": 7250343.16, "event": "property-changed:name", "role": 50000, "name": "h:25f5751f89df", "pid": 71352, "new": "h:25f5751f89df"}
+{"mono_ms": 7250344.53, "event": "property-changed:name", "role": 50031, "name": "h:93a37b21669d", "pid": 71352, "new": "h:93a37b21669d"}
+{"mono_ms": 7250345.857, "event": "property-changed:name", "role": 50000, "name": "h:25f5751f89df", "pid": 71352, "new": "h:25f5751f89df"}
+{"mono_ms": 7250347.189, "event": "property-changed:name", "role": 50031, "name": "h:f8b5e2a4cbdb", "pid": 71352, "new": "h:f8b5e2a4cbdb"}
+{"mono_ms": 7250348.559, "event": "property-changed:name", "role": 50000, "name": "h:25f5751f89df", "pid": 71352, "new": "h:25f5751f89df"}
+{"mono_ms": 7250349.736, "event": "property-changed:name", "role": 50031, "name": "h:f500a596d025", "pid": 71352, "new": "h:f500a596d025"}
+{"mono_ms": 7250350.62, "event": "structure-changed:children-invalidated", "role": 50034, "name": "h:b6bed316458d", "pid": 71352}
+{"mono_ms": 7250353.779, "event": "structure-changed:children-invalidated", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352}
+{"mono_ms": 7250355.25, "event": "structure-changed:child-added", "role": 50031, "name": "h:8584e190bf6c", "pid": 71352}
+{"mono_ms": 7250357.019, "event": "structure-changed:child-added", "role": 50031, "name": "h:8584e190bf6c", "pid": 71352}
+{"mono_ms": 7250358.382, "event": "structure-changed:child-added", "role": 50031, "name": "h:93a37b21669d", "pid": 71352}
+{"mono_ms": 7250359.753, "event": "structure-changed:child-added", "role": 50031, "name": "h:93a37b21669d", "pid": 71352}
+{"mono_ms": 7250361.104, "event": "structure-changed:child-added", "role": 50031, "name": "h:f8b5e2a4cbdb", "pid": 71352}
+{"mono_ms": 7250362.623, "event": "structure-changed:child-added", "role": 50031, "name": "h:f8b5e2a4cbdb", "pid": 71352}
+{"mono_ms": 7250363.832, "event": "structure-changed:child-added", "role": 50031, "name": "h:f500a596d025", "pid": 71352}
+{"mono_ms": 7250365.247, "event": "structure-changed:child-added", "role": 50031, "name": "h:f500a596d025", "pid": 71352}
+{"mono_ms": 7250368.453, "event": "structure-changed:children-invalidated", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352}
+{"mono_ms": 7250371.593, "event": "structure-changed:children-invalidated", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352}
+{"mono_ms": 7250373.539, "event": "structure-changed:children-invalidated", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352}
+{"mono_ms": 7250375.953, "event": "property-changed:name", "role": 50033, "name": "h:b242a302bc8a", "pid": 71352, "new": "h:b242a302bc8a"}
+{"mono_ms": 7250378.726, "event": "property-changed:name", "role": 50033, "name": "h:b242a302bc8a", "pid": 71352, "new": "h:b242a302bc8a"}
+{"mono_ms": 7250380.227, "event": "property-changed:name", "role": 50020, "name": "h:174e5db50641", "pid": 71352, "new": "h:174e5db50641"}
+{"mono_ms": 7250398.852, "event": "property-changed:bounding-rectangle", "role": 50033, "name": "h:b242a302bc8a", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250411.222, "event": "property-changed:bounding-rectangle", "role": 50033, "name": "", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250422.24, "event": "property-changed:bounding-rectangle", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250430.702, "event": "property-changed:bounding-rectangle", "role": 50014, "name": "h:12068986fa5f", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250446.168, "event": "property-changed:bounding-rectangle", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250451.33, "event": "property-changed:bounding-rectangle", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250454.336, "event": "property-changed:bounding-rectangle", "role": 50033, "name": "h:b242a302bc8a", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250464.702, "event": "property-changed:bounding-rectangle", "role": 50033, "name": "", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250469.269, "event": "focus-changed", "role": 50007, "name": "h:93448d70e09f", "pid": 71352}
+{"mono_ms": 7250469.53, "event": "focus-changed", "role": 50007, "name": "h:93448d70e09f", "pid": 71352}
+{"mono_ms": 7250478.777, "event": "property-changed:bounding-rectangle", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250485.208, "event": "property-changed:bounding-rectangle", "role": 50014, "name": "h:51131983560d", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250508.773, "event": "property-changed:bounding-rectangle", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250519.287, "event": "property-changed:bounding-rectangle", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250528.218, "event": "property-changed:bounding-rectangle", "role": 50014, "name": "h:12068986fa5f", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250538.079, "event": "property-changed:bounding-rectangle", "role": 50008, "name": "h:2a04895ebc5b", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250540.24, "event": "automation:layout-invalidated", "role": 50014, "name": "h:12068986fa5f", "pid": 71352}
+{"mono_ms": 7250550.534, "event": "automation:layout-invalidated", "role": 50014, "name": "h:51131983560d", "pid": 71352}
+{"mono_ms": 7250551.7, "event": "automation:layout-invalidated", "role": 50000, "name": "h:25f5751f89df", "pid": 71352}
+{"mono_ms": 7250552.984, "event": "automation:layout-invalidated", "role": 50020, "name": "h:693a441b2fb9", "pid": 71352}
+{"mono_ms": 7250554.167, "event": "automation:layout-invalidated", "role": 50007, "name": "h:f1511e5b4337", "pid": 71352}
+{"mono_ms": 7250555.243, "event": "automation:layout-invalidated", "role": 50007, "name": "h:468474dd0ea9", "pid": 71352}
+{"mono_ms": 7250556.28, "event": "automation:layout-invalidated", "role": 50007, "name": "h:0e7a53f5b3f5", "pid": 71352}
+{"mono_ms": 7250557.407, "event": "automation:layout-invalidated", "role": 50007, "name": "h:875545361bf6", "pid": 71352}
+{"mono_ms": 7250558.437, "event": "automation:layout-invalidated", "role": 50007, "name": "h:e758e40e6a02", "pid": 71352}
+{"mono_ms": 7250559.085, "event": "automation:layout-invalidated", "role": 50007, "name": "h:2c9ed24b6a6f", "pid": 71352}
+{"mono_ms": 7250559.734, "event": "automation:layout-invalidated", "role": 50007, "name": "h:7f0afe64a2bb", "pid": 71352}
+{"mono_ms": 7250560.772, "event": "automation:layout-invalidated", "role": 50007, "name": "h:7fa7d0ae3fc8", "pid": 71352}
+{"mono_ms": 7250562.097, "event": "automation:layout-invalidated", "role": 50007, "name": "h:e1842f3f43cc", "pid": 71352}
+{"mono_ms": 7250563.182, "event": "automation:layout-invalidated", "role": 50007, "name": "h:5322ee74c3ff", "pid": 71352}
+{"mono_ms": 7250564.979, "event": "automation:layout-invalidated", "role": 50007, "name": "h:0f9ac8e5bd2e", "pid": 71352}
+{"mono_ms": 7250565.969, "event": "automation:layout-invalidated", "role": 50007, "name": "h:93448d70e09f", "pid": 71352}
+{"mono_ms": 7250567.531, "event": "structure-changed:child-added", "role": 50007, "name": "h:93448d70e09f", "pid": 71352}
+{"mono_ms": 7250568.693, "event": "structure-changed:child-added", "role": 50007, "name": "h:0f9ac8e5bd2e", "pid": 71352}
+{"mono_ms": 7250569.869, "event": "structure-changed:child-added", "role": 50007, "name": "h:5322ee74c3ff", "pid": 71352}
+{"mono_ms": 7250571.065, "event": "structure-changed:child-added", "role": 50007, "name": "h:e1842f3f43cc", "pid": 71352}
+{"mono_ms": 7250572.089, "event": "structure-changed:child-added", "role": 50007, "name": "h:7fa7d0ae3fc8", "pid": 71352}
+{"mono_ms": 7250574.223, "event": "structure-changed:child-added", "role": 50007, "name": "h:7f0afe64a2bb", "pid": 71352}
+{"mono_ms": 7250575.416, "event": "structure-changed:child-added", "role": 50007, "name": "h:2c9ed24b6a6f", "pid": 71352}
+{"mono_ms": 7250576.51, "event": "structure-changed:child-added", "role": 50007, "name": "h:e758e40e6a02", "pid": 71352}
+{"mono_ms": 7250578.525, "event": "structure-changed:child-added", "role": 50007, "name": "h:875545361bf6", "pid": 71352}
+{"mono_ms": 7250579.424, "event": "structure-changed:child-added", "role": 50007, "name": "h:0e7a53f5b3f5", "pid": 71352}
+{"mono_ms": 7250580.616, "event": "structure-changed:child-added", "role": 50007, "name": "h:468474dd0ea9", "pid": 71352}
+{"mono_ms": 7250581.398, "event": "structure-changed:child-added", "role": 50007, "name": "h:f1511e5b4337", "pid": 71352}
+{"mono_ms": 7250582.48, "event": "property-changed:name", "role": 50032, "name": "h:5be41181eed1", "pid": 71352, "new": "h:5be41181eed1"}
+{"mono_ms": 7250584.225, "event": "property-changed:name", "role": 50033, "name": "h:4c752d0aeb83", "pid": 71352, "new": "h:4c752d0aeb83"}
+{"mono_ms": 7250585.736, "event": "structure-changed:child-added", "role": 50007, "name": "h:93448d70e09f", "pid": 71352}
+{"mono_ms": 7250587.098, "event": "structure-changed:child-added", "role": 50007, "name": "h:93448d70e09f", "pid": 71352}
+{"mono_ms": 7250603.024, "event": "structure-changed:child-added", "role": 50007, "name": "h:0f9ac8e5bd2e", "pid": 71352}
+{"mono_ms": 7250604.777, "event": "structure-changed:child-added", "role": 50007, "name": "h:0f9ac8e5bd2e", "pid": 71352}
+{"mono_ms": 7250605.996, "event": "structure-changed:child-added", "role": 50007, "name": "h:5322ee74c3ff", "pid": 71352}
+{"mono_ms": 7250607.04, "event": "structure-changed:child-added", "role": 50007, "name": "h:5322ee74c3ff", "pid": 71352}
+{"mono_ms": 7250608.245, "event": "structure-changed:child-added", "role": 50007, "name": "h:e1842f3f43cc", "pid": 71352}
+{"mono_ms": 7250609.721, "event": "structure-changed:child-added", "role": 50007, "name": "h:e1842f3f43cc", "pid": 71352}
+{"mono_ms": 7250611.048, "event": "structure-changed:child-added", "role": 50007, "name": "h:7fa7d0ae3fc8", "pid": 71352}
+{"mono_ms": 7250613.354, "event": "structure-changed:child-added", "role": 50007, "name": "h:7fa7d0ae3fc8", "pid": 71352}
+{"mono_ms": 7250614.804, "event": "structure-changed:child-added", "role": 50007, "name": "h:7f0afe64a2bb", "pid": 71352}
+{"mono_ms": 7250616.433, "event": "structure-changed:child-added", "role": 50007, "name": "h:7f0afe64a2bb", "pid": 71352}
+{"mono_ms": 7250618.781, "event": "structure-changed:child-added", "role": 50007, "name": "h:2c9ed24b6a6f", "pid": 71352}
+{"mono_ms": 7250620.011, "event": "structure-changed:child-added", "role": 50007, "name": "h:2c9ed24b6a6f", "pid": 71352}
+{"mono_ms": 7250621.539, "event": "structure-changed:child-added", "role": 50007, "name": "h:e758e40e6a02", "pid": 71352}
+{"mono_ms": 7250623.687, "event": "structure-changed:child-added", "role": 50007, "name": "h:e758e40e6a02", "pid": 71352}
+{"mono_ms": 7250625.521, "event": "structure-changed:child-added", "role": 50007, "name": "h:875545361bf6", "pid": 71352}
+{"mono_ms": 7250626.388, "event": "structure-changed:child-added", "role": 50007, "name": "h:875545361bf6", "pid": 71352}
+{"mono_ms": 7250628.602, "event": "structure-changed:child-added", "role": 50007, "name": "h:0e7a53f5b3f5", "pid": 71352}
+{"mono_ms": 7250629.931, "event": "structure-changed:child-added", "role": 50007, "name": "h:0e7a53f5b3f5", "pid": 71352}
+{"mono_ms": 7250633.296, "event": "structure-changed:child-added", "role": 50007, "name": "h:468474dd0ea9", "pid": 71352}
+{"mono_ms": 7250635.125, "event": "structure-changed:child-added", "role": 50007, "name": "h:468474dd0ea9", "pid": 71352}
+{"mono_ms": 7250636.288, "event": "structure-changed:child-added", "role": 50007, "name": "h:f1511e5b4337", "pid": 71352}
+{"mono_ms": 7250637.379, "event": "structure-changed:child-added", "role": 50007, "name": "h:f1511e5b4337", "pid": 71352}
+{"mono_ms": 7250655.645, "event": "structure-changed:child-removed", "role": 50017, "name": "h:1cac0bc9d689", "pid": 71352}
+{"mono_ms": 7250656.831, "event": "structure-changed:child-removed", "role": 50017, "name": "h:1cac0bc9d689", "pid": 71352}
+{"mono_ms": 7250657.867, "event": "property-changed:name", "role": 50019, "name": "h:4c752d0aeb83", "pid": 71352, "new": "h:4c752d0aeb83"}
+{"mono_ms": 7250658.916, "event": "property-changed:name", "role": 50020, "name": "h:4c752d0aeb83", "pid": 71352, "new": "h:4c752d0aeb83"}
+{"mono_ms": 7250659.91, "event": "property-changed:name", "role": 50004, "name": "h:05a531fa842b", "pid": 71352, "new": "h:05a531fa842b"}
+{"mono_ms": 7250660.504, "event": "property-changed:name", "role": 50020, "name": "h:05a531fa842b", "pid": 71352, "new": "h:05a531fa842b"}
+{"mono_ms": 7250661.356, "event": "structure-changed:child-added", "role": 50025, "name": "", "pid": 71352}
+{"mono_ms": 7250663.198, "event": "structure-changed:child-removed", "role": 50025, "name": "", "pid": 71352}
+{"mono_ms": 7250664.695, "event": "structure-changed:child-added", "role": 50025, "name": "", "pid": 71352}
+{"mono_ms": 7250666.349, "event": "property-changed:name", "role": 50025, "name": "", "pid": 71352, "new": "h:85a003874595"}
+{"mono_ms": 7250667.266, "event": "property-changed:toggle-state", "role": 50011, "name": "h:b970bb36be07", "pid": 71352, "new": "h:d9da949aee7f"}
+{"mono_ms": 7250668.753, "event": "property-changed:toggle-state", "role": 50011, "name": "h:8584e190bf6c", "pid": 71352, "new": "h:d9da949aee7f"}
+{"mono_ms": 7250669.904, "event": "property-changed:toggle-state", "role": 50011, "name": "h:b970bb36be07", "pid": 71352, "new": "h:d2ae489cc58e"}
+{"mono_ms": 7250671.009, "event": "property-changed:toggle-state", "role": 50011, "name": "h:8584e190bf6c", "pid": 71352, "new": "h:d2ae489cc58e"}
+{"mono_ms": 7250672.132, "event": "property-changed:name", "role": 50026, "name": "h:85a003874595", "pid": 71352, "new": "h:85a003874595"}
+{"mono_ms": 7250673.146, "event": "property-changed:bounding-rectangle", "role": 50020, "name": "h:7804d8bdf7e2", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250675.2, "event": "property-changed:is-offscreen", "role": 50020, "name": "h:7804d8bdf7e2", "pid": 71352, "new": "h:2ed9871b9a24"}
+{"mono_ms": 7250676.372, "event": "property-changed:bounding-rectangle", "role": 50026, "name": "h:85a003874595", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250677.486, "event": "property-changed:is-offscreen", "role": 50026, "name": "h:85a003874595", "pid": 71352, "new": "h:2ed9871b9a24"}
+{"mono_ms": 7250679.639, "event": "property-changed:bounding-rectangle", "role": 50020, "name": "h:7804d8bdf7e2", "pid": 71352, "new": "h:c158b21ff564"}
+{"mono_ms": 7250680.452, "event": "property-changed:is-offscreen", "role": 50020, "name": "h:7804d8bdf7e2", "pid": 71352, "new": "h:2ed9871b9a24"}
+{"mono_ms": 7250681.627, "event": "structure-changed:child-removed", "role": 50026, "name": "h:85a003874595", "pid": 71352}
+{"mono_ms": 7250682.384, "event": "structure-changed:child-added", "role": 50026, "name": "h:85a003874595", "pid": 71352}
+{"mono_ms": 7250683.582, "event": "structure-changed:child-removed", "role": 50017, "name": "h:1cac0bc9d689", "pid": 71352}
+{"mono_ms": 7250684.761, "event": "structure-changed:child-added", "role": 50026, "name": "h:85a003874595", "pid": 71352}
+{"mono_ms": 7250685.978, "event": "structure-changed:child-removed", "role": 50026, "name": "h:85a003874595", "pid": 71352}
+{"mono_ms": 7250687.255, "event": "structure-changed:child-added", "role": 50020, "name": "h:7804d8bdf7e2", "pid": 71352}
+{"mono_ms": 7250703.518, "event": "property-changed:name", "role": 50026, "name": "h:85a003874595", "pid": 71352, "new": "h:85a003874595"}
+{"mono_ms": 7250705.326, "event": "property-changed:name", "role": 50000, "name": "h:bb09c494a74d", "pid": 71352, "new": "h:bb09c494a74d"}
+{"mono_ms": 7250706.579, "event": "property-changed:name", "role": 50000, "name": "h:2a009e499322", "pid": 71352, "new": "h:2a009e499322"}
+{"mono_ms": 7250707.516, "event": "structure-changed:child-added", "role": 50031, "name": "h:5f37c48ff5b3", "pid": 71352}
+{"mono_ms": 7250708.949, "event": "structure-changed:child-added", "role": 50031, "name": "h:e40307efa4dc", "pid": 71352}
+{"mono_ms": 7250712.736, "event": "structure-changed:child-added", "role": 50031, "name": "h:abd00d4bbac5", "pid": 71352}
+{"mono_ms": 7250713.793, "event": "structure-changed:child-added", "role": 50031, "name": "h:4c752d0aeb83", "pid": 71352}
+{"mono_ms": 7250714.915, "event": "structure-changed:child-removed", "role": 50026, "name": "", "pid": 71352}
+{"mono_ms": 7250717.255, "event": "structure-changed:child-removed", "role": 50026, "name": "", "pid": 71352}
+{"mono_ms": 7250718.251, "event": "structure-changed:child-removed", "role": 50026, "name": "", "pid": 71352}
+{"mono_ms": 7250719.347, "event": "structure-changed:child-removed", "role": 50026, "name": "", "pid": 71352}
+{"mono_ms": 7250720.005, "event": "structure-changed:child-removed", "role": 50026, "name": "", "pid": 71352}
+{"mono_ms": 7250722.385, "event": "structure-changed:child-removed", "role": 50026, "name": "", "pid": 71352}
+{"mono_ms": 7250723.349, "event": "structure-changed:child-removed", "role": 50026, "name": "", "pid": 71352}
+{"mono_ms": 7250724.087, "event": "structure-changed:child-removed", "role": 50026, "name": "", "pid": 71352}
+{"mono_ms": 7250726.571, "event": "structure-changed:child-removed", "role": 50026, "name": "", "pid": 71352}
+{"mono_ms": 7250729.89, "event": "structure-changed:child-removed", "role": 50026, "name": "", "pid": 71352}
+{"mono_ms": 7250731.265, "event": "structure-changed:child-removed", "role": 50031, "name": "h:abd00d4bbac5", "pid": 71352}
+{"mono_ms": 7250732.192, "event": "structure-changed:child-removed", "role": 50031, "name": "h:abd00d4bbac5", "pid": 71352}
+{"mono_ms": 7250733.019, "event": "structure-changed:child-removed", "role": 50031, "name": "h:abd00d4bbac5", "pid": 71352}
+{"mono_ms": 7250734.065, "event": "structure-changed:child-removed", "role": 50031, "name": "h:abd00d4bbac5", "pid": 71352}
+{"mono_ms": 7250735.085, "event": "structure-changed:child-removed", "role": 50031, "name": "h:abd00d4bbac5", "pid": 71352}
+{"mono_ms": 7250735.949, "event": "structure-changed:child-added", "role": 50031, "name": "h:5f37c48ff5b3", "pid": 71352}
+{"mono_ms": 7250736.967, "event": "structure-changed:child-added", "role": 50031, "name": "h:5f37c48ff5b3", "pid": 71352}
+{"mono_ms": 7250737.519, "event": "structure-changed:child-added", "role": 50031, "name": "h:5f37c48ff5b3", "pid": 71352}
+{"mono_ms": 7250746.37, "event": "structure-changed:child-added", "role": 50031, "name": "h:e40307efa4dc", "pid": 71352}
+{"mono_ms": 7250747.516, "event": "structure-changed:child-added", "role": 50031, "name": "h:e40307efa4dc", "pid": 71352}
+{"mono_ms": 7250748.459, "event": "structure-changed:child-added", "role": 50031, "name": "h:e40307efa4dc", "pid": 71352}
+{"mono_ms": 7250749.395, "event": "structure-changed:child-added", "role": 50020, "name": "h:e40307efa4dc", "pid": 71352}
+{"mono_ms": 7250750.304, "event": "structure-changed:child-added", "role": 50031, "name": "h:e40307efa4dc", "pid": 71352}
+{"mono_ms": 7250751.416, "event": "structure-changed:child-added", "role": 50031, "name": "h:abd00d4bbac5", "pid": 71352}
+{"mono_ms": 7250752.41, "event": "structure-changed:child-added", "role": 50031, "name": "h:abd00d4bbac5", "pid": 71352}
+{"mono_ms": 7250753.535, "event": "structure-changed:child-added", "role": 50031, "name": "h:abd00d4bbac5", "pid": 71352}
+{"mono_ms": 7250754.525, "event": "structure-changed:child-added", "role": 50020, "name": "h:abd00d4bbac5", "pid": 71352}
+{"mono_ms": 7250755.152, "event": "structure-changed:child-added", "role": 50031, "name": "h:abd00d4bbac5", "pid": 71352}
+{"mono_ms": 7250755.774, "event": "structure-changed:child-added", "role": 50031, "name": "h:4c752d0aeb83", "pid": 71352}
+{"mono_ms": 7250757.567, "event": "structure-changed:child-added", "role": 50020, "name": "h:4c752d0aeb83", "pid": 71352}
+{"mono_ms": 7250758.679, "event": "structure-changed:child-removed", "role": 50019, "name": "h:4c752d0aeb83", "pid": 71352}
+{"mono_ms": 7250759.555, "event": "structure-changed:child-added", "role": 50006, "name": "", "pid": 71352}

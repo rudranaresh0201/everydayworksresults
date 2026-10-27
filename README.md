@@ -3,7 +3,11 @@ Results of the everyday-habit experiments, one folder per experiment (Windows an
 
 - `accessibility-tree-first-look/windows/` — Windows (UIA) side: findings, analysis, raw data, code used.
 - `accessibility-tree-first-look/linux/` — Linux (AT-SPI, X11) side: notes, raw data, analysis.
+- `accessibility-tree-first-look/pr4-followup/` — the PR 4 review: a 15,043-node window and a 100,000 × 52 xlsx read through UIA (Windows done; Linux kit not yet run).
 - `finding-the-same-button-again/linux/` — Linux side: findings F1–F9, notes, recordings, analysis.
 - `browsers-and-electron-apps/linux/` — Linux side: findings F1–F7 (Chrome, VS Code; Firefox untested), notes, cold-start table, code.
 - `photographing-one-window/linux/` — Linux side (X11 Composite on Xvfb): findings F1–F8, notes, pictures, σ corpus, code.
 - `how-the-screen-changes-after-a-click/linux/` — Linux side: findings F1–F6, notes, event logs + 50 ms polls per action, code.
+- `browsers-and-electron-apps/windows/` — Windows side: findings F1–F8 (Chrome, Edge, VS Code; Firefox not installed), notes, cold/switch/persist data, code.
+- `photographing-one-window/windows/` — Windows side (Windows.Graphics.Capture vs PrintWindow vs screen copy): findings F1–F9, notes, pictures (redacted), σ corpus, streams, code.
+- `how-the-screen-changes-after-a-click/windows/` — Windows side (UIA events + 50 ms cached polls): findings, notes, per-action logs (Explorer/Settings/Notepad names hashed), code incl. the Windows dumper.

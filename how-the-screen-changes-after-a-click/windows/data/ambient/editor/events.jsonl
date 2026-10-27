@@ -1,0 +1,9 @@
+{"ready": true, "mono_ms": 7501316.626, "pids": [70460], "failed": []}
+{"mono_ms": 7503758.682, "event": "automation:window-closed", "role": 50025, "name": "", "pid": 0}
+{"mono_ms": 7503758.821, "event": "structure-changed:child-removed", "role": 50025, "name": "", "pid": 0}
+{"mono_ms": 7506187.82, "event": "automation:window-closed", "role": 50025, "name": "", "pid": 0}
+{"mono_ms": 7506188.04, "event": "structure-changed:child-removed", "role": 50025, "name": "", "pid": 0}
+{"mono_ms": 7523796.977, "event": "automation:window-closed", "role": 50025, "name": "", "pid": 0}
+{"mono_ms": 7523797.24, "event": "structure-changed:child-removed", "role": 50025, "name": "", "pid": 0}
+{"mono_ms": 7526208.453, "event": "automation:window-closed", "role": 50025, "name": "", "pid": 0}
+{"mono_ms": 7526208.591, "event": "structure-changed:child-removed", "role": 50025, "name": "", "pid": 0}

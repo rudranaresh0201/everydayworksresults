@@ -1,0 +1,12 @@
+{"ready":true,"mono_ms":7104559.052,"pids":[67720, 70224],"failed":[]}
+{"mono_ms":7117733.529,"event":"focus-changed","role":50000,"name":"Left parenthesis","pid":67720}
+{"mono_ms":7117738.956,"event":"notification","role":50020,"name":"","pid":67720,"new":"Open parenthesis count 0"}
+{"mono_ms":7117822.929,"event":"automation:invoked","role":50000,"name":"Left parenthesis","pid":67720}
+{"mono_ms":7117832.189,"event":"property-changed:is-offscreen","role":50020,"name":"Expression is (","pid":67720,"new":"false"}
+{"mono_ms":7117832.304,"event":"property-changed:name","role":50020,"name":"Expression is (","pid":67720,"new":"Expression is ("}
+{"mono_ms":7117832.584,"event":"notification","role":50020,"name":"","pid":67720,"new":"Open parenthesis count 1"}
+{"mono_ms":7117836.554,"event":"property-changed:is-offscreen","role":50000,"name":"Left parenthesis","pid":67720,"new":"false"}
+{"mono_ms":7117836.871,"event":"property-changed:name","role":50000,"name":"Left parenthesis","pid":67720,"new":"1"}
+{"mono_ms":7117838.397,"event":"structure-changed:child-added","role":50020,"name":"(","pid":67720}
+{"mono_ms":7118273.217,"event":"focus-changed","role":50000,"name":"Backspace","pid":67720}
+{"mono_ms":7118275.481,"event":"automation:invoked","role":50000,"name":"Backspace","pid":67720}

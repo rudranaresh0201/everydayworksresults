@@ -1,0 +1,9 @@
+{"ready": true, "mono_ms": 7744313.019, "pids": [75200], "failed": []}
+{"mono_ms": 7779608.513, "event": "property-changed:bounding-rectangle", "role": 50033, "name": "h:6286bb63aedb", "pid": 75200, "new": "h:c158b21ff564"}
+{"mono_ms": 7779611.01, "event": "structure-changed:child-added", "role": 50033, "name": "", "pid": 75200}
+{"mono_ms": 7779611.04, "event": "property-changed:bounding-rectangle", "role": 50033, "name": "h:6286bb63aedb", "pid": 75200, "new": "h:c158b21ff564"}
+{"mono_ms": 7779611.065, "event": "structure-changed:child-added", "role": 50020, "name": "h:c347da727d4e", "pid": 75200}
+{"mono_ms": 7779611.078, "event": "structure-changed:child-added", "role": 50022, "name": "h:c347da727d4e", "pid": 75200}
+{"mono_ms": 7779611.112, "event": "automation:tooltip-opened", "role": 50022, "name": "h:c347da727d4e", "pid": 75200}
+{"mono_ms": 7779614.38, "event": "property-changed:name", "role": 50033, "name": "h:6286bb63aedb", "pid": 75200, "new": "h:6286bb63aedb"}
+{"mono_ms": 7779618.965, "event": "structure-changed:child-added", "role": 50033, "name": "h:6286bb63aedb", "pid": 75200}

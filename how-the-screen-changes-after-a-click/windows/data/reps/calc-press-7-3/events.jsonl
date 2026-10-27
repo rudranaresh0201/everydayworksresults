@@ -1,0 +1,12 @@
+{"ready":true,"mono_ms":7104559.052,"pids":[67720, 70224],"failed":[]}
+{"mono_ms":7136424.832,"event":"automation:invoked","role":50000,"name":"Seven","pid":67720}
+{"mono_ms":7136425.188,"event":"notification","role":50020,"name":"","pid":67720,"new":"Display is 7"}
+{"mono_ms":7136429.130,"event":"property-changed:name","role":50020,"name":"Display is 7","pid":67720,"new":"Display is 7"}
+{"mono_ms":7136429.245,"event":"property-changed:name","role":50020,"name":"Display is 7","pid":67720,"new":"7"}
+{"mono_ms":7136429.350,"event":"property-changed:name","role":50020,"name":"Display is 7","pid":67720,"new":"7"}
+{"mono_ms":7136429.439,"event":"property-changed:is-offscreen","role":50000,"name":"Clear entry","pid":67720,"new":"false"}
+{"mono_ms":7136429.574,"event":"property-changed:is-offscreen","role":50000,"name":"Clear","pid":67720,"new":"true"}
+{"mono_ms":7136430.309,"event":"structure-changed:child-added","role":50000,"name":"Clear entry","pid":67720}
+{"mono_ms":7136430.419,"event":"structure-changed:child-removed","role":50026,"name":"Display controls","pid":67720}
+{"mono_ms":7136430.518,"event":"structure-changed:child-removed","role":50000,"name":"Clear","pid":67720}
+{"mono_ms":7136430.672,"event":"structure-changed:child-added","role":50000,"name":"Clear entry","pid":67720}
