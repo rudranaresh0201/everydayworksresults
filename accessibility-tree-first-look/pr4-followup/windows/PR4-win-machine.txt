@@ -1,0 +1,10 @@
+label: PR4-win
+2026-10-27T17:36:11+0530
+windows: Microsoft Windows [Version 10.0.26200.9711]
+cpu logical: 18
+power: AC
+screen (physical): (1920, 1080)
+chrome: 156.0.8078.47
+libreoffice: 26.8.1.1
+dumper sha256: 403faf14a9dd5255
+sheet sha256: df371a1d2893b4d18ef3faa8615949295c839a6733ae4c7282d7cf2c86645415

@@ -1,0 +1,9 @@
+{"grid":"","control_type":50036,"rows":400,"cols":4,"find_ms":7.4}
+{"block":[40,4],"ok":160,"ms":48.0,"per_cell_ms":0.300}
+{"r":0,"c":0,"ok":true,"name":"Row 0","value":"","offscreen":false,"ms":1.439}
+{"r":0,"c":1,"ok":true,"name":"Travel","value":"","offscreen":false,"ms":0.305}
+{"r":0,"c":2,"ok":true,"name":"0.00","value":"","offscreen":false,"ms":0.258}
+{"r":0,"c":3,"ok":true,"name":"Edit 0","value":"","offscreen":false,"ms":0.253}
+{"r":1,"c":0,"ok":true,"name":"Row 1","value":"","offscreen":false,"ms":0.251}
+{"r":39,"c":3,"ok":true,"name":"Edit 39","value":"","offscreen":true,"ms":0.254}
+{"r":399,"c":3,"ok":true,"name":"Edit 399","value":"","offscreen":true,"ms":0.480}

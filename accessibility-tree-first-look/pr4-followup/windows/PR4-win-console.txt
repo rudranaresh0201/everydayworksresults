@@ -1,0 +1,189 @@
+label: PR4-win
+2026-10-27T17:30:11+0530
+windows: Microsoft Windows [Version 10.0.26200.9711]
+cpu logical: 18
+power: AC
+screen (physical): (1920, 1080)
+chrome: 156.0.8078.47
+libreoffice: 26.8.1.1
+dumper sha256: 403faf14a9dd5255
+sheet sha256: df371a1d2893b4d18ef3faa8615949295c839a6733ae4c7282d7cf2c86645415
+> --title Mid table --app chrome --wait 0 --snapshots 11 --mode plain --grid-limit 100000000 --label PR4-win-plain-chrome-midtable --out C:/Users/Rudra/exp-win/out/pr4
+   PR4-win-plain-chrome-midtable #0 (warm-up): 2443 nodes, depth 11, walk 4084.5 ms, json 2.6 ms, 653065 B -> gzip 36880 B (6%), 0 failed calls
+   PR4-win-plain-chrome-midtable #1: 2443 nodes, depth 11, walk 4148.3 ms, json 0.8 ms, 653056 B -> gzip 36876 B (6%), 0 failed calls
+   PR4-win-plain-chrome-midtable #2: 2443 nodes, depth 11, walk 3085.7 ms, json 1.1 ms, 653056 B -> gzip 36875 B (6%), 0 failed calls
+   PR4-win-plain-chrome-midtable #3: 2443 nodes, depth 11, walk 2945.1 ms, json 1.0 ms, 653065 B -> gzip 36879 B (6%), 0 failed calls
+   PR4-win-plain-chrome-midtable #4: 2443 nodes, depth 11, walk 2829.5 ms, json 1.2 ms, 653040 B -> gzip 36858 B (6%), 0 failed calls
+   PR4-win-plain-chrome-midtable #5: 2443 nodes, depth 11, walk 2770.3 ms, json 1.1 ms, 653040 B -> gzip 36859 B (6%), 0 failed calls
+   PR4-win-plain-chrome-midtable #6: 2443 nodes, depth 11, walk 2870.7 ms, json 1.0 ms, 653040 B -> gzip 36858 B (6%), 0 failed calls
+   PR4-win-plain-chrome-midtable #7: 2443 nodes, depth 11, walk 2739.6 ms, json 1.2 ms, 653039 B -> gzip 36861 B (6%), 0 failed calls
+   PR4-win-plain-chrome-midtable #8: 2443 nodes, depth 11, walk 2762.0 ms, json 1.1 ms, 653049 B -> gzip 36868 B (6%), 0 failed calls
+   PR4-win-plain-chrome-midtable #9: 2443 nodes, depth 11, walk 2763.9 ms, json 0.9 ms, 653040 B -> gzip 36859 B (6%), 0 failed calls
+   PR4-win-plain-chrome-midtable #10: 2443 nodes, depth 11, walk 2699.3 ms, json 1.0 ms, 653040 B -> gzip 36862 B (6%), 0 failed calls
+   waiting 0 s: click the window to read
+   reading "Mid table - Google Chrome" (process chrome.exe, pid 14492)
+   tree written in 2.8 ms
+  (34 s wall, exit 0)
+> --title Mid table --app chrome --wait 0 --snapshots 11 --mode cache --grid-limit 100000000 --label PR4-win-cache-chrome-midtable --out C:/Users/Rudra/exp-win/out/pr4
+   PR4-win-cache-chrome-midtable #0 (warm-up): 2443 nodes, depth 11, walk 552.8 ms, json 1.0 ms, 653038 B -> gzip 36856 B (6%), 0 failed calls
+   PR4-win-cache-chrome-midtable #1: 2443 nodes, depth 11, walk 509.2 ms, json 1.0 ms, 653038 B -> gzip 36859 B (6%), 0 failed calls
+   PR4-win-cache-chrome-midtable #2: 2443 nodes, depth 11, walk 511.3 ms, json 0.9 ms, 653038 B -> gzip 36856 B (6%), 0 failed calls
+   PR4-win-cache-chrome-midtable #3: 2443 nodes, depth 11, walk 508.2 ms, json 1.0 ms, 653048 B -> gzip 36858 B (6%), 0 failed calls
+   PR4-win-cache-chrome-midtable #4: 2443 nodes, depth 11, walk 502.3 ms, json 1.0 ms, 653038 B -> gzip 36856 B (6%), 0 failed calls
+   PR4-win-cache-chrome-midtable #5: 2443 nodes, depth 11, walk 497.1 ms, json 1.0 ms, 653048 B -> gzip 36857 B (6%), 0 failed calls
+   PR4-win-cache-chrome-midtable #6: 2443 nodes, depth 11, walk 503.0 ms, json 1.0 ms, 653048 B -> gzip 36858 B (6%), 0 failed calls
+   PR4-win-cache-chrome-midtable #7: 2443 nodes, depth 11, walk 478.2 ms, json 1.0 ms, 653038 B -> gzip 36856 B (6%), 0 failed calls
+   PR4-win-cache-chrome-midtable #8: 2443 nodes, depth 11, walk 481.4 ms, json 1.0 ms, 653048 B -> gzip 36857 B (6%), 0 failed calls
+   PR4-win-cache-chrome-midtable #9: 2443 nodes, depth 11, walk 475.8 ms, json 1.1 ms, 653038 B -> gzip 36856 B (6%), 0 failed calls
+   PR4-win-cache-chrome-midtable #10: 2443 nodes, depth 11, walk 497.6 ms, json 1.0 ms, 653037 B -> gzip 36852 B (6%), 0 failed calls
+   waiting 0 s: click the window to read
+   reading "Mid table - Google Chrome" (process chrome.exe, pid 14492)
+   tree written in 2.7 ms
+  (6 s wall, exit 0)
+> --title Mid table --app chrome --wait 0 --snapshots 11 --mode cachetree --grid-limit 100000000 --label PR4-win-cachetree-chrome-midtable --out C:/Users/Rudra/exp-win/out/pr4
+   PR4-win-cachetree-chrome-midtable #0 (warm-up): 2443 nodes, depth 11, walk 143.1 ms, json 1.1 ms, 653049 B -> gzip 36867 B (6%), 0 failed calls
+   PR4-win-cachetree-chrome-midtable #1: 2443 nodes, depth 11, walk 145.2 ms, json 1.0 ms, 653039 B -> gzip 36863 B (6%), 0 failed calls
+   PR4-win-cachetree-chrome-midtable #2: 2443 nodes, depth 11, walk 144.9 ms, json 1.0 ms, 653049 B -> gzip 36865 B (6%), 0 failed calls
+   PR4-win-cachetree-chrome-midtable #3: 2443 nodes, depth 11, walk 156.2 ms, json 1.1 ms, 653039 B -> gzip 36862 B (6%), 0 failed calls
+   PR4-win-cachetree-chrome-midtable #4: 2443 nodes, depth 11, walk 144.7 ms, json 1.1 ms, 653039 B -> gzip 36861 B (6%), 0 failed calls
+   PR4-win-cachetree-chrome-midtable #5: 2443 nodes, depth 11, walk 139.6 ms, json 1.0 ms, 653039 B -> gzip 36862 B (6%), 0 failed calls
+   PR4-win-cachetree-chrome-midtable #6: 2443 nodes, depth 11, walk 142.2 ms, json 0.9 ms, 653039 B -> gzip 36862 B (6%), 0 failed calls
+   PR4-win-cachetree-chrome-midtable #7: 2443 nodes, depth 11, walk 142.5 ms, json 0.9 ms, 653049 B -> gzip 36869 B (6%), 0 failed calls
+   PR4-win-cachetree-chrome-midtable #8: 2443 nodes, depth 11, walk 139.6 ms, json 0.9 ms, 653039 B -> gzip 36862 B (6%), 0 failed calls
+   PR4-win-cachetree-chrome-midtable #9: 2443 nodes, depth 11, walk 145.7 ms, json 1.0 ms, 653039 B -> gzip 36865 B (6%), 0 failed calls
+   PR4-win-cachetree-chrome-midtable #10: 2443 nodes, depth 11, walk 142.5 ms, json 0.9 ms, 653049 B -> gzip 36867 B (6%), 0 failed calls
+   waiting 0 s: click the window to read
+   reading "Mid table - Google Chrome" (process chrome.exe, pid 14492)
+   tree written in 3.3 ms
+  (2 s wall, exit 0)
+> gridprobe PR4-win-chrome-midtable
+   {"grid":"","control_type":50036,"rows":400,"cols":4,"find_ms":7.4}
+   {"block":[40,4],"ok":160,"ms":48.0,"per_cell_ms":0.300}
+   {"r":0,"c":0,"ok":true,"name":"Row 0","value":"","offscreen":false,"ms":1.439}
+   {"r":0,"c":1,"ok":true,"name":"Travel","value":"","offscreen":false,"ms":0.305}
+   {"r":0,"c":2,"ok":true,"name":"0.00","value":"","offscreen":false,"ms":0.258}
+   {"r":0,"c":3,"ok":true,"name":"Edit 0","value":"","offscreen":false,"ms":0.253}
+   {"r":1,"c":0,"ok":true,"name":"Row 1","value":"","offscreen":false,"ms":0.251}
+   {"r":39,"c":3,"ok":true,"name":"Edit 39","value":"","offscreen":true,"ms":0.254}
+   {"r":399,"c":3,"ok":true,"name":"Edit 399","value":"","offscreen":true,"ms":0.480}
+> --title Big table --app chrome --wait 0 --snapshots 11 --mode plain --grid-limit 100000000 --label PR4-win-plain-chrome-bigtable --out C:/Users/Rudra/exp-win/out/pr4
+   PR4-win-plain-chrome-bigtable #0 (warm-up): 15043 nodes, depth 11, walk 16147.6 ms, json 5.6 ms, 4083331 B -> gzip 217388 B (5%), 0 failed calls
+   PR4-win-plain-chrome-bigtable #1: 15043 nodes, depth 11, walk 21040.2 ms, json 12.0 ms, 4083339 B -> gzip 217397 B (5%), 0 failed calls
+   PR4-win-plain-chrome-bigtable #2: 15043 nodes, depth 11, walk 24675.1 ms, json 6.1 ms, 4083331 B -> gzip 217387 B (5%), 0 failed calls
+   PR4-win-plain-chrome-bigtable #3: 15043 nodes, depth 11, walk 19014.8 ms, json 5.9 ms, 4083331 B -> gzip 217387 B (5%), 0 failed calls
+   PR4-win-plain-chrome-bigtable #4: 15043 nodes, depth 11, walk 18641.8 ms, json 5.9 ms, 4083339 B -> gzip 217399 B (5%), 0 failed calls
+   PR4-win-plain-chrome-bigtable #5: 15043 nodes, depth 11, walk 18701.5 ms, json 5.8 ms, 4083331 B -> gzip 217388 B (5%), 0 failed calls
+   PR4-win-plain-chrome-bigtable #6: 15043 nodes, depth 11, walk 18182.7 ms, json 5.5 ms, 4083331 B -> gzip 217387 B (5%), 0 failed calls
+   PR4-win-plain-chrome-bigtable #7: 15043 nodes, depth 11, walk 18865.3 ms, json 6.0 ms, 4083331 B -> gzip 217389 B (5%), 0 failed calls
+   PR4-win-plain-chrome-bigtable #8: 15043 nodes, depth 11, walk 18923.5 ms, json 7.1 ms, 4083339 B -> gzip 217400 B (5%), 0 failed calls
+   PR4-win-plain-chrome-bigtable #9: 15043 nodes, depth 11, walk 18744.1 ms, json 5.6 ms, 4083331 B -> gzip 217391 B (5%), 0 failed calls
+   PR4-win-plain-chrome-bigtable #10: 15043 nodes, depth 11, walk 18677.7 ms, json 6.1 ms, 4083331 B -> gzip 217388 B (5%), 0 failed calls
+   waiting 0 s: click the window to read
+   reading "Big table - Google Chrome" (process chrome.exe, pid 26336)
+   tree written in 29.5 ms
+  (212 s wall, exit 0)
+> --title Big table --app chrome --wait 0 --snapshots 11 --mode cache --grid-limit 100000000 --label PR4-win-cache-chrome-bigtable --out C:/Users/Rudra/exp-win/out/pr4
+   PR4-win-cache-chrome-bigtable #0 (warm-up): 15043 nodes, depth 11, walk 3435.8 ms, json 5.8 ms, 4083328 B -> gzip 217373 B (5%), 0 failed calls
+   PR4-win-cache-chrome-bigtable #1: 15043 nodes, depth 11, walk 3386.0 ms, json 5.6 ms, 4083329 B -> gzip 217393 B (5%), 0 failed calls
+   PR4-win-cache-chrome-bigtable #2: 15043 nodes, depth 11, walk 3345.9 ms, json 5.6 ms, 4083329 B -> gzip 217392 B (5%), 0 failed calls
+   PR4-win-cache-chrome-bigtable #3: 15043 nodes, depth 11, walk 4415.3 ms, json 5.9 ms, 4083329 B -> gzip 217394 B (5%), 0 failed calls
+   PR4-win-cache-chrome-bigtable #4: 15043 nodes, depth 11, walk 4927.2 ms, json 5.9 ms, 4083320 B -> gzip 217387 B (5%), 0 failed calls
+   PR4-win-cache-chrome-bigtable #5: 15043 nodes, depth 11, walk 3930.3 ms, json 5.9 ms, 4083320 B -> gzip 217390 B (5%), 0 failed calls
+   PR4-win-cache-chrome-bigtable #6: 15043 nodes, depth 11, walk 3335.3 ms, json 5.6 ms, 4083329 B -> gzip 217393 B (5%), 0 failed calls
+   PR4-win-cache-chrome-bigtable #7: 15043 nodes, depth 11, walk 3430.3 ms, json 5.9 ms, 4083329 B -> gzip 217392 B (5%), 0 failed calls
+   PR4-win-cache-chrome-bigtable #8: 15043 nodes, depth 11, walk 3444.5 ms, json 5.7 ms, 4083329 B -> gzip 217396 B (5%), 0 failed calls
+   PR4-win-cache-chrome-bigtable #9: 15043 nodes, depth 11, walk 3354.6 ms, json 5.8 ms, 4083329 B -> gzip 217393 B (5%), 0 failed calls
+   PR4-win-cache-chrome-bigtable #10: 15043 nodes, depth 11, walk 3264.3 ms, json 5.6 ms, 4083328 B -> gzip 217373 B (5%), 0 failed calls
+   waiting 0 s: click the window to read
+   reading "Big table - Google Chrome" (process chrome.exe, pid 26336)
+   tree written in 14.5 ms
+  (41 s wall, exit 0)
+> --title Big table --app chrome --wait 0 --snapshots 11 --mode cachetree --grid-limit 100000000 --label PR4-win-cachetree-chrome-bigtable --out C:/Users/Rudra/exp-win/out/pr4
+   PR4-win-cachetree-chrome-bigtable #0 (warm-up): 15043 nodes, depth 11, walk 905.8 ms, json 5.3 ms, 4083328 B -> gzip 217378 B (5%), 0 failed calls
+   PR4-win-cachetree-chrome-bigtable #1: 15043 nodes, depth 11, walk 860.2 ms, json 5.8 ms, 4083337 B -> gzip 217384 B (5%), 0 failed calls
+   PR4-win-cachetree-chrome-bigtable #2: 15043 nodes, depth 11, walk 857.1 ms, json 5.1 ms, 4083328 B -> gzip 217379 B (5%), 0 failed calls
+   PR4-win-cachetree-chrome-bigtable #3: 15043 nodes, depth 11, walk 876.0 ms, json 5.2 ms, 4083328 B -> gzip 217378 B (5%), 0 failed calls
+   PR4-win-cachetree-chrome-bigtable #4: 15043 nodes, depth 11, walk 891.1 ms, json 6.0 ms, 4083328 B -> gzip 217378 B (5%), 0 failed calls
+   PR4-win-cachetree-chrome-bigtable #5: 15043 nodes, depth 11, walk 891.1 ms, json 5.3 ms, 4083337 B -> gzip 217382 B (5%), 0 failed calls
+   PR4-win-cachetree-chrome-bigtable #6: 15043 nodes, depth 11, walk 882.5 ms, json 5.5 ms, 4083328 B -> gzip 217378 B (5%), 0 failed calls
+   PR4-win-cachetree-chrome-bigtable #7: 15043 nodes, depth 11, walk 886.1 ms, json 5.9 ms, 4083328 B -> gzip 217378 B (5%), 0 failed calls
+   PR4-win-cachetree-chrome-bigtable #8: 15043 nodes, depth 11, walk 949.2 ms, json 5.9 ms, 4083328 B -> gzip 217378 B (5%), 0 failed calls
+   PR4-win-cachetree-chrome-bigtable #9: 15043 nodes, depth 11, walk 934.0 ms, json 5.4 ms, 4083328 B -> gzip 217378 B (5%), 0 failed calls
+   PR4-win-cachetree-chrome-bigtable #10: 15043 nodes, depth 11, walk 917.8 ms, json 6.0 ms, 4083328 B -> gzip 217378 B (5%), 0 failed calls
+   waiting 0 s: click the window to read
+   reading "Big table - Google Chrome" (process chrome.exe, pid 26336)
+   tree written in 13.3 ms
+  (11 s wall, exit 0)
+> gridprobe PR4-win-chrome-bigtable
+   {"grid":"","control_type":50036,"rows":2500,"cols":4,"find_ms":8.0}
+   {"block":[40,4],"ok":160,"ms":51.6,"per_cell_ms":0.322}
+   {"r":0,"c":0,"ok":true,"name":"Row 0","value":"","offscreen":false,"ms":0.408}
+   {"r":0,"c":1,"ok":true,"name":"Travel","value":"","offscreen":false,"ms":0.344}
+   {"r":0,"c":2,"ok":true,"name":"0.00","value":"","offscreen":false,"ms":0.309}
+   {"r":0,"c":3,"ok":true,"name":"Edit 0","value":"","offscreen":false,"ms":0.346}
+   {"r":1,"c":0,"ok":true,"name":"Row 1","value":"","offscreen":false,"ms":0.341}
+   {"r":39,"c":3,"ok":true,"name":"Edit 39","value":"","offscreen":true,"ms":0.378}
+   {"r":2499,"c":3,"ok":true,"name":"Edit 2499","value":"","offscreen":true,"ms":3.207}
+FINISHED
+label: PR4-win
+2026-10-27T17:36:11+0530
+windows: Microsoft Windows [Version 10.0.26200.9711]
+cpu logical: 18
+power: AC
+screen (physical): (1920, 1080)
+chrome: 156.0.8078.47
+libreoffice: 26.8.1.1
+dumper sha256: 403faf14a9dd5255
+sheet sha256: df371a1d2893b4d18ef3faa8615949295c839a6733ae4c7282d7cf2c86645415
+sheet window appeared 9880 ms after launch
+> --title sheet-100000x52 --app soffice --wait 0 --snapshots 11 --mode plain --grid-limit 100000000 --label PR4-win-plain-sheet100k --out C:/Users/Rudra/exp-win/out/pr4
+   PR4-win-plain-sheet100k #0 (warm-up): 198 nodes, depth 10, walk 443.4 ms, json 0.1 ms, 47083 B -> gzip 3698 B (8%), 0 failed calls
+   PR4-win-plain-sheet100k #1: 198 nodes, depth 10, walk 465.5 ms, json 0.1 ms, 47072 B -> gzip 3695 B (8%), 0 failed calls
+   PR4-win-plain-sheet100k #2: 198 nodes, depth 10, walk 453.2 ms, json 0.1 ms, 47073 B -> gzip 3696 B (8%), 0 failed calls
+   PR4-win-plain-sheet100k #3: 198 nodes, depth 10, walk 441.9 ms, json 0.1 ms, 47083 B -> gzip 3699 B (8%), 0 failed calls
+   PR4-win-plain-sheet100k #4: 198 nodes, depth 10, walk 434.6 ms, json 0.1 ms, 47073 B -> gzip 3696 B (8%), 0 failed calls
+   PR4-win-plain-sheet100k #5: 198 nodes, depth 10, walk 443.8 ms, json 0.1 ms, 47072 B -> gzip 3693 B (8%), 0 failed calls
+   PR4-win-plain-sheet100k #6: 198 nodes, depth 10, walk 438.8 ms, json 0.1 ms, 47073 B -> gzip 3697 B (8%), 0 failed calls
+   PR4-win-plain-sheet100k #7: 198 nodes, depth 10, walk 444.5 ms, json 0.1 ms, 47073 B -> gzip 3695 B (8%), 0 failed calls
+   PR4-win-plain-sheet100k #8: 198 nodes, depth 10, walk 436.3 ms, json 0.1 ms, 47083 B -> gzip 3699 B (8%), 0 failed calls
+   PR4-win-plain-sheet100k #9: 198 nodes, depth 10, walk 431.4 ms, json 0.1 ms, 47073 B -> gzip 3696 B (8%), 0 failed calls
+   PR4-win-plain-sheet100k #10: 198 nodes, depth 10, walk 444.6 ms, json 0.1 ms, 47073 B -> gzip 3695 B (8%), 0 failed calls
+   waiting 0 s: click the window to read
+   reading "sheet-100000x52.xlsx — LibreOffice Calc" (process soffice.bin, pid 1620)
+   tree written in 1.2 ms
+  (5 s wall, exit 0)
+> --title sheet-100000x52 --app soffice --wait 0 --snapshots 11 --mode cache --grid-limit 100000000 --label PR4-win-cache-sheet100k --out C:/Users/Rudra/exp-win/out/pr4
+   PR4-win-cache-sheet100k #0 (warm-up): 198 nodes, depth 10, walk 66.3 ms, json 0.1 ms, 47463 B -> gzip 3698 B (8%), 0 failed calls
+   PR4-win-cache-sheet100k #1: 198 nodes, depth 10, walk 65.0 ms, json 0.1 ms, 47453 B -> gzip 3694 B (8%), 0 failed calls
+   PR4-win-cache-sheet100k #2: 198 nodes, depth 10, walk 65.2 ms, json 0.1 ms, 47463 B -> gzip 3697 B (8%), 0 failed calls
+   PR4-win-cache-sheet100k #3: 198 nodes, depth 10, walk 62.9 ms, json 0.1 ms, 47464 B -> gzip 3698 B (8%), 0 failed calls
+   PR4-win-cache-sheet100k #4: 198 nodes, depth 10, walk 63.8 ms, json 0.1 ms, 47453 B -> gzip 3694 B (8%), 0 failed calls
+   PR4-win-cache-sheet100k #5: 198 nodes, depth 10, walk 61.3 ms, json 0.2 ms, 47464 B -> gzip 3699 B (8%), 0 failed calls
+   PR4-win-cache-sheet100k #6: 198 nodes, depth 10, walk 63.7 ms, json 0.1 ms, 47463 B -> gzip 3697 B (8%), 0 failed calls
+   PR4-win-cache-sheet100k #7: 198 nodes, depth 10, walk 64.8 ms, json 0.1 ms, 47452 B -> gzip 3694 B (8%), 0 failed calls
+   PR4-win-cache-sheet100k #8: 198 nodes, depth 10, walk 63.4 ms, json 0.1 ms, 47463 B -> gzip 3696 B (8%), 0 failed calls
+   PR4-win-cache-sheet100k #9: 198 nodes, depth 10, walk 62.6 ms, json 0.1 ms, 47464 B -> gzip 3697 B (8%), 0 failed calls
+   PR4-win-cache-sheet100k #10: 198 nodes, depth 10, walk 65.9 ms, json 0.1 ms, 47453 B -> gzip 3693 B (8%), 0 failed calls
+   waiting 0 s: click the window to read
+   reading "sheet-100000x52.xlsx — LibreOffice Calc" (process soffice.bin, pid 1620)
+   tree written in 0.8 ms
+  (1 s wall, exit 0)
+> --title sheet-100000x52 --app soffice --wait 0 --snapshots 11 --mode cachetree --grid-limit 100000000 --label PR4-win-cachetree-sheet100k --out C:/Users/Rudra/exp-win/out/pr4
+   PR4-win-cachetree-sheet100k #0 (warm-up): 198 nodes, depth 10, walk 25.7 ms, json 0.1 ms, 47455 B -> gzip 3699 B (8%), 0 failed calls
+   PR4-win-cachetree-sheet100k #1: 198 nodes, depth 10, walk 22.9 ms, json 0.1 ms, 47455 B -> gzip 3699 B (8%), 0 failed calls
+   PR4-win-cachetree-sheet100k #2: 198 nodes, depth 10, walk 22.0 ms, json 0.1 ms, 47455 B -> gzip 3698 B (8%), 0 failed calls
+   PR4-win-cachetree-sheet100k #3: 198 nodes, depth 10, walk 22.3 ms, json 0.1 ms, 47455 B -> gzip 3698 B (8%), 0 failed calls
+   PR4-win-cachetree-sheet100k #4: 198 nodes, depth 10, walk 22.1 ms, json 0.1 ms, 47455 B -> gzip 3700 B (8%), 0 failed calls
+   PR4-win-cachetree-sheet100k #5: 198 nodes, depth 10, walk 30.5 ms, json 0.1 ms, 47455 B -> gzip 3699 B (8%), 0 failed calls
+   PR4-win-cachetree-sheet100k #6: 198 nodes, depth 10, walk 25.8 ms, json 0.1 ms, 47455 B -> gzip 3699 B (8%), 0 failed calls
+   PR4-win-cachetree-sheet100k #7: 198 nodes, depth 10, walk 22.5 ms, json 0.1 ms, 47455 B -> gzip 3699 B (8%), 0 failed calls
+   PR4-win-cachetree-sheet100k #8: 198 nodes, depth 10, walk 23.2 ms, json 0.1 ms, 47455 B -> gzip 3699 B (8%), 0 failed calls
+   PR4-win-cachetree-sheet100k #9: 198 nodes, depth 10, walk 23.1 ms, json 0.1 ms, 47455 B -> gzip 3700 B (8%), 0 failed calls
+   PR4-win-cachetree-sheet100k #10: 198 nodes, depth 10, walk 23.0 ms, json 0.1 ms, 47455 B -> gzip 3698 B (8%), 0 failed calls
+   waiting 0 s: click the window to read
+   reading "sheet-100000x52.xlsx — LibreOffice Calc" (process soffice.bin, pid 1620)
+   tree written in 1.2 ms
+  (0 s wall, exit 0)
+> gridprobe PR4-win-sheet100k
+   {"grid":null,"find_ms":10.9}
+FINISHED

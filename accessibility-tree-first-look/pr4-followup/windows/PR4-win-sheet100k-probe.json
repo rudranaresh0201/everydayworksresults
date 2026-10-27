@@ -1,0 +1,49 @@
+{
+ "raw_view": [
+  "PR4-win-raw-sheet100k #0 (warm-up): 198 nodes, depth 10, walk 449.9 ms, json 0.1 ms, 47059 B -> gzip 3693 B (8%), 0 failed calls",
+  "PR4-win-raw-sheet100k #1: 198 nodes, depth 10, walk 437.5 ms, json 0.1 ms, 47069 B -> gzip 3696 B (8%), 0 failed calls"
+ ],
+ "msaa": "{\"reader\": \"msaa\", \"ok\": true, \"nodes\": 1075, \"walk_ms\": 1113.6, \"web_doc_descendants\": 1, \"marker_found\": false, \"errors\": 0, \"most_children\": [189, 33, \"Font Name\"], \"roles\": {\"12\": 466, \"34\": 231, \"21\": 133, \"43\": 103, \"10\": 82, \"56\": 19, \"41\": 12, \"22\": 8, \"46\": 4, \"33\": 4, \"42\": 4, \"3\": 2}}",
+ "focus": [
+  {
+   "where": "after load (A1)",
+   "name": "sheet-100000x52.xlsx \u2014 LibreOffice Calc",
+   "control_type": 50032,
+   "value": "",
+   "legacy_value": "",
+   "grid_item_pattern": false,
+   "framework": "Win32",
+   "ms": 15.27
+  },
+  {
+   "where": "Ctrl+End (data corner)",
+   "name": "sheet-100000x52.xlsx \u2014 LibreOffice Calc",
+   "control_type": 50032,
+   "value": "",
+   "legacy_value": "",
+   "grid_item_pattern": false,
+   "framework": "Win32",
+   "ms": 4.31
+  },
+  {
+   "where": "Ctrl+Home",
+   "name": "sheet-100000x52.xlsx \u2014 LibreOffice Calc",
+   "control_type": 50032,
+   "value": "",
+   "legacy_value": "",
+   "grid_item_pattern": false,
+   "framework": "Win32",
+   "ms": 4.62
+  },
+  {
+   "where": "Name Box -> Z50001",
+   "name": "sheet-100000x52.xlsx \u2014 LibreOffice Calc",
+   "control_type": 50032,
+   "value": "",
+   "legacy_value": "",
+   "grid_item_pattern": false,
+   "framework": "Win32",
+   "ms": 3.81
+  }
+ ]
+}
