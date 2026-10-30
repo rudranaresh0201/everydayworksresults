@@ -1,0 +1,27 @@
+{"label": "composite-on", "i": 0, "cold": true, "ms": 335.09, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 1, "cold": false, "ms": 131.89, "started": true, "composite_present": true, "root_picture": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}}
+{"label": "composite-on", "i": 2, "cold": false, "ms": 106.91, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 3, "cold": false, "ms": 45.95, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 4, "cold": false, "ms": 41.4, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 5, "cold": false, "ms": 39.95, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 6, "cold": false, "ms": 39.96, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 7, "cold": false, "ms": 41.25, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 8, "cold": false, "ms": 41.01, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 9, "cold": false, "ms": 33.82, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 10, "cold": false, "ms": 49.6, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 11, "cold": false, "ms": 47.58, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 12, "cold": false, "ms": 34.18, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 13, "cold": false, "ms": 41.78, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 14, "cold": false, "ms": 33.15, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 15, "cold": false, "ms": 43.97, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 16, "cold": false, "ms": 35.96, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 17, "cold": false, "ms": 35.89, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 18, "cold": false, "ms": 31.66, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 19, "cold": false, "ms": 32.33, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-on", "i": 20, "cold": false, "ms": 34.62, "started": true, "composite_present": true, "root_picture": null}
+{"label": "composite-off", "i": 0, "cold": true, "ms": 39.44, "started": true, "composite_present": false, "root_picture": null}
+{"label": "composite-off", "i": 1, "cold": false, "ms": 32.67, "started": true, "composite_present": false, "root_picture": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}}
+{"label": "composite-off", "i": 2, "cold": false, "ms": 40.22, "started": true, "composite_present": false, "root_picture": null}
+{"label": "composite-off", "i": 3, "cold": false, "ms": 49.41, "started": true, "composite_present": false, "root_picture": null}
+{"label": "composite-off", "i": 4, "cold": false, "ms": 32.3, "started": true, "composite_present": false, "root_picture": null}
+{"label": "composite-off", "i": 5, "cold": false, "ms": 30.44, "started": true, "composite_present": false, "root_picture": null}

@@ -1,0 +1,18 @@
+lsb_release => [Errno 2] No such file or directory: 'lsb_release'
+uname => 6.18.33.2-microsoft-standard-WSL2
+grep -m1 'model name' /proc/cpuinfo => model name	: Intel(R) Core(TM) Ultra 5 125H
+free -h | sed -n 2p => Mem:           3.6Gi       875Mi       454Mi        25Mi       2.4Gi       2.7Gi
+[ -f /.dockerenv ] && echo in-a-container || echo not-in-a-container => in-a-container
+echo session=$XDG_SESSION_TYPE => session=
+Xvfb => Unrecognized option: -version
+openbox => Openbox 3.6.1
+xdotool => Error: Can't open display: (null)
+gnome-shell => GNOME Shell 50.1
+gnome-calculator => gnome-calculator 50.0
+gnome-text-editor => Text Editor 50.1 (50.1)
+/usr/bin/soffice => LibreOffice 26.2.6.3 620(Build:3)
+/opt/firefox/firefox => Mozilla Firefox 159.0
+/usr/bin/google-chrome => Google Chrome 156.0.8078.79
+/usr/bin/code --version --no-sandbox | head -1 => To use Visual Studio Code with the Windows Subsystem for Linux, please install Visual Studio Code in Windows and uninstall the Linux version in WSL. Y
+kcalc => qt.qpa.xcb: could not connect to display 
+gnome-control-center => Local options gnome-control-center 50.3

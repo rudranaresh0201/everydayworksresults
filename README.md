@@ -13,3 +13,4 @@ Results of the everyday-habit experiments, one folder per experiment (Windows an
 - `how-the-screen-changes-after-a-click/windows/` — Windows side (UIA events + 50 ms cached polls): findings, notes, per-action logs (Explorer/Settings/Notepad names hashed), code incl. the Windows dumper.
 - `windows-hidden-desktop/linux/` — Linux side (the brief's questions asked of Xvfb, nothing on Windows): findings F1–F16, notes, raw data, pictures, code.
 - `windows-hidden-desktop/windows/` — Windows side, the brief itself: findings F1–F16. **A hidden-desktop window can be photographed** with `PrintWindow(PW_RENDERFULLCONTENT)`; Windows Graphics Capture refuses. Locked screen not tested.
+- `linux-virtual-display/container-partial/` — a partial Docker run, stopped early, cross-check only. **Not the real Linux round,** which belongs in `linux-virtual-display/linux/`.
