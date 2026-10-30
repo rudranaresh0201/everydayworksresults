@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# A private stand-in for "the user's desktop": a real GNOME Shell, headless, on its
+# own D-Bus, HOME and runtime dir, so leak tests never touch the person's real session.
+#   ushell start   ushell run CMD...   ushell stop
+# --unsafe-mode: lets Introspect.GetWindows and Eval answer, which is how we watch for leaks.
+# --no-x11: Wayland only, so no second Xwayland can appear to confuse "which display".
+set -u
+cmd="$1"; shift
+D=/var/tmp/whd-ushell
+case "$cmd" in
+start)
+    "$0" stop 2>/dev/null
+    rm -rf "$D"; mkdir -p "$D/home" "$D/run"; chmod 700 "$D/run"
+    env -i PATH="$PATH" USER="$USER" LOGNAME="$USER" SHELL=/bin/bash LANG=en_US.UTF-8 \
+        HOME="$D/home" XDG_RUNTIME_DIR="$D/run" XDG_SESSION_TYPE=wayland WAYLAND_DISPLAY="${USHELL_WL:-u-wl}" \
+        XDG_CURRENT_DESKTOP=GNOME GSETTINGS_BACKEND=keyfile USHELL_WL="${USHELL_WL:-u-wl}" \
+        dbus-run-session -- bash -c '
+            env | grep -E "^(DBUS_SESSION_BUS_ADDRESS|HOME|XDG_RUNTIME_DIR|XDG_SESSION_TYPE|WAYLAND_DISPLAY|XDG_CURRENT_DESKTOP|PATH|LANG|USER|LOGNAME|SHELL|GSETTINGS_BACKEND)=" > "'"$D"'/env"
+            gsettings set org.gnome.desktop.interface toolkit-accessibility true
+            exec gnome-shell --headless --wayland --wayland-display="${USHELL_WL:-u-wl}" --no-x11 --virtual-monitor 1280x800 --unsafe-mode' >"$D/session.log" 2>&1 &
+    echo $! > "$D/session.pid"
+    for _ in $(seq 150); do [ -S "$D/run/${USHELL_WL:-u-wl}" ] && break; sleep 0.1; done
+    sleep 3
+    [ -S "$D/run/${USHELL_WL:-u-wl}" ] && echo "stand-in desktop up" || { echo "FAILED"; tail -20 "$D/session.log"; exit 1; }
+    ;;
+run)
+    exec env -i $(cat "$D/env") "$@"
+    ;;
+stop)
+    for p in $(pgrep -u "$USER"); do
+        grep -qz "^HOME=$D/home$" /proc/$p/environ 2>/dev/null && kill "$p" 2>/dev/null
+    done
+    [ -f "$D/session.pid" ] && kill "$(cat "$D/session.pid")" 2>/dev/null
+    sleep 1
+    ;;
+esac

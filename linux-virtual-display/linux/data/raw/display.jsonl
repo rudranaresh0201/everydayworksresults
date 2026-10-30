@@ -1,0 +1,22 @@
+{"test": "start", "i": 0, "cold": true, "ms": 38.93, "display": "2"}
+{"test": "start", "i": 1, "cold": false, "ms": 34.5, "display": "2"}
+{"test": "fresh display", "composite": true, "width": 1280, "height": 800, "depth": 24, "root_all_black": true, "wm_present": false, "wm_after_openbox": true}
+{"test": "start", "i": 2, "cold": false, "ms": 45.12, "display": "2"}
+{"test": "start", "i": 3, "cold": false, "ms": 35.78, "display": "2"}
+{"test": "start", "i": 4, "cold": false, "ms": 33.26, "display": "2"}
+{"test": "start", "i": 5, "cold": false, "ms": 36.16, "display": "2"}
+{"test": "start", "i": 6, "cold": false, "ms": 38.75, "display": "2"}
+{"test": "start", "i": 7, "cold": false, "ms": 34.78, "display": "2"}
+{"test": "start", "i": 8, "cold": false, "ms": 34.51, "display": "2"}
+{"test": "start", "i": 9, "cold": false, "ms": 34.62, "display": "2"}
+{"test": "start", "i": 10, "cold": false, "ms": 34.56, "display": "2"}
+{"test": "start", "i": 11, "cold": false, "ms": 34.7, "display": "2"}
+{"test": "start", "i": 12, "cold": false, "ms": 35.64, "display": "2"}
+{"test": "start", "i": 13, "cold": false, "ms": 38.01, "display": "2"}
+{"test": "start", "i": 14, "cold": false, "ms": 36.31, "display": "2"}
+{"test": "start", "i": 15, "cold": false, "ms": 35.55, "display": "2"}
+{"test": "start", "i": 16, "cold": false, "ms": 34.09, "display": "2"}
+{"test": "start", "i": 17, "cold": false, "ms": 41.82, "display": "2"}
+{"test": "start", "i": 18, "cold": false, "ms": 45.4, "display": "2"}
+{"test": "start", "i": 19, "cold": false, "ms": 36.88, "display": "2"}
+{"test": "start", "i": 20, "cold": false, "ms": 33.78, "display": "2"}

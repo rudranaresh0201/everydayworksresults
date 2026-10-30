@@ -1,0 +1,152 @@
+{"session": "LW", "app": "calculator", "way": "A", "i": 0, "on_xvfb": false, "leaked": ["Calculator"], "first_seen_ms": 247, "exit": null}
+{"session": "LW", "app": "calculator", "way": "A", "i": 1, "on_xvfb": false, "leaked": ["Calculator"], "first_seen_ms": 242, "exit": null}
+{"session": "LW", "app": "calculator", "way": "A", "i": 2, "on_xvfb": false, "leaked": ["Calculator"], "first_seen_ms": 233, "exit": null}
+{"session": "LW", "app": "calculator", "way": "B", "i": 0, "on_xvfb": false, "leaked": ["Calculator"], "first_seen_ms": 234, "exit": null}
+{"session": "LW", "app": "calculator", "way": "B", "i": 1, "on_xvfb": false, "leaked": ["Calculator"], "first_seen_ms": 236, "exit": null}
+{"session": "LW", "app": "calculator", "way": "B", "i": 2, "on_xvfb": false, "leaked": ["Calculator"], "first_seen_ms": 234, "exit": null}
+{"session": "LW", "app": "calculator", "way": "C", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 237, "exit": null}
+{"session": "LW", "app": "calculator", "way": "C", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 236, "exit": null}
+{"session": "LW", "app": "calculator", "way": "C", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 237, "exit": null}
+{"session": "LW", "app": "calculator", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 249, "exit": null}
+{"session": "LW", "app": "calculator", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 237, "exit": null}
+{"session": "LW", "app": "calculator", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 239, "exit": null}
+{"session": "LW", "app": "editor", "way": "A", "i": 0, "on_xvfb": false, "leaked": ["New Document (Draft) - Text Editor"], "first_seen_ms": 232, "exit": null}
+{"session": "LW", "app": "editor", "way": "A", "i": 1, "on_xvfb": false, "leaked": ["New Document (Draft) - Text Editor"], "first_seen_ms": 235, "exit": null}
+{"session": "LW", "app": "editor", "way": "A", "i": 2, "on_xvfb": false, "leaked": ["New Document (Draft) - Text Editor"], "first_seen_ms": 237, "exit": null}
+{"session": "LW", "app": "editor", "way": "B", "i": 0, "on_xvfb": false, "leaked": ["New Document (Draft) - Text Editor"], "first_seen_ms": 240, "exit": null}
+{"session": "LW", "app": "editor", "way": "B", "i": 1, "on_xvfb": false, "leaked": ["New Document (Draft) - Text Editor"], "first_seen_ms": 238, "exit": null}
+{"session": "LW", "app": "editor", "way": "B", "i": 2, "on_xvfb": false, "leaked": ["New Document (Draft) - Text Editor"], "first_seen_ms": 236, "exit": null}
+{"session": "LW", "app": "editor", "way": "C", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 236, "exit": null}
+{"session": "LW", "app": "editor", "way": "C", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 238, "exit": null}
+{"session": "LW", "app": "editor", "way": "C", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 237, "exit": null}
+{"session": "LW", "app": "editor", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 237, "exit": null}
+{"session": "LW", "app": "editor", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 236, "exit": null}
+{"session": "LW", "app": "editor", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 239, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "A", "i": 0, "on_xvfb": false, "leaked": ["Untitled 1 \u2014 LibreOffice Calc"], "first_seen_ms": 669, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "A", "i": 1, "on_xvfb": false, "leaked": ["Untitled 1 \u2014 LibreOffice Calc"], "first_seen_ms": 461, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "A", "i": 2, "on_xvfb": false, "leaked": ["Untitled 1 \u2014 LibreOffice Calc"], "first_seen_ms": 456, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "B", "i": 0, "on_xvfb": false, "leaked": ["Untitled 1 \u2014 LibreOffice Calc"], "first_seen_ms": 457, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "B", "i": 1, "on_xvfb": false, "leaked": ["Untitled 1 \u2014 LibreOffice Calc"], "first_seen_ms": 455, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "B", "i": 2, "on_xvfb": false, "leaked": ["Untitled 1 \u2014 LibreOffice Calc"], "first_seen_ms": 456, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "C", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 461, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "C", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 460, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "C", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 458, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 458, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 455, "exit": null}
+{"session": "LW", "app": "lo-calc", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 454, "exit": null}
+{"session": "LW", "app": "chrome", "way": "A", "i": 0, "on_xvfb": false, "leaked": ["Habit test form - Google Chrome"], "first_seen_ms": 676, "exit": null}
+{"session": "LW", "app": "chrome", "way": "A", "i": 1, "on_xvfb": false, "leaked": ["Habit test form - Google Chrome"], "first_seen_ms": 235, "exit": null}
+{"session": "LW", "app": "chrome", "way": "A", "i": 2, "on_xvfb": false, "leaked": ["Habit test form - Google Chrome"], "first_seen_ms": 238, "exit": null}
+{"session": "LW", "app": "chrome", "way": "B", "i": 0, "on_xvfb": false, "leaked": ["Habit test form - Google Chrome"], "first_seen_ms": 233, "exit": null}
+{"session": "LW", "app": "chrome", "way": "B", "i": 1, "on_xvfb": false, "leaked": ["Habit test form - Google Chrome"], "first_seen_ms": 233, "exit": null}
+{"session": "LW", "app": "chrome", "way": "B", "i": 2, "on_xvfb": false, "leaked": ["Habit test form - Google Chrome"], "first_seen_ms": 240, "exit": null}
+{"session": "LW", "app": "chrome", "way": "C", "i": 0, "on_xvfb": false, "leaked": ["Habit test form - Google Chrome"], "first_seen_ms": 237, "exit": null}
+{"session": "LW", "app": "chrome", "way": "C", "i": 1, "on_xvfb": false, "leaked": ["Habit test form - Google Chrome"], "first_seen_ms": 238, "exit": null}
+{"session": "LW", "app": "chrome", "way": "C", "i": 2, "on_xvfb": false, "leaked": ["Habit test form - Google Chrome"], "first_seen_ms": 238, "exit": null}
+{"session": "LW", "app": "chrome", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 235, "exit": null}
+{"session": "LW", "app": "chrome", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 463, "exit": null}
+{"session": "LW", "app": "chrome", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 240, "exit": null}
+{"session": "LW", "app": "vscode", "way": "A", "i": 0, "on_xvfb": false, "leaked": ["note.txt - Visual Studio Code"], "first_seen_ms": 454, "exit": null}
+{"session": "LW", "app": "vscode", "way": "A", "i": 1, "on_xvfb": false, "leaked": ["note.txt - Visual Studio Code"], "first_seen_ms": 455, "exit": null}
+{"session": "LW", "app": "vscode", "way": "A", "i": 2, "on_xvfb": false, "leaked": ["note.txt - Visual Studio Code"], "first_seen_ms": 458, "exit": null}
+{"session": "LW", "app": "vscode", "way": "B", "i": 0, "on_xvfb": false, "leaked": ["note.txt - Visual Studio Code"], "first_seen_ms": 459, "exit": null}
+{"session": "LW", "app": "vscode", "way": "B", "i": 1, "on_xvfb": false, "leaked": ["note.txt - Visual Studio Code"], "first_seen_ms": 453, "exit": null}
+{"session": "LW", "app": "vscode", "way": "B", "i": 2, "on_xvfb": false, "leaked": ["note.txt - Visual Studio Code"], "first_seen_ms": 460, "exit": null}
+{"session": "LW", "app": "vscode", "way": "C", "i": 0, "on_xvfb": false, "leaked": ["note.txt - Visual Studio Code"], "first_seen_ms": 456, "exit": null}
+{"session": "LW", "app": "vscode", "way": "C", "i": 1, "on_xvfb": false, "leaked": ["note.txt - Visual Studio Code"], "first_seen_ms": 454, "exit": null}
+{"session": "LW", "app": "vscode", "way": "C", "i": 2, "on_xvfb": false, "leaked": ["note.txt - Visual Studio Code"], "first_seen_ms": 460, "exit": null}
+{"session": "LW", "app": "vscode", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 459, "exit": null}
+{"session": "LW", "app": "vscode", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 455, "exit": null}
+{"session": "LW", "app": "vscode", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 461, "exit": null}
+{"session": "LW", "app": "qt", "way": "A", "i": 0, "on_xvfb": false, "leaked": ["Qt test"], "first_seen_ms": 239, "exit": null}
+{"session": "LW", "app": "qt", "way": "A", "i": 1, "on_xvfb": false, "leaked": ["Qt test"], "first_seen_ms": 238, "exit": null}
+{"session": "LW", "app": "qt", "way": "A", "i": 2, "on_xvfb": false, "leaked": ["Qt test"], "first_seen_ms": 238, "exit": null}
+{"session": "LW", "app": "qt", "way": "B", "i": 0, "on_xvfb": false, "leaked": ["Qt test"], "first_seen_ms": 238, "exit": null}
+{"session": "LW", "app": "qt", "way": "B", "i": 1, "on_xvfb": false, "leaked": ["Qt test"], "first_seen_ms": 241, "exit": null}
+{"session": "LW", "app": "qt", "way": "B", "i": 2, "on_xvfb": false, "leaked": ["Qt test"], "first_seen_ms": 239, "exit": null}
+{"session": "LW", "app": "qt", "way": "C", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 237, "exit": null}
+{"session": "LW", "app": "qt", "way": "C", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 236, "exit": null}
+{"session": "LW", "app": "qt", "way": "C", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 239, "exit": null}
+{"session": "LW", "app": "qt", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 235, "exit": null}
+{"session": "LW", "app": "qt", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 236, "exit": null}
+{"session": "LW", "app": "qt", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 237, "exit": null}
+{"session": "LW", "app": "firefox", "way": "A", "i": 0, "on_xvfb": false, "leaked": [], "first_seen_ms": 240, "exit": 1}
+{"session": "LW", "app": "firefox", "way": "B", "i": 0, "on_xvfb": false, "leaked": [], "first_seen_ms": 236, "exit": 1}
+{"session": "LW", "app": "firefox", "way": "C", "i": 0, "on_xvfb": false, "leaked": [], "first_seen_ms": 241, "exit": 1}
+{"session": "LW", "app": "firefox", "way": "Cx", "i": 0, "on_xvfb": false, "leaked": [], "first_seen_ms": 235, "exit": 1}
+{"session": "LX", "app": "calculator", "way": "A", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 419, "exit": null}
+{"session": "LX", "app": "calculator", "way": "A", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 217, "exit": null}
+{"session": "LX", "app": "calculator", "way": "A", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 212, "exit": null}
+{"session": "LX", "app": "calculator", "way": "B", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 217, "exit": null}
+{"session": "LX", "app": "calculator", "way": "B", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 214, "exit": null}
+{"session": "LX", "app": "calculator", "way": "B", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 217, "exit": null}
+{"session": "LX", "app": "calculator", "way": "C", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 215, "exit": null}
+{"session": "LX", "app": "calculator", "way": "C", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 213, "exit": null}
+{"session": "LX", "app": "calculator", "way": "C", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 210, "exit": null}
+{"session": "LX", "app": "calculator", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 211, "exit": null}
+{"session": "LX", "app": "calculator", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 217, "exit": null}
+{"session": "LX", "app": "calculator", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 427, "exit": null}
+{"session": "LX", "app": "editor", "way": "A", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 212, "exit": null}
+{"session": "LX", "app": "editor", "way": "A", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 214, "exit": null}
+{"session": "LX", "app": "editor", "way": "A", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 220, "exit": null}
+{"session": "LX", "app": "editor", "way": "B", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 211, "exit": null}
+{"session": "LX", "app": "editor", "way": "B", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 213, "exit": null}
+{"session": "LX", "app": "editor", "way": "B", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 212, "exit": null}
+{"session": "LX", "app": "editor", "way": "C", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 211, "exit": null}
+{"session": "LX", "app": "editor", "way": "C", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 213, "exit": null}
+{"session": "LX", "app": "editor", "way": "C", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 213, "exit": null}
+{"session": "LX", "app": "editor", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 210, "exit": null}
+{"session": "LX", "app": "editor", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 213, "exit": null}
+{"session": "LX", "app": "editor", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 211, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "A", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 627, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "A", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 425, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "A", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 432, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "B", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 428, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "B", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 421, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "B", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 421, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "C", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 420, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "C", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 425, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "C", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 421, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 425, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 424, "exit": null}
+{"session": "LX", "app": "lo-calc", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 425, "exit": null}
+{"session": "LX", "app": "chrome", "way": "A", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 424, "exit": null}
+{"session": "LX", "app": "chrome", "way": "A", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 217, "exit": null}
+{"session": "LX", "app": "chrome", "way": "A", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 215, "exit": null}
+{"session": "LX", "app": "chrome", "way": "B", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 215, "exit": null}
+{"session": "LX", "app": "chrome", "way": "B", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 216, "exit": null}
+{"session": "LX", "app": "chrome", "way": "B", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 221, "exit": null}
+{"session": "LX", "app": "chrome", "way": "C", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 213, "exit": null}
+{"session": "LX", "app": "chrome", "way": "C", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 214, "exit": null}
+{"session": "LX", "app": "chrome", "way": "C", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 214, "exit": null}
+{"session": "LX", "app": "chrome", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 214, "exit": null}
+{"session": "LX", "app": "chrome", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 212, "exit": null}
+{"session": "LX", "app": "chrome", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 216, "exit": null}
+{"session": "LX", "app": "vscode", "way": "A", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 426, "exit": null}
+{"session": "LX", "app": "vscode", "way": "A", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 425, "exit": null}
+{"session": "LX", "app": "vscode", "way": "A", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 427, "exit": null}
+{"session": "LX", "app": "vscode", "way": "B", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 425, "exit": null}
+{"session": "LX", "app": "vscode", "way": "B", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 425, "exit": null}
+{"session": "LX", "app": "vscode", "way": "B", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 422, "exit": null}
+{"session": "LX", "app": "vscode", "way": "C", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 417, "exit": null}
+{"session": "LX", "app": "vscode", "way": "C", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 422, "exit": null}
+{"session": "LX", "app": "vscode", "way": "C", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 417, "exit": null}
+{"session": "LX", "app": "vscode", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 418, "exit": null}
+{"session": "LX", "app": "vscode", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 418, "exit": null}
+{"session": "LX", "app": "vscode", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 425, "exit": null}
+{"session": "LX", "app": "qt", "way": "A", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 213, "exit": null}
+{"session": "LX", "app": "qt", "way": "A", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 212, "exit": null}
+{"session": "LX", "app": "qt", "way": "A", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 215, "exit": null}
+{"session": "LX", "app": "qt", "way": "B", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 214, "exit": null}
+{"session": "LX", "app": "qt", "way": "B", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 217, "exit": null}
+{"session": "LX", "app": "qt", "way": "B", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 213, "exit": null}
+{"session": "LX", "app": "qt", "way": "C", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 216, "exit": null}
+{"session": "LX", "app": "qt", "way": "C", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 213, "exit": null}
+{"session": "LX", "app": "qt", "way": "C", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 226, "exit": null}
+{"session": "LX", "app": "qt", "way": "Cx", "i": 0, "on_xvfb": true, "leaked": [], "first_seen_ms": 217, "exit": null}
+{"session": "LX", "app": "qt", "way": "Cx", "i": 1, "on_xvfb": true, "leaked": [], "first_seen_ms": 214, "exit": null}
+{"session": "LX", "app": "qt", "way": "Cx", "i": 2, "on_xvfb": true, "leaked": [], "first_seen_ms": 215, "exit": null}
+{"session": "LX", "app": "firefox", "way": "A", "i": 0, "on_xvfb": false, "leaked": [], "first_seen_ms": 219, "exit": 1}
+{"session": "LX", "app": "firefox", "way": "B", "i": 0, "on_xvfb": false, "leaked": [], "first_seen_ms": 216, "exit": 1}
+{"session": "LX", "app": "firefox", "way": "C", "i": 0, "on_xvfb": false, "leaked": [], "first_seen_ms": 216, "exit": 1}
+{"session": "LX", "app": "firefox", "way": "Cx", "i": 0, "on_xvfb": false, "leaked": [], "first_seen_ms": 214, "exit": 1}

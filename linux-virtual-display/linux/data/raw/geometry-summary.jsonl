@@ -1,0 +1,48 @@
+{"app": "lo-calc", "size": "1920x1080", "r": 0, "nodes": 2020, "showing": 239, "visible_named_controls": 89, "offscreen": 0}
+{"app": "lo-calc", "size": "1920x1080", "r": 1, "nodes": 2020, "showing": 239, "visible_named_controls": 89, "offscreen": 0}
+{"app": "lo-calc", "size": "1920x1080", "r": 2, "nodes": 2020, "showing": 239, "visible_named_controls": 89, "offscreen": 0, "gone_vs_1920": 0, "gone_names": []}
+{"app": "lo-calc", "size": "1280x800", "r": 0, "nodes": 2020, "showing": 232, "visible_named_controls": 82, "offscreen": 0}
+{"app": "lo-calc", "size": "1280x800", "r": 1, "nodes": 2020, "showing": 232, "visible_named_controls": 82, "offscreen": 0}
+{"app": "lo-calc", "size": "1280x800", "r": 2, "nodes": 2020, "showing": 232, "visible_named_controls": 82, "offscreen": 0, "gone_vs_1920": 7, "gone_names": ["Border Color", "Border Style", "Conditional", "Left-To-Right", "Right-To-Left", "Text direction from left to right", "Text direction from top to bottom"]}
+{"app": "lo-calc", "size": "1024x768", "r": 0, "nodes": 2020, "showing": 218, "visible_named_controls": 68, "offscreen": 0}
+{"app": "lo-calc", "size": "1024x768", "r": 1, "nodes": 2020, "showing": 218, "visible_named_controls": 68, "offscreen": 0}
+{"app": "lo-calc", "size": "1024x768", "r": 2, "nodes": 2020, "showing": 218, "visible_named_controls": 68, "offscreen": 0, "gone_vs_1920": 21, "gone_names": ["Add Decimal Place", "Border Color", "Border Style", "Borders (Shift to overwrite)", "Comment", "Conditional", "Date", "Decrease", "Delete Decimal Place", "Draw Functions", "Freeze Panes", "Headers and Footers", "Hyperlink", "Increase", "Left-To-Right", "Number", "Print Area", "Right-To-Left", "Split Window", "Text direction from left to right", "Text direction from top to bottom"]}
+{"app": "lo-calc", "size": "800x600", "r": 0, "nodes": 2020, "showing": 206, "visible_named_controls": 56, "offscreen": 0}
+{"app": "lo-calc", "size": "800x600", "r": 1, "nodes": 2020, "showing": 206, "visible_named_controls": 56, "offscreen": 0}
+{"app": "lo-calc", "size": "800x600", "r": 2, "nodes": 2020, "showing": 206, "visible_named_controls": 56, "offscreen": 0, "gone_vs_1920": 33, "gone_names": ["Add Decimal Place", "AutoFilter", "Border Color", "Border Style", "Borders (Shift to overwrite)", "Chart", "Comment", "Conditional", "Currency", "Date", "Decrease", "Delete Decimal Place", "Draw Functions", "Freeze Panes", "Headers and Footers", "Hyperlink", "Image", "Increase", "Left-To-Right", "Merge Cells", "Merge and Center Cells", "Number", "Percent", "Pivot Table", "Print Area", "Right-To-Left", "Sort Descending", "Split Window", "Symbol", "Text direction from left to right", "Text direction from top to bottom", "Unmerge Cells", "Wrap Text"]}
+{"app": "settings", "size": "1920x1080", "r": 0, "nodes": 245, "showing": 244, "visible_named_controls": 32, "offscreen": 5}
+{"app": "settings", "size": "1920x1080", "r": 1, "nodes": 245, "showing": 244, "visible_named_controls": 32, "offscreen": 5}
+{"app": "settings", "size": "1920x1080", "r": 2, "nodes": 245, "showing": 244, "visible_named_controls": 32, "offscreen": 5, "gone_vs_1920": 0, "gone_names": null}
+{"app": "settings", "size": "1280x800", "r": 0, "nodes": 256, "showing": 255, "visible_named_controls": 32, "offscreen": 4}
+{"app": "settings", "size": "1280x800", "r": 1, "nodes": 247, "showing": 246, "visible_named_controls": 32, "offscreen": 4}
+{"app": "settings", "size": "1280x800", "r": 2, "nodes": 247, "showing": 246, "visible_named_controls": 32, "offscreen": 9, "gone_vs_1920": 0, "gone_names": null}
+{"app": "settings", "size": "1024x768", "r": 0, "nodes": 276, "showing": 275, "visible_named_controls": 32, "offscreen": 10}
+{"app": "settings", "size": "1024x768", "r": 1, "nodes": 312, "showing": 311, "visible_named_controls": 32, "offscreen": 11}
+{"app": "settings", "size": "1024x768", "r": 2, "nodes": 312, "showing": 311, "visible_named_controls": 32, "offscreen": 6, "gone_vs_1920": 0, "gone_names": null}
+{"app": "settings", "size": "800x600", "r": 0, "nodes": 330, "showing": 329, "visible_named_controls": 32, "offscreen": 25}
+{"app": "settings", "size": "800x600", "r": 1, "nodes": 321, "showing": 320, "visible_named_controls": 32, "offscreen": 25}
+{"app": "settings", "size": "800x600", "r": 2, "nodes": 321, "showing": 320, "visible_named_controls": 32, "offscreen": 20, "gone_vs_1920": 0, "gone_names": null}
+{"app": "vscode", "size": "1920x1080", "r": 0, "nodes": 352, "showing": 340, "visible_named_controls": 71, "offscreen": 2}
+{"app": "vscode", "size": "1920x1080", "r": 1, "nodes": 243, "showing": 234, "visible_named_controls": 52, "offscreen": 1}
+{"app": "vscode", "size": "1920x1080", "r": 2, "nodes": 243, "showing": 234, "visible_named_controls": 52, "offscreen": 1, "gone_vs_1920": 0, "gone_names": []}
+{"app": "vscode", "size": "1280x800", "r": 0, "nodes": 243, "showing": 234, "visible_named_controls": 52, "offscreen": 1}
+{"app": "vscode", "size": "1280x800", "r": 1, "nodes": 243, "showing": 234, "visible_named_controls": 52, "offscreen": 1}
+{"app": "vscode", "size": "1280x800", "r": 2, "nodes": 243, "showing": 234, "visible_named_controls": 52, "offscreen": 1, "gone_vs_1920": 0, "gone_names": []}
+{"app": "vscode", "size": "1024x768", "r": 0, "nodes": 241, "showing": 232, "visible_named_controls": 50, "offscreen": 1}
+{"app": "vscode", "size": "1024x768", "r": 1, "nodes": 241, "showing": 232, "visible_named_controls": 50, "offscreen": 1}
+{"app": "vscode", "size": "1024x768", "r": 2, "nodes": 241, "showing": 232, "visible_named_controls": 50, "offscreen": 1, "gone_vs_1920": 2, "gone_names": ["Go", "Run"]}
+{"app": "vscode", "size": "800x600", "r": 0, "nodes": 237, "showing": 228, "visible_named_controls": 46, "offscreen": 1}
+{"app": "vscode", "size": "800x600", "r": 1, "nodes": 237, "showing": 228, "visible_named_controls": 46, "offscreen": 1}
+{"app": "vscode", "size": "800x600", "r": 2, "nodes": 237, "showing": 228, "visible_named_controls": 46, "offscreen": 1, "gone_vs_1920": 6, "gone_names": ["Edit", "File", "Go", "Run", "Selection", "View"]}
+{"app": "chrome", "size": "1920x1080", "r": 0, "nodes": 244, "showing": 58, "visible_named_controls": 19, "offscreen": 0}
+{"app": "chrome", "size": "1920x1080", "r": 1, "nodes": 280, "showing": 90, "visible_named_controls": 21, "offscreen": 0}
+{"app": "chrome", "size": "1920x1080", "r": 2, "nodes": 280, "showing": 90, "visible_named_controls": 21, "offscreen": 0, "gone_vs_1920": 0, "gone_names": []}
+{"app": "chrome", "size": "1280x800", "r": 0, "nodes": 280, "showing": 90, "visible_named_controls": 21, "offscreen": 0}
+{"app": "chrome", "size": "1280x800", "r": 1, "nodes": 278, "showing": 90, "visible_named_controls": 21, "offscreen": 0}
+{"app": "chrome", "size": "1280x800", "r": 2, "nodes": 278, "showing": 90, "visible_named_controls": 21, "offscreen": 0, "gone_vs_1920": 1, "gone_names": ["Habit test form - Memory usage - 23.3 MB"]}
+{"app": "chrome", "size": "1024x768", "r": 0, "nodes": 278, "showing": 90, "visible_named_controls": 21, "offscreen": 0}
+{"app": "chrome", "size": "1024x768", "r": 1, "nodes": 278, "showing": 90, "visible_named_controls": 21, "offscreen": 0}
+{"app": "chrome", "size": "1024x768", "r": 2, "nodes": 278, "showing": 90, "visible_named_controls": 21, "offscreen": 0, "gone_vs_1920": 1, "gone_names": ["Habit test form - Memory usage - 23.3 MB"]}
+{"app": "chrome", "size": "800x600", "r": 0, "nodes": 278, "showing": 90, "visible_named_controls": 21, "offscreen": 0}
+{"app": "chrome", "size": "800x600", "r": 1, "nodes": 278, "showing": 90, "visible_named_controls": 21, "offscreen": 0}
+{"app": "chrome", "size": "800x600", "r": 2, "nodes": 278, "showing": 90, "visible_named_controls": 21, "offscreen": 0, "gone_vs_1920": 1, "gone_names": ["Habit test form - Memory usage - 23.3 MB"]}

@@ -1,0 +1,4 @@
+{"wm": true, "app": "calculator", "op": "type 12+3=", "ok": 10, "n": 10, "pointer": "off the window"}
+{"wm": true, "op": "xdotool getactivewindow", "rc": 0, "err": ""}
+{"wm": false, "app": "calculator", "op": "type 12+3=", "ok": 10, "n": 10, "pointer": "off the window"}
+{"wm": false, "op": "xdotool getactivewindow", "rc": 1, "err": "Your windowmanager claims not to support _NET_ACTIVE_WINDOW, so the attempt to query the active window aborted.\nxdo_get_"}

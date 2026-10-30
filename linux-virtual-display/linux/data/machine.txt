@@ -1,0 +1,15 @@
+2026-10-30T21:05:13+05:30
+Ubuntu 26.04.1 LTS
+7.0.0-38-generic
+Model name:                              Intel(R) Core(TM) Ultra 5 125H
+Mem:           6.8Gi       3.0Gi       1.5Gi       684Mi       2.8Gi       3.8Gi
+AC online: 1
+balanced
+Openbox 3.6.1
+xdotool version 3.20160805.1
+GNOME Shell 50.1
+LibreOffice 26.8.1.1 bf6ef2662401c7d6dce671ab4deb26ee0af3a7c1
+Google Chrome 156.0.8078.47 
+1.143.1
+PySide6 6.12.0
+firefox  154.0-1  8763  latest/stable/…  mozilla**  -

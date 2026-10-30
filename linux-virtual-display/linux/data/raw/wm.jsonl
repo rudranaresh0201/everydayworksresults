@@ -1,0 +1,16 @@
+{"wm": true, "app": "editor", "op": "maximise", "start": [700, 520], "after": [1920, 1080], "took_effect": 10, "n": 10}
+{"wm": true, "app": "editor", "op": "fullscreen", "after": [1920, 1080]}
+{"wm": true, "app": "lo-calc", "op": "maximise", "start": [1920, 1059], "after": [1920, 1059], "took_effect": 10, "n": 10}
+{"wm": true, "app": "lo-calc", "op": "fullscreen", "after": [1920, 1080]}
+{"wm": true, "app": "chrome", "op": "maximise", "start": [945, 1060], "after": [1920, 1080], "took_effect": 10, "n": 10}
+{"wm": true, "app": "chrome", "op": "fullscreen", "after": [1920, 1080]}
+{"wm": true, "app": "editor", "op": "dialog", "trials": [{"others": [], "above_parent": []}, {"others": [], "above_parent": []}, {"others": [], "above_parent": []}, {"others": [], "above_parent": []}, {"others": [], "above_parent": []}]}
+{"wm": true, "app": "lo-calc", "op": "dialog", "trials": [{"others": ["Save"], "above_parent": ["Save"]}, {"others": ["Save"], "above_parent": ["Save"]}, {"others": ["Save"], "above_parent": ["Save"]}, {"others": ["Save"], "above_parent": ["Save"]}, {"others": ["Save"], "above_parent": ["Save"]}]}
+{"wm": false, "app": "editor", "op": "maximise", "start": [700, 520], "after": [700, 520], "took_effect": 0, "n": 10}
+{"wm": false, "app": "editor", "op": "fullscreen", "after": [700, 520]}
+{"wm": false, "app": "lo-calc", "op": "maximise", "start": [1805, 980], "after": [1805, 980], "took_effect": 0, "n": 10}
+{"wm": false, "app": "lo-calc", "op": "fullscreen", "after": [1805, 980]}
+{"wm": false, "app": "chrome", "op": "maximise", "start": [1919, 1079], "after": [1919, 1079], "took_effect": 10, "n": 10}
+{"wm": false, "app": "chrome", "op": "fullscreen", "after": [1919, 1079]}
+{"wm": false, "app": "editor", "op": "dialog", "trials": [{"others": [], "above_parent": []}, {"others": [], "above_parent": []}, {"others": [], "above_parent": []}, {"others": [], "above_parent": []}, {"others": [], "above_parent": []}]}
+{"wm": false, "app": "lo-calc", "op": "dialog", "trials": [{"others": ["Save"], "above_parent": ["Save"]}, {"others": ["Save"], "above_parent": ["Save"]}, {"others": ["Save"], "above_parent": ["Save"]}, {"others": ["Save"], "above_parent": ["Save"]}, {"others": ["Save"], "above_parent": ["Save"]}]}

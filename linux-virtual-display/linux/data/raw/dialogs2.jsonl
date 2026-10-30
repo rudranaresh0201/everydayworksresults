@@ -1,0 +1,30 @@
+{"policy": "spec policy", "app": "editor", "i": 0, "dialog_on_run_display": [], "dialog_on_user_desktop": ["Save a File"], "seen_ms": 376, "app_tree_nodes_after": 87}
+{"policy": "spec policy", "app": "editor", "i": 1, "dialog_on_run_display": [], "dialog_on_user_desktop": ["Save a File"], "seen_ms": 138, "app_tree_nodes_after": 87}
+{"policy": "spec policy", "app": "editor", "i": 2, "dialog_on_run_display": [], "dialog_on_user_desktop": ["Save a File"], "seen_ms": 135, "app_tree_nodes_after": 87}
+{"policy": "spec policy", "app": "chrome", "i": 0, "dialog_on_run_display": [], "dialog_on_user_desktop": ["All Files"], "seen_ms": 19, "app_tree_nodes_after": 244}
+{"policy": "spec policy", "app": "chrome", "i": 1, "dialog_on_run_display": [], "dialog_on_user_desktop": ["All Files"], "seen_ms": 17, "app_tree_nodes_after": 234}
+{"policy": "spec policy", "app": "chrome", "i": 2, "dialog_on_run_display": [], "dialog_on_user_desktop": ["All Files"], "seen_ms": 18, "app_tree_nodes_after": 234}
+{"policy": "spec policy", "app": "vscode", "i": 0, "dialog_on_run_display": [], "dialog_on_user_desktop": ["Save As"], "seen_ms": 18, "app_tree_nodes_after": 343}
+{"policy": "spec policy", "app": "vscode", "i": 1, "dialog_on_run_display": [], "dialog_on_user_desktop": ["Save As"], "seen_ms": 19, "app_tree_nodes_after": 234}
+{"policy": "spec policy", "app": "vscode", "i": 2, "dialog_on_run_display": [], "dialog_on_user_desktop": ["Save As"], "seen_ms": 17, "app_tree_nodes_after": 234}
+{"policy": "no portal grant", "app": "editor", "i": 0, "dialog_on_run_display": ["Save a File"], "dialog_on_user_desktop": [], "seen_ms": 134, "app_tree_nodes_after": 347}
+{"policy": "no portal grant", "app": "editor", "i": 1, "dialog_on_run_display": ["Save a File"], "dialog_on_user_desktop": [], "seen_ms": 135, "app_tree_nodes_after": 347}
+{"policy": "no portal grant", "app": "editor", "i": 2, "dialog_on_run_display": ["Save a File"], "dialog_on_user_desktop": [], "seen_ms": 138, "app_tree_nodes_after": 347}
+{"policy": "no portal grant", "app": "chrome", "i": 0, "dialog_on_run_display": ["Save File"], "dialog_on_user_desktop": [], "seen_ms": 138, "app_tree_nodes_after": 234}
+{"policy": "no portal grant", "app": "chrome", "i": 1, "dialog_on_run_display": ["Save File"], "dialog_on_user_desktop": [], "seen_ms": 130, "app_tree_nodes_after": 244}
+{"policy": "no portal grant", "app": "chrome", "i": 2, "dialog_on_run_display": ["Save File"], "dialog_on_user_desktop": [], "seen_ms": 145, "app_tree_nodes_after": 244}
+{"policy": "no portal grant", "app": "vscode", "i": 0, "dialog_on_run_display": ["Save As"], "dialog_on_user_desktop": [], "seen_ms": 250, "app_tree_nodes_after": 234}
+{"policy": "no portal grant", "app": "vscode", "i": 1, "dialog_on_run_display": ["Save As"], "dialog_on_user_desktop": [], "seen_ms": 250, "app_tree_nodes_after": 234}
+{"policy": "no portal grant", "app": "vscode", "i": 2, "dialog_on_run_display": ["Save As"], "dialog_on_user_desktop": [], "seen_ms": 254, "app_tree_nodes_after": 234}
+{"test": "qt tree, Wayland stand-in", "variant": "as run", "i": 0, "nodes": 1}
+{"test": "qt tree, Wayland stand-in", "variant": "as run", "i": 1, "nodes": 1}
+{"test": "qt tree, Wayland stand-in", "variant": "as run", "i": 2, "nodes": 1}
+{"test": "qt tree, Wayland stand-in", "variant": "no XDG_CURRENT_DESKTOP", "i": 0, "nodes": 5}
+{"test": "qt tree, Wayland stand-in", "variant": "no XDG_CURRENT_DESKTOP", "i": 1, "nodes": 5}
+{"test": "qt tree, Wayland stand-in", "variant": "no XDG_CURRENT_DESKTOP", "i": 2, "nodes": 5}
+{"test": "qt tree, Wayland stand-in", "variant": "no GSETTINGS_BACKEND", "i": 0, "nodes": 1}
+{"test": "qt tree, Wayland stand-in", "variant": "no GSETTINGS_BACKEND", "i": 1, "nodes": 1}
+{"test": "qt tree, Wayland stand-in", "variant": "no GSETTINGS_BACKEND", "i": 2, "nodes": 1}
+{"test": "qt tree, X11 stand-in", "variant": "as run", "i": 0, "nodes": 0}
+{"test": "qt tree, X11 stand-in", "variant": "as run", "i": 1, "nodes": 5}
+{"test": "qt tree, X11 stand-in", "variant": "as run", "i": 2, "nodes": 5}
