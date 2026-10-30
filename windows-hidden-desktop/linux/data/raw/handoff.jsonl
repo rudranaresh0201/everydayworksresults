@@ -1,0 +1,54 @@
+{"app": "editor", "way": "C", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["New Document (Draft) - Text Editor"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "editor", "way": "C", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["New Document (Draft) - Text Editor"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "editor", "way": "C", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["New Document (Draft) - Text Editor"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "editor", "way": "D", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["New Document (Draft) - Text Editor"], "on_xvfb": true, "launcher_exit": null}
+{"app": "editor", "way": "D", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["New Document (Draft) - Text Editor"], "on_xvfb": true, "launcher_exit": null}
+{"app": "editor", "way": "D", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["New Document (Draft) - Text Editor"], "on_xvfb": true, "launcher_exit": null}
+{"app": "editor", "way": "E", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["New Document (Draft) - Text Editor"], "on_xvfb": true, "launcher_exit": null}
+{"app": "editor", "way": "E", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["New Document (Draft) - Text Editor"], "on_xvfb": true, "launcher_exit": null}
+{"app": "editor", "way": "E", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["New Document (Draft) - Text Editor"], "on_xvfb": true, "launcher_exit": null}
+{"app": "calculator", "way": "C", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Calculator"], "on_xvfb": true, "launcher_exit": null}
+{"app": "calculator", "way": "C", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Calculator"], "on_xvfb": true, "launcher_exit": null}
+{"app": "calculator", "way": "C", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Calculator"], "on_xvfb": true, "launcher_exit": null}
+{"app": "calculator", "way": "D", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Calculator"], "on_xvfb": true, "launcher_exit": null}
+{"app": "calculator", "way": "D", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Calculator"], "on_xvfb": true, "launcher_exit": null}
+{"app": "calculator", "way": "D", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Calculator"], "on_xvfb": true, "launcher_exit": null}
+{"app": "calculator", "way": "E", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Calculator"], "on_xvfb": true, "launcher_exit": null}
+{"app": "calculator", "way": "E", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Calculator"], "on_xvfb": true, "launcher_exit": null}
+{"app": "calculator", "way": "E", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Calculator"], "on_xvfb": true, "launcher_exit": null}
+{"app": "nautilus", "way": "C", "i": 0, "u_windows_before": 1, "u_windows_after": 2, "u_window_titles": ["Home", "Home"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "nautilus", "way": "C", "i": 1, "u_windows_before": 1, "u_windows_after": 2, "u_window_titles": ["Home", "Home"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "nautilus", "way": "C", "i": 2, "u_windows_before": 1, "u_windows_after": 2, "u_window_titles": ["Home", "Home"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "nautilus", "way": "D", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Home"], "on_xvfb": true, "launcher_exit": null}
+{"app": "nautilus", "way": "D", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Home"], "on_xvfb": true, "launcher_exit": null}
+{"app": "nautilus", "way": "D", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Home"], "on_xvfb": true, "launcher_exit": null}
+{"app": "nautilus", "way": "E", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Home"], "on_xvfb": true, "launcher_exit": null}
+{"app": "nautilus", "way": "E", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Home"], "on_xvfb": true, "launcher_exit": null}
+{"app": "nautilus", "way": "E", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Home"], "on_xvfb": true, "launcher_exit": null}
+{"app": "lo-calc", "way": "C", "i": 0, "u_windows_before": 1, "u_windows_after": 2, "u_window_titles": ["Untitled 1 \u2014 LibreOffice Calc", "Untitled 2 \u2014 LibreOffice Calc"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "lo-calc", "way": "C", "i": 1, "u_windows_before": 1, "u_windows_after": 2, "u_window_titles": ["Untitled 1 \u2014 LibreOffice Calc", "Untitled 2 \u2014 LibreOffice Calc"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "lo-calc", "way": "C", "i": 2, "u_windows_before": 1, "u_windows_after": 2, "u_window_titles": ["Untitled 1 \u2014 LibreOffice Calc", "Untitled 2 \u2014 LibreOffice Calc"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "lo-calc", "way": "D", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Untitled 1 \u2014 LibreOffice Calc"], "on_xvfb": true, "launcher_exit": null}
+{"app": "lo-calc", "way": "D", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Untitled 1 \u2014 LibreOffice Calc"], "on_xvfb": true, "launcher_exit": null}
+{"app": "lo-calc", "way": "D", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Untitled 1 \u2014 LibreOffice Calc"], "on_xvfb": true, "launcher_exit": null}
+{"app": "lo-calc", "way": "E", "i": 0, "u_windows_before": 1, "u_windows_after": 2, "u_window_titles": ["Untitled 1 \u2014 LibreOffice Calc", "Untitled 2 \u2014 LibreOffice Calc"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "lo-calc", "way": "E", "i": 1, "u_windows_before": 1, "u_windows_after": 2, "u_window_titles": ["Untitled 1 \u2014 LibreOffice Calc", "Untitled 2 \u2014 LibreOffice Calc"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "lo-calc", "way": "E", "i": 2, "u_windows_before": 1, "u_windows_after": 2, "u_window_titles": ["Untitled 1 \u2014 LibreOffice Calc", "Untitled 2 \u2014 LibreOffice Calc"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "chrome", "way": "C", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Habit test form - Google Chrome"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "chrome", "way": "C", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Habit test form - Google Chrome"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "chrome", "way": "C", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Habit test form - Google Chrome"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "chrome", "way": "D", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Habit test form - Google Chrome"], "on_xvfb": true, "launcher_exit": null}
+{"app": "chrome", "way": "D", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Habit test form - Google Chrome"], "on_xvfb": true, "launcher_exit": null}
+{"app": "chrome", "way": "D", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Habit test form - Google Chrome"], "on_xvfb": true, "launcher_exit": null}
+{"app": "chrome", "way": "E", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Habit test form - Google Chrome"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "chrome", "way": "E", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Habit test form - Google Chrome"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "chrome", "way": "E", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["Habit test form - Google Chrome"], "on_xvfb": false, "launcher_exit": 0}
+{"app": "vscode", "way": "C", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["note.txt - Visual Studio Code"], "on_xvfb": false, "launcher_exit": -5}
+{"app": "vscode", "way": "C", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["note.txt - Visual Studio Code"], "on_xvfb": false, "launcher_exit": -5}
+{"app": "vscode", "way": "C", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["note.txt - Visual Studio Code"], "on_xvfb": false, "launcher_exit": -5}
+{"app": "vscode", "way": "D", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["note.txt - Visual Studio Code"], "on_xvfb": true, "launcher_exit": null}
+{"app": "vscode", "way": "D", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["note.txt - Visual Studio Code"], "on_xvfb": true, "launcher_exit": null}
+{"app": "vscode", "way": "D", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["note.txt - Visual Studio Code"], "on_xvfb": true, "launcher_exit": null}
+{"app": "vscode", "way": "E", "i": 0, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["note.txt - Visual Studio Code"], "on_xvfb": true, "launcher_exit": null}
+{"app": "vscode", "way": "E", "i": 1, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["note.txt - Visual Studio Code"], "on_xvfb": true, "launcher_exit": null}
+{"app": "vscode", "way": "E", "i": 2, "u_windows_before": 1, "u_windows_after": 1, "u_window_titles": ["note.txt - Visual Studio Code"], "on_xvfb": true, "launcher_exit": null}

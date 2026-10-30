@@ -11,3 +11,4 @@ Results of the everyday-habit experiments, one folder per experiment (Windows an
 - `browsers-and-electron-apps/windows/` — Windows side: findings F1–F8 (Chrome, Edge, VS Code; Firefox not installed), notes, cold/switch/persist data, code.
 - `photographing-one-window/windows/` — Windows side (Windows.Graphics.Capture vs PrintWindow vs screen copy): findings F1–F9, notes, pictures (redacted), σ corpus, streams, code.
 - `how-the-screen-changes-after-a-click/windows/` — Windows side (UIA events + 50 ms cached polls): findings, notes, per-action logs (Explorer/Settings/Notepad names hashed), code incl. the Windows dumper.
+- `windows-hidden-desktop/linux/` — Linux side (the brief's questions asked of Xvfb, nothing on Windows): findings F1–F16, notes, raw data, pictures, code.

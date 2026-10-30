@@ -1,0 +1,62 @@
+{"test": "mechanism", "form": "xdotool type", "target_focused": true, "received": {"xtest": 10, "sendevent": 0}}
+{"test": "mechanism", "form": "xdotool type --window", "target_focused": true, "received": {"xtest": 10, "sendevent": 0}}
+{"test": "mechanism", "form": "raw XTEST", "target_focused": true, "received": {"xtest": 10, "sendevent": 0}}
+{"test": "mechanism", "form": "raw SendEvent", "target_focused": true, "received": {"xtest": 0, "sendevent": 10}}
+{"test": "mechanism", "form": "xdotool type", "target_focused": false, "received": {"xtest": 0, "sendevent": 0}}
+{"test": "mechanism", "form": "xdotool type --window", "target_focused": false, "received": {"xtest": 0, "sendevent": 10}}
+{"test": "mechanism", "form": "raw XTEST", "target_focused": false, "received": {"xtest": 0, "sendevent": 0}}
+{"test": "mechanism", "form": "raw SendEvent", "target_focused": false, "received": {"xtest": 0, "sendevent": 10}}
+{"test": "raw api, target focused", "app": "editor", "api": "xtest", "delivered": 10, "frame_changed": 10, "n": 10}
+{"test": "raw api, target focused", "app": "editor", "api": "send", "delivered": 0, "frame_changed": 3, "n": 10}
+{"test": "raw api, another window focused", "app": "editor", "api": "send", "delivered": 0, "frame_changed": 0, "n": 10}
+{"test": "raw api, target focused", "app": "calculator", "api": "xtest", "delivered": 10, "frame_changed": 10, "n": 10}
+{"test": "raw api, target focused", "app": "calculator", "api": "send", "delivered": 0, "frame_changed": 9, "n": 10}
+{"test": "raw api, another window focused", "app": "calculator", "api": "send", "delivered": 0, "frame_changed": 0, "n": 10}
+{"test": "raw api, target focused", "app": "lo-calc", "api": "xtest", "delivered": 10, "frame_changed": 10, "n": 10}
+{"test": "raw api, target focused", "app": "lo-calc", "api": "send", "delivered": 10, "frame_changed": 10, "n": 10}
+{"test": "raw api, another window focused", "app": "lo-calc", "api": "send", "delivered": 10, "frame_changed": 10, "n": 10}
+{"test": "raw api, target focused", "app": "chrome", "api": "xtest", "delivered": 10, "frame_changed": 10, "n": 10}
+{"test": "raw api, target focused", "app": "chrome", "api": "send", "delivered": 10, "frame_changed": 10, "n": 10}
+{"test": "raw api, another window focused", "app": "chrome", "api": "send", "delivered": 0, "frame_changed": 0, "n": 10}
+{"test": "raw api, target focused", "app": "vscode", "api": "xtest", "delivered": 10, "frame_changed": 10, "n": 10}
+{"test": "raw api, target focused", "app": "vscode", "api": "send", "delivered": 10, "frame_changed": 10, "n": 10}
+{"test": "raw api, another window focused", "app": "vscode", "api": "send", "delivered": 0, "frame_changed": 0, "n": 10}
+{"test": "raw api, target focused", "app": "nautilus", "api": "xtest", "delivered": 10, "frame_changed": 10, "n": 10}
+{"test": "raw api, target focused", "app": "nautilus", "api": "send", "delivered": 0, "frame_changed": 0, "n": 10}
+{"test": "raw api, another window focused", "app": "nautilus", "api": "send", "delivered": 0, "frame_changed": 0, "n": 10}
+{"test": "raw api, target focused", "app": "xterm", "api": "xtest", "delivered": 10, "frame_changed": 10, "n": 10}
+{"test": "raw api, target focused", "app": "xterm", "api": "send", "delivered": 0, "frame_changed": 0, "n": 10}
+{"test": "raw api, another window focused", "app": "xterm", "api": "send", "delivered": 0, "frame_changed": 0, "n": 10}
+{"test": "covered chrome variant", "variant": "earlier experiment's form (--app, no --force-renderer-accessibility)", "cover": "xterm", "r": 0, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 2}
+{"test": "covered chrome variant", "variant": "earlier experiment's form (--app, no --force-renderer-accessibility)", "cover": "xterm", "r": 1, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 2}
+{"test": "covered chrome variant", "variant": "earlier experiment's form (--app, no --force-renderer-accessibility)", "cover": "xterm", "r": 2, "first_flat_ms": 14, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 2}
+{"test": "covered chrome variant", "variant": "earlier experiment's form (--app, no --force-renderer-accessibility)", "cover": "chrome", "r": 0, "first_flat_ms": 13, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 2}
+{"test": "covered chrome variant", "variant": "earlier experiment's form (--app, no --force-renderer-accessibility)", "cover": "chrome", "r": 1, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 2}
+{"test": "covered chrome variant", "variant": "earlier experiment's form (--app, no --force-renderer-accessibility)", "cover": "chrome", "r": 2, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 2}
+{"test": "covered chrome variant", "variant": "--app + --force-renderer-accessibility", "cover": "xterm", "r": 0, "first_flat_ms": 16, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 183}
+{"test": "covered chrome variant", "variant": "--app + --force-renderer-accessibility", "cover": "xterm", "r": 1, "first_flat_ms": 13, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 183}
+{"test": "covered chrome variant", "variant": "--app + --force-renderer-accessibility", "cover": "xterm", "r": 2, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 183}
+{"test": "covered chrome variant", "variant": "--app + --force-renderer-accessibility", "cover": "chrome", "r": 0, "first_flat_ms": 14, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 183}
+{"test": "covered chrome variant", "variant": "--app + --force-renderer-accessibility", "cover": "chrome", "r": 1, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 183}
+{"test": "covered chrome variant", "variant": "--app + --force-renderer-accessibility", "cover": "chrome", "r": 2, "first_flat_ms": 17, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 183}
+{"test": "covered chrome variant", "variant": "normal window, no --force-renderer-accessibility", "cover": "xterm", "r": 0, "first_flat_ms": 18, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 4}
+{"test": "covered chrome variant", "variant": "normal window, no --force-renderer-accessibility", "cover": "xterm", "r": 1, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 4}
+{"test": "covered chrome variant", "variant": "normal window, no --force-renderer-accessibility", "cover": "xterm", "r": 2, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 4}
+{"test": "covered chrome variant", "variant": "normal window, no --force-renderer-accessibility", "cover": "chrome", "r": 0, "first_flat_ms": 14, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 4}
+{"test": "covered chrome variant", "variant": "normal window, no --force-renderer-accessibility", "cover": "chrome", "r": 1, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 4}
+{"test": "covered chrome variant", "variant": "normal window, no --force-renderer-accessibility", "cover": "chrome", "r": 2, "first_flat_ms": 13, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 4}
+{"test": "covered chrome variant", "variant": "normal window + --force-renderer-accessibility", "cover": "xterm", "r": 0, "first_flat_ms": 14, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 267}
+{"test": "covered chrome variant", "variant": "normal window + --force-renderer-accessibility", "cover": "xterm", "r": 1, "first_flat_ms": 14, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 267}
+{"test": "covered chrome variant", "variant": "normal window + --force-renderer-accessibility", "cover": "xterm", "r": 2, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 267}
+{"test": "covered chrome variant", "variant": "normal window + --force-renderer-accessibility", "cover": "chrome", "r": 0, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 267}
+{"test": "covered chrome variant", "variant": "normal window + --force-renderer-accessibility", "cover": "chrome", "r": 1, "first_flat_ms": 15, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 267}
+{"test": "covered chrome variant", "variant": "normal window + --force-renderer-accessibility", "cover": "chrome", "r": 2, "first_flat_ms": 16, "flat_frames": 15, "of": 15, "tree_nodes_while_covered": 267}
+{"test": "user bus, bare display", "app": "chrome", "on_xvfb": true, "nodes": 244, "ms": {"n": 10, "median": 38.0, "p10": 32.7, "p90": 50.0, "min": 31.4, "max": 54.1}, "press": {"ok": true, "role": "button", "name": "New Tab", "actions": ["press", "showContextMenu"]}, "registry": ["gnome-shell", "xdg-desktop-portal-gtk", "ibus-extension-gtk3", "Google Chrome"]}
+{"test": "user bus, bare display", "app": "vscode", "on_xvfb": true, "nodes": 351, "ms": {"n": 10, "median": 54.0, "p10": 41.2, "p90": 58.1, "min": 40.1, "max": 58.4}, "press": {"ok": true, "role": "menu item", "name": "File", "actions": ["select", "showContextMenu"]}, "registry": ["gnome-shell", "xdg-desktop-portal-gtk", "ibus-extension-gtk3", "code"]}
+{"test": "user bus, bare display", "app": "lo-calc", "on_xvfb": true, "nodes": 2020, "ms": {"n": 10, "median": 346.2, "p10": 340.8, "p90": 365.1, "min": 336.2, "max": 370.8}, "press": {"ok": true, "role": "menu", "name": "File", "actions": ["click"]}, "registry": ["gnome-shell", "xdg-desktop-portal-gtk", "ibus-extension-gtk3", "soffice"]}
+{"test": "two copies, one registry", "copies": 2, "pids": [219974, 220149], "xvfb_pid": 220149, "u_windows": ["Habit test form - Google Chrome"], "same_visible_name": true}
+{"test": "notification through the spec's proxy", "rc": [1, 1, 1], "out": ["0", "0", "0"], "err": ["Failed to show notification: Could not connect: Permission denied", "Failed to show notification: Could not connect: Permission denied", "Failed to show notification: Could not connect: Permission denied"]}
+{"test": "notification direct on the user bus (control)", "rc": [0, 0, 0], "out": ["1", "2", "3"]}
+{"test": "chrome through the proxy, bare display", "i": 0, "on_xvfb": true, "read_from_user_bus": {"nodes": 280, "editable": 2, "actionable": 280, "ms": 46.7}}
+{"test": "chrome through the proxy, bare display", "i": 1, "on_xvfb": true, "read_from_user_bus": {"nodes": 280, "editable": 2, "actionable": 280, "ms": 40.8}}
+{"test": "chrome through the proxy, bare display", "i": 2, "on_xvfb": true, "read_from_user_bus": {"nodes": 278, "editable": 2, "actionable": 278, "ms": 46.3}}

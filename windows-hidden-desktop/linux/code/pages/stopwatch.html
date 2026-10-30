@@ -1,0 +1,3 @@
+<!doctype html><title>Stopwatch</title>
+<body style="font:bold 120px monospace;margin:40px"><div id=t>0.00</div>
+<script>const s=performance.now();setInterval(()=>{t.textContent=((performance.now()-s)/1000).toFixed(2)},10)</script>

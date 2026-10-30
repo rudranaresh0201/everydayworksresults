@@ -1,0 +1,51 @@
+{"test": "mechanism", "form": "xtest", "received": {"xtest": 10, "sendevent": 0}}
+{"test": "mechanism", "form": "sendevent", "received": {"xtest": 10, "sendevent": 0}}
+{"test": "input while another window has focus", "app": "editor", "mode": "sendevent", "delivered": 0, "n": 10}
+{"test": "input while another window has focus", "app": "editor", "mode": "xtest", "delivered": 0, "n": 10}
+{"test": "input while another window has focus", "app": "chrome", "mode": "sendevent", "delivered": 0, "n": 10}
+{"test": "input while another window has focus", "app": "chrome", "mode": "xtest", "delivered": 0, "n": 10}
+{"test": "input while another window has focus", "app": "vscode", "mode": "sendevent", "delivered": 0, "n": 10}
+{"test": "input while another window has focus", "app": "vscode", "mode": "xtest", "delivered": 0, "n": 10}
+{"test": "input while another window has focus", "app": "xterm", "mode": "sendevent", "delivered": 0, "n": 10}
+{"test": "input while another window has focus", "app": "xterm", "mode": "xtest", "delivered": 0, "n": 10}
+{"test": "covered stopwatch", "flags": "default flags", "cover": "xterm-full", "r": 0, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 29}
+{"test": "covered stopwatch", "flags": "default flags", "cover": "xterm-full", "r": 1, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 28}
+{"test": "covered stopwatch", "flags": "default flags", "cover": "xterm-full", "r": 2, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 27}
+{"test": "covered stopwatch", "flags": "default flags", "cover": "chrome-full", "r": 0, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 47}
+{"test": "covered stopwatch", "flags": "default flags", "cover": "chrome-full", "r": 1, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 83}
+{"test": "covered stopwatch", "flags": "default flags", "cover": "chrome-full", "r": 2, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 64}
+{"test": "covered stopwatch", "flags": "default flags", "cover": "xterm-half", "r": 0, "before": "pass", "distinct_of_11": 7, "covered": {"sigma": 20.18, "modal_share": 0.4163, "verdict": "pass"}, "recovered_ms": 30}
+{"test": "covered stopwatch", "flags": "default flags", "cover": "xterm-half", "r": 1, "before": "pass", "distinct_of_11": 6, "covered": {"sigma": 20.18, "modal_share": 0.4163, "verdict": "pass"}, "recovered_ms": 27}
+{"test": "covered stopwatch", "flags": "default flags", "cover": "xterm-half", "r": 2, "before": "pass", "distinct_of_11": 6, "covered": {"sigma": 20.18, "modal_share": 0.4163, "verdict": "pass"}, "recovered_ms": 29}
+{"test": "covered stopwatch", "flags": "occlusion off", "cover": "xterm-full", "r": 0, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 29}
+{"test": "covered stopwatch", "flags": "occlusion off", "cover": "xterm-full", "r": 1, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 26}
+{"test": "covered stopwatch", "flags": "occlusion off", "cover": "xterm-full", "r": 2, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 30}
+{"test": "covered stopwatch", "flags": "occlusion off", "cover": "chrome-full", "r": 0, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 61}
+{"test": "covered stopwatch", "flags": "occlusion off", "cover": "chrome-full", "r": 1, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 53}
+{"test": "covered stopwatch", "flags": "occlusion off", "cover": "chrome-full", "r": 2, "before": "pass", "distinct_of_11": 1, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}, "recovered_ms": 53}
+{"test": "covered stopwatch", "flags": "occlusion off", "cover": "xterm-half", "r": 0, "before": "pass", "distinct_of_11": 6, "covered": {"sigma": 20.18, "modal_share": 0.4163, "verdict": "pass"}, "recovered_ms": 32}
+{"test": "covered stopwatch", "flags": "occlusion off", "cover": "xterm-half", "r": 1, "before": "pass", "distinct_of_11": 6, "covered": {"sigma": 20.94, "modal_share": 0.417, "verdict": "pass"}, "recovered_ms": 34}
+{"test": "covered stopwatch", "flags": "occlusion off", "cover": "xterm-half", "r": 2, "before": "pass", "distinct_of_11": 7, "covered": {"sigma": 20.08, "modal_share": 0.4163, "verdict": "pass"}, "recovered_ms": 26}
+{"test": "covered app", "app": "editor", "r": 0, "before": {"sigma": 6.09, "modal_share": 0.8472, "verdict": "pass"}, "covered": {"sigma": 6.09, "modal_share": 0.8477, "verdict": "pass"}}
+{"test": "covered app", "app": "editor", "r": 1, "before": {"sigma": 6.09, "modal_share": 0.8472, "verdict": "pass"}, "covered": {"sigma": 6.09, "modal_share": 0.8477, "verdict": "pass"}}
+{"test": "covered app", "app": "editor", "r": 2, "before": {"sigma": 6.09, "modal_share": 0.8472, "verdict": "pass"}, "covered": {"sigma": 6.09, "modal_share": 0.8477, "verdict": "pass"}}
+{"test": "covered app", "app": "calculator", "r": 0, "before": {"sigma": 23.57, "modal_share": 0.3958, "verdict": "pass"}, "covered": {"sigma": 23.58, "modal_share": 0.3958, "verdict": "pass"}}
+{"test": "covered app", "app": "calculator", "r": 1, "before": {"sigma": 23.57, "modal_share": 0.3958, "verdict": "pass"}, "covered": {"sigma": 23.58, "modal_share": 0.3958, "verdict": "pass"}}
+{"test": "covered app", "app": "calculator", "r": 2, "before": {"sigma": 23.57, "modal_share": 0.3958, "verdict": "pass"}, "covered": {"sigma": 23.58, "modal_share": 0.3958, "verdict": "pass"}}
+{"test": "covered app", "app": "lo-calc", "r": 0, "before": {"sigma": 7.83, "modal_share": 0.6548, "verdict": "pass"}, "covered": {"sigma": 4.4, "modal_share": 0.8853, "verdict": "pass"}}
+{"test": "covered app", "app": "lo-calc", "r": 1, "before": {"sigma": 7.83, "modal_share": 0.6548, "verdict": "pass"}, "covered": {"sigma": 4.4, "modal_share": 0.8853, "verdict": "pass"}}
+{"test": "covered app", "app": "lo-calc", "r": 2, "before": {"sigma": 7.83, "modal_share": 0.6548, "verdict": "pass"}, "covered": {"sigma": 4.4, "modal_share": 0.8853, "verdict": "pass"}}
+{"test": "covered app", "app": "vscode", "r": 0, "before": {"sigma": 9.29, "modal_share": 0.7766, "verdict": "pass"}, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}}
+{"test": "covered app", "app": "vscode", "r": 1, "before": {"sigma": 9.29, "modal_share": 0.7766, "verdict": "pass"}, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}}
+{"test": "covered app", "app": "vscode", "r": 2, "before": {"sigma": 9.29, "modal_share": 0.7766, "verdict": "pass"}, "covered": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}}
+{"test": "sound canary", "way": "T", "i": 0, "chrome_up": true, "reached_user_audio_socket": true, "sockets": ["/var/tmp/whd-ushell/run/pipewire-0", "/var/tmp/whd-ushell/run/pulse/native"]}
+{"test": "sound canary", "way": "T", "i": 1, "chrome_up": true, "reached_user_audio_socket": true, "sockets": ["/var/tmp/whd-ushell/run/pipewire-0", "/var/tmp/whd-ushell/run/pulse/native"]}
+{"test": "sound canary", "way": "T", "i": 2, "chrome_up": true, "reached_user_audio_socket": true, "sockets": ["/var/tmp/whd-ushell/run/pipewire-0", "/var/tmp/whd-ushell/run/pulse/native"]}
+{"test": "sound canary", "way": "R", "i": 0, "chrome_up": true, "reached_user_audio_socket": false, "sockets": []}
+{"test": "sound canary", "way": "R", "i": 1, "chrome_up": true, "reached_user_audio_socket": false, "sockets": []}
+{"test": "sound canary", "way": "R", "i": 2, "chrome_up": true, "reached_user_audio_socket": false, "sockets": []}
+{"test": "notification through the spec's proxy", "rc": [1, 1, 1], "out": ["0", "0", "0"]}
+{"test": "chrome through the proxy", "i": 0, "on_xvfb": true, "read_from_user_bus": {"nodes": 0, "editable": 0, "actionable": 0, "ms": 1.4}, "u_windows": []}
+{"test": "chrome through the proxy", "i": 1, "on_xvfb": true, "read_from_user_bus": {"nodes": 0, "editable": 0, "actionable": 0, "ms": 0.7}, "u_windows": []}
+{"test": "chrome through the proxy", "i": 2, "on_xvfb": true, "read_from_user_bus": {"nodes": 0, "editable": 0, "actionable": 0, "ms": 2.0}, "u_windows": []}
+{"test": "nautilus typed", "tree": {"nodes": 153, "editable": 1, "actionable": 143, "ms": 94.0}, "find": {"ok": true, "role": "frame", "name": "Search for \u201cnotetest\u201d"}}

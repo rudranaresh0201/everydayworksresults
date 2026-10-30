@@ -1,0 +1,40 @@
+{"app": "editor", "topo": "private-bus", "op": "read", "nodes": 85, "editable": 1, "actionable": 79, "ms": {"n": 10, "median": 24.1, "p10": 21.1, "p90": 29.5, "min": 20.7, "max": 30.3}, "err": null}
+{"app": "editor", "topo": "private-bus", "op": "settext", "ok": 10, "n": 10, "sample": {"ok": true, "ret": true, "read": "t104700", "role": "text", "name": ""}}
+{"app": "editor", "topo": "private-bus", "op": "press Main Menu", "result": {"ok": true, "role": "toggle button", "name": "Main Menu", "actions": ["click"]}, "nodes_before": 87, "nodes_after": 152, "shot": "ax-editor-private-bus.png"}
+{"app": "editor", "topo": "private-bus", "op": "visible-from-user-bus", "names": ["gnome-shell", "xdg-desktop-portal-gtk", "ibus-extension-gtk3"]}
+{"app": "editor", "topo": "user-bus", "op": "read", "nodes": 85, "editable": 1, "actionable": 79, "ms": {"n": 10, "median": 31.0, "p10": 23.2, "p90": 33.4, "min": 22.8, "max": 34.2}, "err": null}
+{"app": "editor", "topo": "user-bus", "op": "settext", "ok": 10, "n": 10, "sample": {"ok": true, "ret": true, "read": "t129925", "role": "text", "name": ""}}
+{"app": "editor", "topo": "user-bus", "op": "press Main Menu", "result": {"ok": true, "role": "toggle button", "name": "Main Menu", "actions": ["click"]}, "nodes_before": 87, "nodes_after": 152, "shot": "ax-editor-user-bus.png"}
+{"app": "calculator", "topo": "private-bus", "op": "read", "nodes": 107, "editable": 1, "actionable": 105, "ms": {"n": 10, "median": 32.8, "p10": 27.1, "p90": 41.0, "min": 26.2, "max": 43.4}, "err": null}
+{"app": "calculator", "topo": "private-bus", "op": "settext", "ok": 10, "n": 10, "sample": {"ok": true, "ret": true, "read": "022", "role": "text", "name": ""}}
+{"app": "calculator", "topo": "private-bus", "op": "press 7+3=", "ok": 10, "n": 10, "last": {"ok": true, "role": "button", "name": "=", "actions": ["click"]}, "read": [{"role": "text", "text": "10"}]}
+{"app": "calculator", "topo": "private-bus", "op": "visible-from-user-bus", "names": ["gnome-shell", "xdg-desktop-portal-gtk", "ibus-extension-gtk3"]}
+{"app": "calculator", "topo": "user-bus", "op": "read", "nodes": 107, "editable": 1, "actionable": 105, "ms": {"n": 10, "median": 35.2, "p10": 28.7, "p90": 41.4, "min": 27.1, "max": 44.0}, "err": null}
+{"app": "calculator", "topo": "user-bus", "op": "settext", "ok": 10, "n": 10, "sample": {"ok": true, "ret": true, "read": "975", "role": "text", "name": ""}}
+{"app": "calculator", "topo": "user-bus", "op": "press 7+3=", "ok": 10, "n": 10, "last": {"ok": true, "role": "button", "name": "=", "actions": ["click"]}, "read": [{"role": "text", "text": "10"}]}
+{"app": "lo-calc", "topo": "private-bus", "op": "read", "nodes": 2020, "editable": 10, "actionable": 1742, "ms": {"n": 10, "median": 345.5, "p10": 330.2, "p90": 379.1, "min": 320.6, "max": 383.4}, "err": null}
+{"app": "lo-calc", "topo": "private-bus", "op": "settext", "ok": 10, "n": 10, "sample": {"ok": true, "ret": true, "read": "t248234", "role": "text", "name": ""}}
+{"app": "lo-calc", "topo": "private-bus", "op": "press File", "result": {"ok": true, "role": "menu", "name": "File", "actions": ["click"]}, "nodes_before": 2022, "nodes_after": 2022, "shot": "ax-lo-calc-private-bus.png"}
+{"app": "lo-calc", "topo": "private-bus", "op": "visible-from-user-bus", "names": ["gnome-shell", "xdg-desktop-portal-gtk", "ibus-extension-gtk3"]}
+{"app": "lo-calc", "topo": "user-bus", "op": "read", "nodes": 0, "editable": 0, "actionable": 0, "ms": {"n": 10, "median": 2.2, "p10": 1.5, "p90": 2.6, "min": 1.5, "max": 2.7}, "err": null}
+{"app": "lo-calc", "topo": "user-bus", "op": "settext", "ok": 0, "n": 10, "sample": {"ok": false, "why": "no editable element"}}
+{"app": "lo-calc", "topo": "user-bus", "op": "press File", "result": {"ok": false, "why": "not found"}, "nodes_before": 0, "nodes_after": 0, "shot": "ax-lo-calc-user-bus.png"}
+{"app": "chrome", "topo": "private-bus", "op": "read", "nodes": 244, "editable": 2, "actionable": 244, "ms": {"n": 10, "median": 36.0, "p10": 33.7, "p90": 45.5, "min": 29.6, "max": 46.8}, "err": null}
+{"app": "chrome", "topo": "private-bus", "op": "settext", "ok": 0, "n": 10, "sample": {"ok": false, "why": "editable state but no EditableText interface", "role": "entry", "name": "Amount"}}
+{"app": "chrome", "topo": "private-bus", "op": "press Submit", "result": {"ok": true, "role": "button", "name": "Submit", "actions": ["press", "showContextMenu"]}, "nodes_before": 244, "nodes_after": 244, "shot": "ax-chrome-private-bus.png"}
+{"app": "chrome", "topo": "private-bus", "op": "visible-from-user-bus", "names": ["gnome-shell", "xdg-desktop-portal-gtk", "ibus-extension-gtk3"]}
+{"app": "chrome", "topo": "user-bus", "op": "launch", "ok": false}
+{"app": "vscode", "topo": "private-bus", "op": "read", "nodes": 351, "editable": 3, "actionable": 351, "ms": {"n": 10, "median": 41.2, "p10": 39.4, "p90": 49.4, "min": 39.2, "max": 50.5}, "err": null}
+{"app": "vscode", "topo": "private-bus", "op": "settext", "ok": 0, "n": 10, "sample": {"ok": false, "why": "editable state but no EditableText interface", "role": "entry", "name": "Chat Input (Agent), edit files in your workspace. Press Enter to send out the request. Use Shift+Alt+F1 for Chat Accessibility Help."}}
+{"app": "vscode", "topo": "private-bus", "op": "press File", "result": {"ok": true, "role": "menu item", "name": "File", "actions": ["select", "showContextMenu"]}, "nodes_before": 351, "nodes_after": 432, "shot": "ax-vscode-private-bus.png"}
+{"app": "vscode", "topo": "private-bus", "op": "visible-from-user-bus", "names": ["gnome-shell", "xdg-desktop-portal-gtk", "ibus-extension-gtk3"]}
+{"app": "vscode", "topo": "user-bus", "op": "launch", "ok": false}
+{"app": "nautilus", "topo": "private-bus", "op": "read", "nodes": 158, "editable": 0, "actionable": 147, "ms": {"n": 10, "median": 50.0, "p10": 40.4, "p90": 56.5, "min": 38.1, "max": 61.8}, "err": null}
+{"app": "nautilus", "topo": "private-bus", "op": "press Main Menu", "result": {"ok": true, "role": "toggle button", "name": "Main Menu", "actions": ["click"]}, "nodes_before": 158, "nodes_after": 190, "shot": "ax-nautilus-private-bus.png"}
+{"app": "nautilus", "topo": "private-bus", "op": "visible-from-user-bus", "names": ["gnome-shell", "xdg-desktop-portal-gtk", "ibus-extension-gtk3"]}
+{"app": "nautilus", "topo": "user-bus", "op": "read", "nodes": 157, "editable": 0, "actionable": 146, "ms": {"n": 10, "median": 48.0, "p10": 42.5, "p90": 53.2, "min": 41.6, "max": 54.9}, "err": null}
+{"app": "nautilus", "topo": "user-bus", "op": "press Main Menu", "result": {"ok": true, "role": "toggle button", "name": "Main Menu", "actions": ["click"]}, "nodes_before": 157, "nodes_after": 189, "shot": "ax-nautilus-user-bus.png"}
+{"app": "xterm", "topo": "private-bus", "op": "read", "nodes": 0, "editable": 0, "actionable": 0, "ms": {"n": 10, "median": 0.9, "p10": 0.4, "p90": 1.4, "min": 0.4, "max": 1.5}, "err": null}
+{"app": "xterm", "topo": "private-bus", "op": "visible-from-user-bus", "names": ["gnome-shell", "xdg-desktop-portal-gtk", "ibus-extension-gtk3"]}
+{"app": "xterm", "topo": "user-bus", "op": "read", "nodes": 0, "editable": 0, "actionable": 0, "ms": {"n": 10, "median": 3.0, "p10": 2.1, "p90": 3.3, "min": 2.1, "max": 3.8}, "err": null}
+{"app": "chrome", "topo": "same-registry-two-copies", "op": "apps", "list": [{"name": "gnome-shell", "pid": 107974, "children": 1}, {"name": "xdg-desktop-portal-gtk", "pid": 108690, "children": 0}, {"name": "ibus-extension-gtk3", "pid": 108312, "children": 0}, {"name": "Google Chrome", "pid": 114543, "children": 3}], "xvfb_window_pid": null}

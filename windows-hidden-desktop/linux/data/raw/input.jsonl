@@ -1,0 +1,26 @@
+{"op": "canary-set", "read": [{"role": "text", "text": "CANARY"}]}
+{"app": "editor", "mode": "xtest", "delivered": 10, "n": 10, "frame_changed": 10, "sample": "xpdwedjd", "token": "xpdwedjd"}
+{"app": "editor", "mode": "sendevent", "delivered": 0, "n": 10, "frame_changed": 0, "sample": "", "token": "dhpbahgk"}
+{"app": "editor", "mode": "xtest", "op": "chord ctrl+a BackSpace", "delivered": 10, "n": 10}
+{"app": "editor", "mode": "sendevent", "op": "chord ctrl+a BackSpace", "delivered": 0, "n": 10}
+{"app": "calculator", "mode": "xtest", "delivered": 10, "n": 10, "frame_changed": 10, "sample": "659258", "token": "659258"}
+{"app": "calculator", "mode": "sendevent", "delivered": 0, "n": 10, "frame_changed": 9, "sample": "", "token": "374485"}
+{"app": "calculator", "mode": "xtest", "op": "click on button 7", "delivered": 10, "n": 10}
+{"app": "calculator", "mode": "sendevent", "op": "click on button 7", "delivered": 0, "n": 10}
+{"app": "lo-calc", "mode": "xtest", "delivered": 10, "n": 10, "frame_changed": 10, "sample": "   qkfiabeq A1  Default  Liberation Sans  10 pt ", "token": "qkfiabeq"}
+{"app": "lo-calc", "mode": "sendevent", "delivered": 0, "n": 10, "frame_changed": 0, "sample": "  A1  Default  Liberation Sans  10 pt ", "token": "abxqtxlm"}
+{"app": "lo-calc", "mode": "xtest", "op": "chord ctrl+a BackSpace", "delivered": 10, "n": 10}
+{"app": "lo-calc", "mode": "sendevent", "op": "chord ctrl+a BackSpace", "delivered": 0, "n": 10}
+{"app": "chrome", "mode": "xtest", "delivered": 10, "n": 10, "frame_changed": 10, "sample": "riments/windows-hidden-desktop/code/pages/form.html wzwiswmc", "token": "wzwiswmc"}
+{"app": "chrome", "mode": "sendevent", "delivered": 10, "n": 10, "frame_changed": 10, "sample": "riments/windows-hidden-desktop/code/pages/form.html ipyqkcqt", "token": "ipyqkcqt"}
+{"app": "chrome", "mode": "xtest", "op": "chord ctrl+a BackSpace", "delivered": 10, "n": 10}
+{"app": "chrome", "mode": "sendevent", "op": "chord ctrl+a BackSpace", "delivered": 10, "n": 10}
+{"app": "vscode", "mode": "xtest", "delivered": 10, "n": 10, "frame_changed": 10, "sample": "rvzcfnmu rvzcfnmu ", "token": "rvzcfnmu"}
+{"app": "vscode", "mode": "sendevent", "delivered": 10, "n": 10, "frame_changed": 10, "sample": "zuriyzie zuriyzie ", "token": "zuriyzie"}
+{"app": "vscode", "mode": "xtest", "op": "chord ctrl+a BackSpace", "delivered": 10, "n": 10}
+{"app": "vscode", "mode": "sendevent", "op": "chord ctrl+a BackSpace", "delivered": 10, "n": 10}
+{"app": "nautilus", "mode": "xtest", "delivered": 0, "n": 10, "frame_changed": 10, "sample": "", "token": "eunspbyz"}
+{"app": "nautilus", "mode": "sendevent", "delivered": 0, "n": 10, "frame_changed": 0, "sample": "", "token": "rllcrzgr"}
+{"app": "xterm", "mode": "xtest", "delivered": 10, "n": 10, "frame_changed": 10, "sample": "tgotq\nvuxkllvd\njcjdmgzh\ndmduxjvk\naljdxart\ndnqhoztk\nzhxaehov\n", "token": "zhxaehov"}
+{"app": "xterm", "mode": "sendevent", "delivered": 10, "n": 10, "frame_changed": 10, "sample": "mwjvr\nmlhsjdju\nznhtdzju\neixliakr\nilfufbqd\nxqdacmvk\nseixsgrv\n", "token": "seixsgrv"}
+{"op": "canary-after", "read": [{"role": "text", "text": "CANARY"}], "expected": "CANARY"}

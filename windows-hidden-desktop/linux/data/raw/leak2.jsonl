@@ -1,0 +1,90 @@
+{"app": "editor", "way": "B", "i": 0, "on_xvfb": false, "leaked_windows": ["New Document (Draft) - Text Editor"], "launcher_exit": null, "procs": [{"pid": 146913, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "editor", "way": "B", "i": 1, "on_xvfb": false, "leaked_windows": ["New Document (Draft) - Text Editor"], "launcher_exit": null, "procs": [{"pid": 146986, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "editor", "way": "B", "i": 2, "on_xvfb": false, "leaked_windows": ["New Document (Draft) - Text Editor"], "launcher_exit": null, "procs": [{"pid": 147047, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "editor", "way": "C", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 147118, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "editor", "way": "C", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 147203, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "editor", "way": "C", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 147302, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "editor", "way": "S", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 147399, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "editor", "way": "S", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 147492, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "editor", "way": "S", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 147574, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "editor", "way": "T", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 147660, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "editor", "way": "T", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 147746, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "editor", "way": "T", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 147832, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "editor", "way": "R", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 147918, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "editor", "way": "R", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 148002, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "editor", "way": "R", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 148090, "ours": true, "cmd": "gnome-text-editor ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "B", "i": 0, "on_xvfb": false, "leaked_windows": ["Calculator"], "launcher_exit": null, "procs": [{"pid": 148178, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "calculator", "way": "B", "i": 1, "on_xvfb": false, "leaked_windows": ["Calculator"], "launcher_exit": null, "procs": [{"pid": 148251, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "calculator", "way": "B", "i": 2, "on_xvfb": false, "leaked_windows": ["Calculator"], "launcher_exit": null, "procs": [{"pid": 148297, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "calculator", "way": "C", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 148344, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "C", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 148436, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "C", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 148519, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "S", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 148604, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "S", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 148687, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "S", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 148770, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "T", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 148848, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "T", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 148935, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "T", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 149025, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "R", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 149108, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "R", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 149191, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "calculator", "way": "R", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 149273, "ours": true, "cmd": "gnome-calculator ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "lo-calc", "way": "B", "i": 0, "on_xvfb": false, "leaked_windows": ["Untitled 1 \u2014 LibreOffice Calc"], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "B", "i": 1, "on_xvfb": false, "leaked_windows": ["Untitled 1 \u2014 LibreOffice Calc"], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "B", "i": 2, "on_xvfb": false, "leaked_windows": ["Untitled 1 \u2014 LibreOffice Calc"], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "C", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "C", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "C", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "S", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "S", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "S", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "T", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "T", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "T", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "R", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "R", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "lo-calc", "way": "R", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "chrome", "way": "B", "i": 0, "on_xvfb": false, "leaked_windows": ["Habit test form - Google Chrome"], "launcher_exit": null, "procs": [{"pid": 163117, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "chrome", "way": "B", "i": 1, "on_xvfb": false, "leaked_windows": ["Habit test form - Google Chrome"], "launcher_exit": null, "procs": [{"pid": 163482, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "chrome", "way": "B", "i": 2, "on_xvfb": false, "leaked_windows": ["Habit test form - Google Chrome"], "launcher_exit": null, "procs": [{"pid": 163770, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "chrome", "way": "C", "i": 0, "on_xvfb": false, "leaked_windows": ["Habit test form - Google Chrome"], "launcher_exit": null, "procs": [{"pid": 164046, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "chrome", "way": "C", "i": 1, "on_xvfb": false, "leaked_windows": ["Habit test form - Google Chrome"], "launcher_exit": null, "procs": [{"pid": 164331, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "chrome", "way": "C", "i": 2, "on_xvfb": false, "leaked_windows": ["Habit test form - Google Chrome"], "launcher_exit": null, "procs": [{"pid": 164612, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "chrome", "way": "S", "i": 0, "on_xvfb": false, "leaked_windows": [], "launcher_exit": 1, "procs": []}
+{"app": "chrome", "way": "S", "i": 1, "on_xvfb": false, "leaked_windows": [], "launcher_exit": 1, "procs": []}
+{"app": "chrome", "way": "S", "i": 2, "on_xvfb": false, "leaked_windows": [], "launcher_exit": 1, "procs": []}
+{"app": "chrome", "way": "T", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 165061, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "chrome", "way": "T", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 165541, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "chrome", "way": "T", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 166020, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "chrome", "way": "R", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 166503, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "chrome", "way": "R", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 166988, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "chrome", "way": "R", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 167473, "ours": true, "cmd": "/var/tmp/xp-apps/chrome/opt/google/chrome/chrome --no-sandbox --test-t", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "vscode", "way": "B", "i": 0, "on_xvfb": false, "leaked_windows": ["note.txt - Visual Studio Code"], "launcher_exit": null, "procs": []}
+{"app": "vscode", "way": "B", "i": 1, "on_xvfb": false, "leaked_windows": ["note.txt - Visual Studio Code"], "launcher_exit": null, "procs": []}
+{"app": "vscode", "way": "B", "i": 2, "on_xvfb": false, "leaked_windows": ["note.txt - Visual Studio Code"], "launcher_exit": null, "procs": []}
+{"app": "vscode", "way": "C", "i": 0, "on_xvfb": false, "leaked_windows": ["note.txt - Visual Studio Code"], "launcher_exit": null, "procs": []}
+{"app": "vscode", "way": "C", "i": 1, "on_xvfb": false, "leaked_windows": ["note.txt - Visual Studio Code"], "launcher_exit": null, "procs": []}
+{"app": "vscode", "way": "C", "i": 2, "on_xvfb": false, "leaked_windows": ["note.txt - Visual Studio Code"], "launcher_exit": null, "procs": []}
+{"app": "vscode", "way": "S", "i": 0, "on_xvfb": false, "leaked_windows": [], "launcher_exit": -5, "procs": []}
+{"app": "vscode", "way": "S", "i": 1, "on_xvfb": false, "leaked_windows": [], "launcher_exit": -5, "procs": []}
+{"app": "vscode", "way": "S", "i": 2, "on_xvfb": false, "leaked_windows": [], "launcher_exit": -5, "procs": []}
+{"app": "vscode", "way": "T", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "vscode", "way": "T", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "vscode", "way": "T", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "vscode", "way": "R", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "vscode", "way": "R", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "vscode", "way": "R", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": []}
+{"app": "nautilus", "way": "B", "i": 0, "on_xvfb": false, "leaked_windows": ["Home"], "launcher_exit": null, "procs": [{"pid": 173960, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "nautilus", "way": "B", "i": 1, "on_xvfb": false, "leaked_windows": ["Home"], "launcher_exit": null, "procs": [{"pid": 174077, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "nautilus", "way": "B", "i": 2, "on_xvfb": false, "leaked_windows": ["Home"], "launcher_exit": null, "procs": [{"pid": 174144, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": null}]}
+{"app": "nautilus", "way": "C", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 174208, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "nautilus", "way": "C", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 174298, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "nautilus", "way": "C", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 174383, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "nautilus", "way": "S", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 174470, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "nautilus", "way": "S", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 174564, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "nautilus", "way": "S", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 174644, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "nautilus", "way": "T", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 174728, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "nautilus", "way": "T", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 174818, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "nautilus", "way": "T", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 174897, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "nautilus", "way": "R", "i": 0, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 174996, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "nautilus", "way": "R", "i": 1, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 175083, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}
+{"app": "nautilus", "way": "R", "i": 2, "on_xvfb": true, "leaked_windows": [], "launcher_exit": null, "procs": [{"pid": 175173, "ours": true, "cmd": "nautilus --new-window /var/tmp/whd-ushell/home ", "WAYLAND_DISPLAY": null, "GDK_BACKEND": "x11"}]}

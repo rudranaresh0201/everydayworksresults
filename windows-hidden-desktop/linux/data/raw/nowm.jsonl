@@ -1,0 +1,12 @@
+{"app": "editor", "wm": false, "cond": "pointer-off-window", "delivered": 10, "n": 10}
+{"app": "editor", "wm": false, "cond": "pointer-on-window", "delivered": 10, "n": 10}
+{"app": "editor", "wm": false, "cond": "XSetInputFocus", "delivered": 10, "n": 10}
+{"app": "calculator", "wm": false, "cond": "pointer-off-window", "delivered": 10, "n": 10}
+{"app": "calculator", "wm": false, "cond": "pointer-on-window", "delivered": 10, "n": 10}
+{"app": "calculator", "wm": false, "cond": "XSetInputFocus", "delivered": 10, "n": 10}
+{"app": "chrome", "wm": false, "cond": "pointer-off-window", "delivered": 0, "n": 10}
+{"app": "chrome", "wm": false, "cond": "pointer-on-window", "delivered": 10, "n": 10}
+{"app": "chrome", "wm": false, "cond": "XSetInputFocus", "delivered": 10, "n": 10}
+{"app": "xterm", "wm": false, "cond": "pointer-off-window", "delivered": 0, "n": 10}
+{"app": "xterm", "wm": false, "cond": "pointer-on-window", "delivered": 10, "n": 10}
+{"app": "xterm", "wm": false, "cond": "XSetInputFocus", "delivered": 10, "n": 10}

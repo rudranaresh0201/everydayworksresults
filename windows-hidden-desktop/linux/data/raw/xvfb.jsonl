@@ -1,0 +1,27 @@
+{"label": "composite-on", "i": 0, "cold": true, "ms": 35.76, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 1, "cold": false, "ms": 35.93, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 2, "cold": false, "ms": 34.7, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 3, "cold": false, "ms": 34.15, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 4, "cold": false, "ms": 35.54, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 5, "cold": false, "ms": 32.6, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 6, "cold": false, "ms": 37.15, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 7, "cold": false, "ms": 34.95, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 8, "cold": false, "ms": 35.34, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 9, "cold": false, "ms": 33.71, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 10, "cold": false, "ms": 34.52, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 11, "cold": false, "ms": 33.77, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 12, "cold": false, "ms": 40.36, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 13, "cold": false, "ms": 36.17, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 14, "cold": false, "ms": 39.39, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 15, "cold": false, "ms": 38.75, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 16, "cold": false, "ms": 36.64, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 17, "cold": false, "ms": 36.16, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 18, "cold": false, "ms": 37.56, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 19, "cold": false, "ms": 39.15, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-on", "i": 20, "cold": false, "ms": 38.64, "started": true, "display": "2", "composite_present": true}
+{"label": "composite-off", "i": 0, "cold": true, "ms": 38.35, "started": true, "display": "2", "composite_present": false}
+{"label": "composite-off", "i": 1, "cold": false, "ms": 36.75, "started": true, "display": "2", "composite_present": false}
+{"label": "composite-off", "i": 2, "cold": false, "ms": 36.21, "started": true, "display": "2", "composite_present": false}
+{"label": "composite-off", "i": 3, "cold": false, "ms": 37.67, "started": true, "display": "2", "composite_present": false}
+{"label": "composite-off", "i": 4, "cold": false, "ms": 36.78, "started": true, "display": "2", "composite_present": false}
+{"label": "capture-without-composite", "rc": 0, "out": "{\"i\":0,\"method\":\"composite\",\"ok\":false,\"ms\":0.178,\"t_ms\":0.6,\"w\":0,\"h\":0,\"file\":\"/dev/null\",\"err\":\"UnsupportedExtension\"}\nconnect + find top-level: 0.43 ms (win 0x20000c, top-level 0x20000c)\n"}

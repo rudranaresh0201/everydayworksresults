@@ -1,0 +1,10 @@
+{"test": "keeps drawing", "cond": "alone", "frames": 11, "distinct": 11, "sigma": {"sigma": 20.47, "modal_share": 0.8372, "verdict": "pass"}}
+{"test": "keeps drawing", "cond": "covered", "frames": 11, "distinct": 1, "sigma": {"sigma": 0.0, "modal_share": 1.0, "verdict": "degenerate"}}
+{"test": "notification", "way": "C", "rc": [0, 0, 0], "out": ["1", "2", "3"]}
+{"test": "notification", "way": "D", "rc": [1, 1, 1], "out": ["0", "0", "0"]}
+{"test": "sound canary", "way": "C", "i": 0, "reached_user_audio_socket": false, "sockets": []}
+{"test": "sound canary", "way": "C", "i": 1, "reached_user_audio_socket": false, "sockets": []}
+{"test": "sound canary", "way": "C", "i": 2, "reached_user_audio_socket": false, "sockets": []}
+{"test": "sound canary", "way": "D", "i": 0, "reached_user_audio_socket": false, "sockets": []}
+{"test": "sound canary", "way": "D", "i": 1, "reached_user_audio_socket": false, "sockets": []}
+{"test": "sound canary", "way": "D", "i": 2, "reached_user_audio_socket": false, "sockets": []}

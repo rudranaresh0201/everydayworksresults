@@ -1,0 +1,80 @@
+{"test": "control U->U", "i": 0, "match": true}
+{"test": "U->Xvfb", "i": 0, "leaked": false, "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"test": "control Xvfb->Xvfb (another client)", "i": 0, "match": true}
+{"test": "Xvfb->U", "i": 0, "leaked": false}
+{"test": "Xvfb->second Xvfb", "i": 0, "leaked": false}
+{"test": "control U->U", "i": 1, "match": true}
+{"test": "U->Xvfb", "i": 1, "leaked": false, "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"test": "control Xvfb->Xvfb (another client)", "i": 1, "match": true}
+{"test": "Xvfb->U", "i": 1, "leaked": false}
+{"test": "Xvfb->second Xvfb", "i": 1, "leaked": false}
+{"test": "control U->U", "i": 2, "match": true}
+{"test": "U->Xvfb", "i": 2, "leaked": false, "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"test": "control Xvfb->Xvfb (another client)", "i": 2, "match": true}
+{"test": "Xvfb->U", "i": 2, "leaked": false}
+{"test": "Xvfb->second Xvfb", "i": 2, "leaked": false}
+{"test": "control U->U", "i": 3, "match": true}
+{"test": "U->Xvfb", "i": 3, "leaked": false, "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"test": "control Xvfb->Xvfb (another client)", "i": 3, "match": true}
+{"test": "Xvfb->U", "i": 3, "leaked": false}
+{"test": "Xvfb->second Xvfb", "i": 3, "leaked": false}
+{"test": "control U->U", "i": 4, "match": true}
+{"test": "U->Xvfb", "i": 4, "leaked": false, "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"test": "control Xvfb->Xvfb (another client)", "i": 4, "match": true}
+{"test": "Xvfb->U", "i": 4, "leaked": false}
+{"test": "Xvfb->second Xvfb", "i": 4, "leaked": false}
+{"test": "control U->U", "i": 5, "match": true}
+{"test": "U->Xvfb", "i": 5, "leaked": false, "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"test": "control Xvfb->Xvfb (another client)", "i": 5, "match": true}
+{"test": "Xvfb->U", "i": 5, "leaked": false}
+{"test": "Xvfb->second Xvfb", "i": 5, "leaked": false}
+{"test": "control U->U", "i": 6, "match": true}
+{"test": "U->Xvfb", "i": 6, "leaked": false, "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"test": "control Xvfb->Xvfb (another client)", "i": 6, "match": true}
+{"test": "Xvfb->U", "i": 6, "leaked": false}
+{"test": "Xvfb->second Xvfb", "i": 6, "leaked": false}
+{"test": "control U->U", "i": 7, "match": true}
+{"test": "U->Xvfb", "i": 7, "leaked": false, "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"test": "control Xvfb->Xvfb (another client)", "i": 7, "match": true}
+{"test": "Xvfb->U", "i": 7, "leaked": false}
+{"test": "Xvfb->second Xvfb", "i": 7, "leaked": false}
+{"test": "control U->U", "i": 8, "match": true}
+{"test": "U->Xvfb", "i": 8, "leaked": false, "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"test": "control Xvfb->Xvfb (another client)", "i": 8, "match": true}
+{"test": "Xvfb->U", "i": 8, "leaked": false}
+{"test": "Xvfb->second Xvfb", "i": 8, "leaked": false}
+{"test": "control U->U", "i": 9, "match": true}
+{"test": "U->Xvfb", "i": 9, "leaked": false, "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"test": "control Xvfb->Xvfb (another client)", "i": 9, "match": true}
+{"test": "Xvfb->U", "i": 9, "leaked": false}
+{"test": "Xvfb->second Xvfb", "i": 9, "leaked": false}
+{"app": "editor", "test": "app copy on Xvfb", "i": 0, "match": true, "owner": 8388611, "owner_pid": 134362, "app_pid": 134362, "pid_matches": true, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "editor", "test": "app copy on Xvfb", "i": 1, "match": true, "owner": 8388611, "owner_pid": 134362, "app_pid": 134362, "pid_matches": true, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "editor", "test": "app copy on Xvfb", "i": 2, "match": true, "owner": 8388611, "owner_pid": 134362, "app_pid": 134362, "pid_matches": true, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "editor", "test": "app copy on Xvfb", "i": 3, "match": true, "owner": 8388611, "owner_pid": 134362, "app_pid": 134362, "pid_matches": true, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "editor", "test": "app copy on Xvfb", "i": 4, "match": true, "owner": 8388611, "owner_pid": 134362, "app_pid": 134362, "pid_matches": true, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "editor", "test": "after app exit", "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"app": "lo-calc", "test": "app copy on Xvfb", "i": 0, "match": true, "owner": 8388672, "owner_pid": 134710, "app_pid": 134710, "pid_matches": true, "paste_back": null, "user_clipboard_has_it": false}
+{"app": "lo-calc", "test": "app copy on Xvfb", "i": 1, "match": true, "owner": 8388672, "owner_pid": 134710, "app_pid": 134710, "pid_matches": true, "paste_back": null, "user_clipboard_has_it": false}
+{"app": "lo-calc", "test": "app copy on Xvfb", "i": 2, "match": true, "owner": 8388672, "owner_pid": 134710, "app_pid": 134710, "pid_matches": true, "paste_back": null, "user_clipboard_has_it": false}
+{"app": "lo-calc", "test": "app copy on Xvfb", "i": 3, "match": true, "owner": 8388672, "owner_pid": 134710, "app_pid": 134710, "pid_matches": true, "paste_back": null, "user_clipboard_has_it": false}
+{"app": "lo-calc", "test": "app copy on Xvfb", "i": 4, "match": true, "owner": 8388672, "owner_pid": 134710, "app_pid": 134710, "pid_matches": true, "paste_back": null, "user_clipboard_has_it": false}
+{"app": "lo-calc", "test": "after app exit", "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"app": "chrome", "test": "app copy on Xvfb", "i": 0, "match": true, "owner": 8388608, "owner_pid": 0, "app_pid": 135487, "pid_matches": false, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "chrome", "test": "app copy on Xvfb", "i": 1, "match": true, "owner": 8388608, "owner_pid": 0, "app_pid": 135487, "pid_matches": false, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "chrome", "test": "app copy on Xvfb", "i": 2, "match": true, "owner": 8388608, "owner_pid": 0, "app_pid": 135487, "pid_matches": false, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "chrome", "test": "app copy on Xvfb", "i": 3, "match": true, "owner": 8388608, "owner_pid": 0, "app_pid": 135487, "pid_matches": false, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "chrome", "test": "app copy on Xvfb", "i": 4, "match": true, "owner": 8388608, "owner_pid": 0, "app_pid": 135487, "pid_matches": false, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "chrome", "test": "after app exit", "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"app": "vscode", "test": "app copy on Xvfb", "i": 0, "match": true, "owner": 8388608, "owner_pid": 0, "app_pid": 136139, "pid_matches": false, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "vscode", "test": "app copy on Xvfb", "i": 1, "match": true, "owner": 8388608, "owner_pid": 0, "app_pid": 136139, "pid_matches": false, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "vscode", "test": "app copy on Xvfb", "i": 2, "match": true, "owner": 8388608, "owner_pid": 0, "app_pid": 136139, "pid_matches": false, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "vscode", "test": "app copy on Xvfb", "i": 3, "match": true, "owner": 8388608, "owner_pid": 0, "app_pid": 136139, "pid_matches": false, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "vscode", "test": "app copy on Xvfb", "i": 4, "match": true, "owner": 8388608, "owner_pid": 0, "app_pid": 136139, "pid_matches": false, "paste_back": true, "user_clipboard_has_it": false}
+{"app": "vscode", "test": "after app exit", "read": {"owner": 0, "owner_pid": 0, "text": null}}
+{"app": "xterm", "test": "app copy on Xvfb", "i": 0, "match": false, "owner": 0, "owner_pid": 0, "app_pid": 136774, "pid_matches": false, "paste_back": null, "user_clipboard_has_it": false}
+{"app": "xterm", "test": "app copy on Xvfb", "i": 1, "match": false, "owner": 0, "owner_pid": 0, "app_pid": 136774, "pid_matches": false, "paste_back": null, "user_clipboard_has_it": false}
+{"app": "xterm", "test": "app copy on Xvfb", "i": 2, "match": false, "owner": 0, "owner_pid": 0, "app_pid": 136774, "pid_matches": false, "paste_back": null, "user_clipboard_has_it": false}
+{"app": "xterm", "test": "app copy on Xvfb", "i": 3, "match": false, "owner": 0, "owner_pid": 0, "app_pid": 136774, "pid_matches": false, "paste_back": null, "user_clipboard_has_it": false}
+{"app": "xterm", "test": "app copy on Xvfb", "i": 4, "match": false, "owner": 0, "owner_pid": 0, "app_pid": 136774, "pid_matches": false, "paste_back": null, "user_clipboard_has_it": false}
+{"app": "xterm", "test": "after app exit", "read": {"owner": 0, "owner_pid": 0, "text": null}}
