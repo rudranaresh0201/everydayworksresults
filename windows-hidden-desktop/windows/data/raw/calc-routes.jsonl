@@ -1,0 +1,8 @@
+{"route": "calc.exe", "i": 0, "spawn_err": 0, "pid": 49164, "hidden": [], "on_user_desktop": 1, "running": 1}
+{"route": "calc.exe", "i": 1, "spawn_err": 0, "pid": 41024, "hidden": [], "on_user_desktop": 1, "running": 1}
+{"route": "explorer-shell-appsfolder", "i": 0, "spawn_err": 0, "pid": 49748, "hidden": [], "on_user_desktop": 1, "running": 1}
+{"route": "explorer-shell-appsfolder", "i": 1, "spawn_err": 0, "pid": 36264, "hidden": [], "on_user_desktop": 1, "running": 1}
+{"route": "direct-package-exe", "i": 0, "spawn_err": 0, "pid": 45136, "hidden": [], "on_user_desktop": 0, "running": 0}
+{"route": "direct-package-exe", "i": 1, "spawn_err": 0, "pid": 49160, "hidden": [], "on_user_desktop": 0, "running": 0}
+{"route": "activation-manager-from-attached-thread", "i": 0, "call": {"value": {"activate": "0x0", "pid": 49844}}, "hidden": [], "on_user_desktop": 1, "running": 1}
+{"route": "activation-manager-from-attached-thread", "i": 1, "call": {"value": {"activate": "0x0", "pid": 47632}}, "hidden": [], "on_user_desktop": 1, "running": 1}

@@ -1,0 +1,21 @@
+{"app": "notepad", "where": "hidden", "i": 0, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111, "call_ms": 2058.5}
+{"app": "notepad", "where": "hidden", "i": 1, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111, "call_ms": 2018.8}
+{"app": "notepad", "where": "hidden", "i": 2, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111, "call_ms": 2009.3}
+{"app": "notepad", "where": "hidden", "i": 3, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111, "call_ms": 2011.0}
+{"app": "notepad", "where": "hidden", "i": 4, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111, "call_ms": 2012.9}
+{"app": "libreoffice", "where": "hidden", "i": 0, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2842.5}
+{"app": "libreoffice", "where": "hidden", "i": 1, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2039.9}
+{"app": "libreoffice", "where": "hidden", "i": 2, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2057.9}
+{"app": "libreoffice", "where": "hidden", "i": 3, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2068.0}
+{"app": "libreoffice", "where": "hidden", "i": 4, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2046.2}
+{"app": "notepad", "where": "default", "i": 0, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111, "call_ms": 75.7}
+{"app": "notepad", "where": "default", "i": 1, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111, "call_ms": 5.2}
+{"app": "notepad", "where": "default", "i": 2, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111, "call_ms": 3.4}
+{"app": "notepad", "where": "default", "i": 3, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111, "call_ms": 2.1}
+{"app": "notepad", "where": "default", "i": 4, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111, "call_ms": 2.1}
+{"app": "libreoffice", "where": "default", "i": 0, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 424.9}
+{"app": "libreoffice", "where": "default", "i": 1, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 52.2}
+{"app": "libreoffice", "where": "default", "i": 2, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 41.7}
+{"app": "libreoffice", "where": "default", "i": 3, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 51.4}
+{"app": "libreoffice", "where": "default", "i": 4, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 40.5}
+{"app": "explorer", "op": "press Sort", "res": {"ok": true, "pattern": "ExpandCollapse", "control_type": 50000, "nodes_before": 17, "nodes_after": 209, "call_ms": 2113.1}, "sigma": 12.23}

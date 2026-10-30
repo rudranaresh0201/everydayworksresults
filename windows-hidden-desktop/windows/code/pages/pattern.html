@@ -1,0 +1,7 @@
+<!doctype html><title>WHD-PATTERN</title>
+<style>body{margin:0;font:bold 64px monospace;background:#fff}#m{background:#ff00a0;height:120px}#g{background:#00c040;height:120px}</style>
+<body><div id=m></div><div id=g></div><div id=t>0.00</div>
+<input id=a autofocus style="font-size:24px;width:80%"><button id=b style="font-size:24px" onclick="window.__clicks=(window.__clicks||0)+1;this.textContent='Clicked '+window.__clicks">Press me</button>
+<script>const s=performance.now();window.__raf=0;window.__tick=0;
+setInterval(()=>{t.textContent=((performance.now()-s)/1000).toFixed(2);window.__tick++},10);
+(function f(){window.__raf++;requestAnimationFrame(f)})();</script>

@@ -1,0 +1,11 @@
+{"kind": "create-winsta", "named": true, "ok": false, "err": 5}
+{"kind": "create-winsta", "named": false, "ok": true, "err": 0}
+{"kind": "winsta-name-kind", "service_style": true}
+{"kind": "create-desktop", "ok": true, "err": 0}
+{"kind": "testwin", "exit": null, "log_size": 284}
+{"kind": "capture", "method": "printfull", "raw": "no visible window titled \"WHD-gdi\"\n"}
+{"kind": "capture", "method": "print", "raw": "no visible window titled \"WHD-gdi\"\n"}
+{"kind": "capture", "method": "wgc", "raw": "no visible window titled \"WHD-gdi\"\n"}
+{"kind": "clip-out", "inside_set": "{\"ok\": true, \"desk\": \"HabitDesk\", \"seq\": 8}\n", "outside_saw_it": false}
+{"kind": "app", "app": "notepad", "spawn_err": 0, "exit": null, "exit_hex": null, "windows": []}
+{"kind": "app", "app": "chrome", "spawn_err": 0, "exit": null, "exit_hex": null, "windows": []}

@@ -1,0 +1,15 @@
+{"t":0.006,"msg":"WM_ACTIVATE","w":1,"l":0,"ctrl_key":0,"ctrl_async":0,"focus":0,"active":3016592,"fg":0}
+{"t":0.017,"msg":"WM_SETFOCUS","w":0,"l":0,"ctrl_key":0,"ctrl_async":0,"focus":3016592,"active":3016592,"fg":0}
+{"start":true,"mode":"gdi","hwnd":3016592}
+{"t":1.031,"paints":16}
+{"t":2.033,"paints":32}
+{"t":3.038,"paints":48}
+{"t":4.088,"paints":65}
+{"t":5.096,"paints":81}
+{"t":6.102,"paints":97}
+{"t":7.159,"paints":114}
+{"t":8.224,"paints":131}
+{"t":9.275,"paints":148}
+{"t":10.290,"paints":164}
+{"t":11.351,"paints":181}
+{"t":12.363,"paints":197}

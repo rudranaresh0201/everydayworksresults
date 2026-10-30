@@ -1,0 +1,140 @@
+{"app": "notepad", "op": "setvalue", "no_autofocus": false, "i": 0, "ok": true, "set_ms": 2062.3, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": false, "i": 1, "ok": true, "set_ms": 2049.1, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": false, "i": 2, "ok": true, "set_ms": 2008.4, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": false, "i": 3, "ok": true, "set_ms": 2007.0, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": false, "i": 4, "ok": true, "set_ms": 2004.9, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": false, "i": 5, "ok": true, "set_ms": 2005.2, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": false, "i": 6, "ok": true, "set_ms": 2005.2, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": false, "i": 7, "ok": true, "set_ms": 1990.4, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": false, "i": 8, "ok": true, "set_ms": 2002.9, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": false, "i": 9, "ok": true, "set_ms": 2004.0, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": true, "i": 0, "ok": true, "set_ms": 2.5, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": true, "i": 1, "ok": true, "set_ms": 1.5, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": true, "i": 2, "ok": true, "set_ms": 2.0, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": true, "i": 3, "ok": true, "set_ms": 1.2, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": true, "i": 4, "ok": true, "set_ms": 0.9, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": true, "i": 5, "ok": true, "set_ms": 1.3, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": true, "i": 6, "ok": true, "set_ms": 1.5, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": true, "i": 7, "ok": true, "set_ms": 1.2, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": true, "i": 8, "ok": true, "set_ms": 0.8, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "no_autofocus": true, "i": 9, "ok": true, "set_ms": 1.5, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": false, "i": 0, "ok": true, "set_ms": 2023.6, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": false, "i": 1, "ok": true, "set_ms": 2019.2, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": false, "i": 2, "ok": true, "set_ms": 2017.0, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": false, "i": 3, "ok": true, "set_ms": 2020.7, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": false, "i": 4, "ok": true, "set_ms": 2015.6, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": false, "i": 5, "ok": true, "set_ms": 2010.5, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": false, "i": 6, "ok": true, "set_ms": 2006.5, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": false, "i": 7, "ok": true, "set_ms": 2009.3, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": false, "i": 8, "ok": true, "set_ms": 1994.3, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": false, "i": 9, "ok": true, "set_ms": 2018.5, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": true, "i": 0, "ok": true, "set_ms": 6.7, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": true, "i": 1, "ok": true, "set_ms": 12.2, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": true, "i": 2, "ok": true, "set_ms": 7.8, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": true, "i": 3, "ok": true, "set_ms": 6.8, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": true, "i": 4, "ok": true, "set_ms": 8.6, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": true, "i": 5, "ok": true, "set_ms": 6.2, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": true, "i": 6, "ok": true, "set_ms": 5.0, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": true, "i": 7, "ok": true, "set_ms": 6.1, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": true, "i": 8, "ok": true, "set_ms": 8.0, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "op": "setvalue", "no_autofocus": true, "i": 9, "ok": true, "set_ms": 6.4, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": false, "i": 0, "ok": true, "set_ms": 2009.5, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": false, "i": 1, "ok": true, "set_ms": 2006.6, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": false, "i": 2, "ok": true, "set_ms": 2002.9, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": false, "i": 3, "ok": true, "set_ms": 2012.6, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": false, "i": 4, "ok": true, "set_ms": 2014.3, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": false, "i": 5, "ok": true, "set_ms": 2014.8, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": false, "i": 6, "ok": true, "set_ms": 2001.9, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": false, "i": 7, "ok": true, "set_ms": 1998.6, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": false, "i": 8, "ok": true, "set_ms": 2008.6, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": false, "i": 9, "ok": true, "set_ms": 2005.2, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": true, "i": 0, "ok": true, "set_ms": 1.8, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": true, "i": 1, "ok": true, "set_ms": 1.9, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": true, "i": 2, "ok": true, "set_ms": 1.8, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": true, "i": 3, "ok": true, "set_ms": 3.9, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": true, "i": 4, "ok": true, "set_ms": 1.8, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": true, "i": 5, "ok": true, "set_ms": 1.6, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": true, "i": 6, "ok": true, "set_ms": 1.5, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": true, "i": 7, "ok": true, "set_ms": 5.5, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": true, "i": 8, "ok": true, "set_ms": 2.0, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "no_autofocus": true, "i": 9, "ok": true, "set_ms": 3.2, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "press", "no_autofocus": false, "i": 0, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2077.4}
+{"app": "notepad", "op": "press", "no_autofocus": false, "i": 1, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2009.2}
+{"app": "notepad", "op": "press", "no_autofocus": false, "i": 2, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2007.0}
+{"app": "notepad", "op": "press", "no_autofocus": false, "i": 3, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2011.4}
+{"app": "notepad", "op": "press", "no_autofocus": false, "i": 4, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2023.8}
+{"app": "notepad", "op": "press", "no_autofocus": false, "i": 5, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2011.3}
+{"app": "notepad", "op": "press", "no_autofocus": false, "i": 6, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2009.0}
+{"app": "notepad", "op": "press", "no_autofocus": false, "i": 7, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2010.9}
+{"app": "notepad", "op": "press", "no_autofocus": false, "i": 8, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2004.9}
+{"app": "notepad", "op": "press", "no_autofocus": false, "i": 9, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2008.5}
+{"app": "notepad", "op": "press", "no_autofocus": true, "i": 0, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 4.2}
+{"app": "notepad", "op": "press", "no_autofocus": true, "i": 1, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 4.3}
+{"app": "notepad", "op": "press", "no_autofocus": true, "i": 2, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 3.5}
+{"app": "notepad", "op": "press", "no_autofocus": true, "i": 3, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 3.6}
+{"app": "notepad", "op": "press", "no_autofocus": true, "i": 4, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2.6}
+{"app": "notepad", "op": "press", "no_autofocus": true, "i": 5, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2.1}
+{"app": "notepad", "op": "press", "no_autofocus": true, "i": 6, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2.7}
+{"app": "notepad", "op": "press", "no_autofocus": true, "i": 7, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2.6}
+{"app": "notepad", "op": "press", "no_autofocus": true, "i": 8, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2.2}
+{"app": "notepad", "op": "press", "no_autofocus": true, "i": 9, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 110, "call_ms": 2.3}
+{"app": "libreoffice", "op": "press", "no_autofocus": false, "i": 0, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2690.1}
+{"app": "libreoffice", "op": "press", "no_autofocus": false, "i": 1, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2058.7}
+{"app": "libreoffice", "op": "press", "no_autofocus": false, "i": 2, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2061.6}
+{"app": "libreoffice", "op": "press", "no_autofocus": false, "i": 3, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2066.2}
+{"app": "libreoffice", "op": "press", "no_autofocus": false, "i": 4, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2045.3}
+{"app": "libreoffice", "op": "press", "no_autofocus": false, "i": 5, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2046.1}
+{"app": "libreoffice", "op": "press", "no_autofocus": false, "i": 6, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2050.1}
+{"app": "libreoffice", "op": "press", "no_autofocus": false, "i": 7, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2056.5}
+{"app": "libreoffice", "op": "press", "no_autofocus": false, "i": 8, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2058.5}
+{"app": "libreoffice", "op": "press", "no_autofocus": false, "i": 9, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 2047.1}
+{"app": "libreoffice", "op": "press", "no_autofocus": true, "i": 0, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 31.1}
+{"app": "libreoffice", "op": "press", "no_autofocus": true, "i": 1, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 30.1}
+{"app": "libreoffice", "op": "press", "no_autofocus": true, "i": 2, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 38.8}
+{"app": "libreoffice", "op": "press", "no_autofocus": true, "i": 3, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 31.8}
+{"app": "libreoffice", "op": "press", "no_autofocus": true, "i": 4, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 29.3}
+{"app": "libreoffice", "op": "press", "no_autofocus": true, "i": 5, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 30.0}
+{"app": "libreoffice", "op": "press", "no_autofocus": true, "i": 6, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 33.5}
+{"app": "libreoffice", "op": "press", "no_autofocus": true, "i": 7, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 32.8}
+{"app": "libreoffice", "op": "press", "no_autofocus": true, "i": 8, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 26.4}
+{"app": "libreoffice", "op": "press", "no_autofocus": true, "i": 9, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232, "call_ms": 29.2}
+{"app": "vscode", "op": "press", "no_autofocus": false, "i": 0, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 2012.3}
+{"app": "vscode", "op": "press", "no_autofocus": false, "i": 1, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 2009.3}
+{"app": "vscode", "op": "press", "no_autofocus": false, "i": 2, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 2018.1}
+{"app": "vscode", "op": "press", "no_autofocus": false, "i": 3, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 2012.0}
+{"app": "vscode", "op": "press", "no_autofocus": false, "i": 4, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 2014.9}
+{"app": "vscode", "op": "press", "no_autofocus": false, "i": 5, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 2014.9}
+{"app": "vscode", "op": "press", "no_autofocus": false, "i": 6, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 2011.5}
+{"app": "vscode", "op": "press", "no_autofocus": false, "i": 7, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 2007.9}
+{"app": "vscode", "op": "press", "no_autofocus": false, "i": 8, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 2008.1}
+{"app": "vscode", "op": "press", "no_autofocus": false, "i": 9, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 2009.5}
+{"app": "vscode", "op": "press", "no_autofocus": true, "i": 0, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 5.3}
+{"app": "vscode", "op": "press", "no_autofocus": true, "i": 1, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 4.8}
+{"app": "vscode", "op": "press", "no_autofocus": true, "i": 2, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 4.2}
+{"app": "vscode", "op": "press", "no_autofocus": true, "i": 3, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 4.7}
+{"app": "vscode", "op": "press", "no_autofocus": true, "i": 4, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 3.3}
+{"app": "vscode", "op": "press", "no_autofocus": true, "i": 5, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 5.0}
+{"app": "vscode", "op": "press", "no_autofocus": true, "i": 6, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 4.4}
+{"app": "vscode", "op": "press", "no_autofocus": true, "i": 7, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 3.7}
+{"app": "vscode", "op": "press", "no_autofocus": true, "i": 8, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 4.3}
+{"app": "vscode", "op": "press", "no_autofocus": true, "i": 9, "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326, "call_ms": 4.6}
+{"app": "chrome", "op": "press", "no_autofocus": false, "i": 0, "ok": true, "pattern": "Invoke", "control_type": 50000, "nodes_before": 80, "nodes_after": 195, "call_ms": 2023.3}
+{"app": "chrome", "op": "press", "no_autofocus": false, "i": 1, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": false, "i": 2, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": false, "i": 3, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": false, "i": 4, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": false, "i": 5, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": false, "i": 6, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": false, "i": 7, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": false, "i": 8, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": false, "i": 9, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": true, "i": 0, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": true, "i": 1, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": true, "i": 2, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": true, "i": 3, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": true, "i": 4, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": true, "i": 5, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": true, "i": 6, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": true, "i": 7, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": true, "i": 8, "ok": false, "stage": "find", "err": "no element named Press me"}
+{"app": "chrome", "op": "press", "no_autofocus": true, "i": 9, "ok": false, "stage": "find", "err": "no element named Press me"}

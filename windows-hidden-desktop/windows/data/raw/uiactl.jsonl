@@ -1,0 +1,22 @@
+{"app": "notepad", "op": "dump", "ok": true, "i": 0, "nodes": 68, "ms": 156.9, "capped": false, "types": {"50000": 20, "50006": 1, "50008": 1, "50010": 2, "50011": 4, "50012": 1, "50018": 1, "50019": 1, "50020": 24, "50030": 1, "50032": 2, "50033": 9, "50037": 1}}
+{"app": "notepad", "op": "dump", "ok": true, "i": 1, "nodes": 68, "ms": 105.3, "capped": false, "types": null}
+{"app": "notepad", "op": "dump", "ok": true, "i": 2, "nodes": 68, "ms": 101.3, "capped": false, "types": null}
+{"app": "notepad", "op": "dump", "ok": true, "i": 3, "nodes": 68, "ms": 101.8, "capped": false, "types": null}
+{"app": "notepad", "op": "dump", "ok": true, "i": 4, "nodes": 68, "ms": 102.0, "capped": false, "types": null}
+{"app": "notepad", "op": "dump", "ok": true, "i": 5, "nodes": 68, "ms": 100.8, "capped": false, "types": null}
+{"app": "notepad", "op": "setvalue", "i": 0, "ok": true, "set_ms": 21.8, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "i": 1, "ok": true, "set_ms": 1.8, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "i": 2, "ok": true, "set_ms": 1.8, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "i": 3, "ok": true, "set_ms": 8.4, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "op": "setvalue", "i": 4, "ok": true, "set_ms": 1.9, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "dump", "ok": true, "i": 0, "nodes": 189, "ms": 210.4, "capped": false, "types": {"50000": 44, "50004": 1, "50015": 2, "50018": 1, "50019": 1, "50020": 57, "50021": 1, "50026": 2, "50030": 6, "50032": 1, "50033": 72, "50038": 1}}
+{"app": "chrome", "op": "dump", "ok": true, "i": 1, "nodes": 189, "ms": 153.4, "capped": false, "types": null}
+{"app": "chrome", "op": "dump", "ok": true, "i": 2, "nodes": 189, "ms": 146.8, "capped": false, "types": null}
+{"app": "chrome", "op": "dump", "ok": true, "i": 3, "nodes": 189, "ms": 197.5, "capped": false, "types": null}
+{"app": "chrome", "op": "dump", "ok": true, "i": 4, "nodes": 189, "ms": 132.8, "capped": false, "types": null}
+{"app": "chrome", "op": "dump", "ok": true, "i": 5, "nodes": 189, "ms": 146.3, "capped": false, "types": null}
+{"app": "chrome", "op": "setvalue", "i": 0, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "i": 1, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "i": 2, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "i": 3, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "op": "setvalue", "i": 4, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50004, "patterns": ["Value", "Text"]}

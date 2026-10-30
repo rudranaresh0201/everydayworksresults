@@ -1,0 +1,250 @@
+{"app": "testwin", "ctx": "thread", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "thread", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "thread", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "thread", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "thread", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "thread", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "thread", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "thread", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "thread", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "thread", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "default", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "default", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "default", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "default", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "default", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "default", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "default", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "default", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "default", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "ctx": "default", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "testwin", "kind": "posted-ctrl", "rows": [{"t": 5.104, "msg": "WM_KEYDOWN", "w": 17, "l": 1, "ctrl_key": 0, "ctrl_async": 0, "focus": 2098994, "active": 2098994, "fg": 0}, {"t": 5.104, "msg": "WM_KEYDOWN", "w": 65, "l": 1, "ctrl_key": 0, "ctrl_async": 0, "focus": 2098994, "active": 2098994, "fg": 0}]}
+{"app": "testwin", "kind": "attach-setkeyboardstate", "res": {"value": [1, 1, 0]}, "rows": [{"t": 5.308, "msg": "WM_KEYDOWN", "w": 65, "l": 1, "ctrl_key": 1, "ctrl_async": 0, "focus": 2098994, "active": 2098994, "fg": 0}]}
+{"app": "testwin", "kind": "mouse", "res": {"value": [1, 1]}, "rows": ["WM_LBUTTONDOWN", "WM_LBUTTONUP"]}
+{"app": "notepad", "kind": "children", "classes": ["InputNonClientPointerSource", "InputSiteWindowClass", "Microsoft.UI.Content.DesktopChildSiteBridge", "NotepadTextBox", "RichEditD2DPT"]}
+{"app": "notepad", "ctx": "thread", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 0, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 1, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 2, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 3, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 4, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 5, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 6, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 7, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 8, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 9, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "RichEditD2DPT", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 0, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 1, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 2, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 3, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 4, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 5, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 6, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 7, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 8, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 9, "match": false, "res": {"value": [true, 0]}}
+{"app": "notepad", "kind": "posted-ctrl-a", "earlier_text_survived": true}
+{"app": "notepad", "kind": "attach-state-ctrl-a", "i": 0, "res": {"value": [1, 1]}, "earlier_text_survived": false}
+{"app": "notepad", "kind": "attach-state-ctrl-a", "i": 1, "res": {"value": [1, 1]}, "earlier_text_survived": false}
+{"app": "notepad", "kind": "attach-state-ctrl-a", "i": 2, "res": {"value": [1, 1]}, "earlier_text_survived": false}
+{"app": "notepad", "kind": "attach-state-ctrl-a", "i": 3, "res": {"value": [1, 1]}, "earlier_text_survived": false}
+{"app": "notepad", "kind": "attach-state-ctrl-a", "i": 4, "res": {"value": [1, 1]}, "earlier_text_survived": false}
+{"app": "paint", "kind": "children", "classes": ["AfxWnd140u", "InputNonClientPointerSource", "InputSiteWindowClass", "MSPaintView", "Microsoft.UI.Content.DesktopChildSiteBridge"]}
+{"app": "paint", "kind": "canvas", "target": "MSPaintView"}
+{"app": "paint", "kind": "drag", "pixels_changed": false}
+{"app": "libreoffice", "kind": "children", "classes": []}
+{"app": "libreoffice", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 0, "match": false, "res": {"value": [true, 0]}}
+{"app": "libreoffice", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 1, "match": false, "res": {"value": [true, 0]}}
+{"app": "libreoffice", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 2, "match": false, "res": {"value": [true, 0]}}
+{"app": "libreoffice", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 3, "match": false, "res": {"value": [true, 0]}}
+{"app": "libreoffice", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 4, "match": false, "res": {"value": [true, 0]}}
+{"app": "libreoffice", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 0, "match": false, "res": {"value": [true, 0]}}
+{"app": "libreoffice", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 1, "match": false, "res": {"value": [true, 0]}}
+{"app": "libreoffice", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 2, "match": false, "res": {"value": [true, 0]}}
+{"app": "libreoffice", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 3, "match": false, "res": {"value": [true, 0]}}
+{"app": "libreoffice", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 4, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "kind": "children", "classes": ["Chrome_RenderWidgetHostHWND", "Intermediate D3D Window"]}
+{"app": "chrome", "kind": "focus-state", "state": {"f": true, "a": "INPUT"}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 1, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 2, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 4, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 5, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 6, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 7, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 8, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 9, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 0, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 1, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 3, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 4, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 5, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 6, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 7, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 9, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 0, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 1, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 3, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 4, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 5, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 6, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 7, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 8, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 9, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 1, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 4, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 7, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "chrome", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 9, "match": false, "res": {"value": [true, 0]}}
+{"app": "chrome", "target": "top", "kind": "mouse-click", "n": 5, "clicks": 0}
+{"app": "chrome", "target": "render", "kind": "mouse-click", "n": 5, "clicks": 5}
+{"app": "vscode", "kind": "children", "classes": ["Chrome_RenderWidgetHostHWND", "Intermediate D3D Window"]}
+{"app": "vscode", "kind": "focus-state", "state": {"f": true, "a": "DIV"}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 0, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 1, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 2, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 3, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 4, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 5, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 7, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 9, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 0, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 1, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 2, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 3, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 4, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 5, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 6, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 7, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 8, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "thread", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 9, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 0, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 1, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 3, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 6, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 7, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "top", "kind": "KEYDOWN+CHAR+KEYUP", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 2, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 5, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 6, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 8, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "WM_CHAR", "i": 9, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 0, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 1, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 2, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 3, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 4, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 5, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 6, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 7, "match": true, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 8, "match": false, "res": {"value": [true, 0]}}
+{"app": "vscode", "ctx": "default", "target": "render", "kind": "KEYDOWN+CHAR+KEYUP", "i": 9, "match": true, "res": {"value": [true, 0]}}

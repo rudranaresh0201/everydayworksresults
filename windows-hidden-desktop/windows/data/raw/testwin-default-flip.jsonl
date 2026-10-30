@@ -1,0 +1,6 @@
+{"t":0.014,"msg":"WM_ACTIVATE","w":1,"l":0,"ctrl_key":0,"ctrl_async":0,"focus":0,"active":1967902,"fg":262750}
+{"t":0.026,"msg":"WM_SETFOCUS","w":0,"l":0,"ctrl_key":0,"ctrl_async":0,"focus":1967902,"active":1967902,"fg":262750}
+{"start":true,"mode":"flip","hwnd":1967902}
+{"flip":"swapchain created"}
+{"t":1.100,"present":{"0x00000000":62}}
+{"t":2.116,"present":{"0x00000000":123}}

@@ -1,0 +1,6 @@
+{"t":0.002,"msg":"WM_ACTIVATE","w":1,"l":0,"ctrl_key":0,"ctrl_async":0,"focus":0,"active":7013158,"fg":0}
+{"t":0.002,"msg":"WM_SETFOCUS","w":0,"l":0,"ctrl_key":0,"ctrl_async":0,"focus":7013158,"active":7013158,"fg":0}
+{"start":true,"mode":"gdi","hwnd":7013158}
+{"t":1.031,"paints":0}
+{"t":2.069,"paints":0}
+{"t":3.125,"paints":2}

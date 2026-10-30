@@ -1,0 +1,6 @@
+{"app": "chrome", "how": "char", "exact": 10, "contains": 0, "doubled": 0, "other": 0, "n": 10, "last_len": 8, "token_len": 8}
+{"app": "chrome", "how": "down-up", "exact": 10, "contains": 0, "doubled": 0, "other": 0, "n": 10, "last_len": 8, "token_len": 8}
+{"app": "chrome", "how": "down-char-up", "exact": 0, "contains": 3, "doubled": 0, "other": 7, "n": 10, "last_len": 16, "token_len": 8}
+{"app": "vscode", "how": "char", "exact": 0, "contains": 10, "doubled": 0, "other": 0, "n": 10, "last_len": 89, "token_len": 8}
+{"app": "vscode", "how": "down-up", "exact": 0, "contains": 10, "doubled": 0, "other": 0, "n": 10, "last_len": 169, "token_len": 8}
+{"app": "vscode", "how": "down-char-up", "exact": 0, "contains": 2, "doubled": 1, "other": 7, "n": 10, "last_len": 329, "token_len": 8}

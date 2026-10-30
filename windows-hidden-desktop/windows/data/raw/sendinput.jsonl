@@ -1,0 +1,40 @@
+{"ctx": "default", "i": 0, "sent": {"ok": true, "desk": "Default", "sent": 16, "of": 16, "err": 0}, "injected_seen_by_hook": 8, "in_catcher": true, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "default", "i": 1, "sent": {"ok": true, "desk": "Default", "sent": 16, "of": 16, "err": 0}, "injected_seen_by_hook": 8, "in_catcher": true, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "default", "i": 2, "sent": {"ok": true, "desk": "Default", "sent": 16, "of": 16, "err": 0}, "injected_seen_by_hook": 8, "in_catcher": true, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "default", "i": 3, "sent": {"ok": true, "desk": "Default", "sent": 16, "of": 16, "err": 0}, "injected_seen_by_hook": 8, "in_catcher": true, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "default", "i": 4, "sent": {"ok": true, "desk": "Default", "sent": 16, "of": 16, "err": 0}, "injected_seen_by_hook": 8, "in_catcher": true, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "default", "i": 5, "sent": {"ok": true, "desk": "Default", "sent": 16, "of": 16, "err": 0}, "injected_seen_by_hook": 8, "in_catcher": true, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "default", "i": 6, "sent": {"ok": true, "desk": "Default", "sent": 16, "of": 16, "err": 0}, "injected_seen_by_hook": 8, "in_catcher": true, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "default", "i": 7, "sent": {"ok": true, "desk": "Default", "sent": 16, "of": 16, "err": 0}, "injected_seen_by_hook": 8, "in_catcher": true, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "default", "i": 8, "sent": {"ok": true, "desk": "Default", "sent": 16, "of": 16, "err": 0}, "injected_seen_by_hook": 8, "in_catcher": true, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "default", "i": 9, "sent": {"ok": true, "desk": "Default", "sent": 16, "of": 16, "err": 0}, "injected_seen_by_hook": 8, "in_catcher": true, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "thread", "i": 0, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "thread", "i": 1, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "thread", "i": 2, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "thread", "i": 3, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "thread", "i": 4, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "thread", "i": 5, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "thread", "i": 6, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "thread", "i": 7, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "thread", "i": 8, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "thread", "i": 9, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "proc", "i": 0, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "proc", "i": 1, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "proc", "i": 2, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "proc", "i": 3, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "proc", "i": 4, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "proc", "i": 5, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "proc", "i": 6, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "proc", "i": 7, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "proc", "i": 8, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "proc", "i": 9, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "of": 16, "err": 5}, "injected_seen_by_hook": 0, "in_catcher": false, "in_hidden_testwin": false, "in_hidden_notepad": false}
+{"ctx": "default", "kind": "mouse", "i": 0, "sent": {"ok": true, "desk": "Default", "sent": 1, "err": 0}, "moved": true}
+{"ctx": "default", "kind": "mouse", "i": 1, "sent": {"ok": true, "desk": "Default", "sent": 1, "err": 0}, "moved": true}
+{"ctx": "default", "kind": "mouse", "i": 2, "sent": {"ok": true, "desk": "Default", "sent": 1, "err": 0}, "moved": true}
+{"ctx": "thread", "kind": "mouse", "i": 0, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "err": 5}, "moved": false}
+{"ctx": "thread", "kind": "mouse", "i": 1, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "err": 5}, "moved": false}
+{"ctx": "thread", "kind": "mouse", "i": 2, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "err": 5}, "moved": false}
+{"ctx": "proc", "kind": "mouse", "i": 0, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "err": 5}, "moved": false}
+{"ctx": "proc", "kind": "mouse", "i": 1, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "err": 5}, "moved": false}
+{"ctx": "proc", "kind": "mouse", "i": 2, "sent": {"ok": true, "desk": "HabitHidden", "sent": 0, "err": 5}, "moved": false}
+{"aborted": null, "real_keys": 0}

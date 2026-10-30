@@ -1,0 +1,5 @@
+{"app": "libreoffice", "how": "char", "pixels_changed": true, "token_in_tree": false, "token": "dxwprkoj"}
+{"app": "libreoffice", "how": "down-up", "pixels_changed": true, "token_in_tree": false, "token": "ysgiqepg"}
+{"app": "paint", "children": [["MSPaintView", [0, 34, 1920, 1008]], ["Microsoft.UI.Content.DesktopChildSiteBridge", [0, 34, 1920, 1008]], ["InputSiteWindowClass", [0, 34, 0, 34]], ["InputNonClientPointerSource", [0, 34, 0, 34]], ["AfxWnd140u", [0, 34, 0, 34]]]}
+{"app": "paint", "child": "MSPaintView", "pixels_changed": false}
+{"app": "paint", "child": "Microsoft.UI.Content.DesktopChildSiteBridge", "pixels_changed": false}

@@ -1,0 +1,174 @@
+{"app": "notepad", "ctx": "thread", "op": "dump", "ok": true, "i": 0, "nodes": 68, "ms": 83.1, "capped": false, "types": {"50000": 20, "50006": 1, "50008": 1, "50010": 2, "50011": 4, "50012": 1, "50018": 1, "50019": 1, "50020": 24, "50030": 1, "50032": 2, "50033": 9, "50037": 1}}
+{"app": "notepad", "ctx": "thread", "op": "dump", "ok": true, "i": 1, "nodes": 68, "ms": 67.1, "capped": false, "types": null}
+{"app": "notepad", "ctx": "thread", "op": "dump", "ok": true, "i": 2, "nodes": 68, "ms": 63.3, "capped": false, "types": null}
+{"app": "notepad", "ctx": "thread", "op": "dump", "ok": true, "i": 3, "nodes": 68, "ms": 66.9, "capped": false, "types": null}
+{"app": "notepad", "ctx": "thread", "op": "dump", "ok": true, "i": 4, "nodes": 68, "ms": 60.9, "capped": false, "types": null}
+{"app": "notepad", "ctx": "thread", "op": "dump", "ok": true, "i": 5, "nodes": 68, "ms": 60.4, "capped": false, "types": null}
+{"app": "notepad", "ctx": "thread", "op": "dump", "ok": true, "i": 6, "nodes": 68, "ms": 60.1, "capped": false, "types": null}
+{"app": "notepad", "ctx": "thread", "op": "dump", "ok": true, "i": 7, "nodes": 68, "ms": 63.1, "capped": false, "types": null}
+{"app": "notepad", "ctx": "thread", "op": "dump", "ok": true, "i": 8, "nodes": 68, "ms": 62.2, "capped": false, "types": null}
+{"app": "notepad", "ctx": "thread", "op": "dump", "ok": true, "i": 9, "nodes": 68, "ms": 62.7, "capped": false, "types": null}
+{"app": "notepad", "ctx": "thread", "op": "dump", "ok": true, "i": 10, "nodes": 68, "ms": 62.1, "capped": false, "types": null}
+{"app": "notepad", "ctx": "proc", "op": "dump", "ok": true, "i": 0, "nodes": 68, "ms": 69.7, "capped": false, "types": {"50000": 20, "50006": 1, "50008": 1, "50010": 2, "50011": 4, "50012": 1, "50018": 1, "50019": 1, "50020": 24, "50030": 1, "50032": 2, "50033": 9, "50037": 1}}
+{"app": "notepad", "ctx": "proc", "op": "dump", "ok": true, "i": 1, "nodes": 68, "ms": 61.8, "capped": false, "types": null}
+{"app": "notepad", "ctx": "proc", "op": "dump", "ok": true, "i": 2, "nodes": 68, "ms": 63.6, "capped": false, "types": null}
+{"app": "notepad", "ctx": "default", "op": "dump", "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 1.1}
+{"app": "notepad", "ctx": "thread", "op": "setvalue", "i": 0, "ok": true, "set_ms": 2044.2, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "thread", "op": "setvalue", "i": 1, "ok": true, "set_ms": 2042.5, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "thread", "op": "setvalue", "i": 2, "ok": true, "set_ms": 2014.1, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "thread", "op": "setvalue", "i": 3, "ok": true, "set_ms": 2009.3, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "thread", "op": "setvalue", "i": 4, "ok": true, "set_ms": 2010.0, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "thread", "op": "setvalue", "i": 5, "ok": true, "set_ms": 1997.3, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "thread", "op": "setvalue", "i": 6, "ok": true, "set_ms": 2005.3, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "thread", "op": "setvalue", "i": 7, "ok": true, "set_ms": 2012.1, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "thread", "op": "setvalue", "i": 8, "ok": true, "set_ms": 2009.4, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "thread", "op": "setvalue", "i": 9, "ok": true, "set_ms": 2000.6, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "proc", "op": "setvalue", "i": 0, "ok": true, "set_ms": 2007.0, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "proc", "op": "setvalue", "i": 1, "ok": true, "set_ms": 2013.2, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "proc", "op": "setvalue", "i": 2, "ok": true, "set_ms": 2013.8, "readback": true, "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "notepad", "ctx": "default", "op": "setvalue", "i": 0, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.4}
+{"app": "notepad", "ctx": "default", "op": "setvalue", "i": 1, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.5}
+{"app": "notepad", "ctx": "default", "op": "setvalue", "i": 2, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.5}
+{"app": "notepad", "op": "picture-after-set", "sigma": 6.88, "hash": "423c7de1e29aa0fd"}
+{"app": "notepad", "ctx": "thread", "op": "press", "pixels_changed": true, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "Microsoft.UI.Content.PopupWindowSiteBridge", "Notepad"], "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111}
+{"app": "notepad", "ctx": "proc", "op": "press", "pixels_changed": true, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "Microsoft.UI.Content.PopupWindowSiteBridge", "Notepad"], "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 54, "nodes_after": 111}
+{"app": "notepad", "ctx": "default", "op": "press", "pixels_changed": false, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "Microsoft.UI.Content.PopupWindowSiteBridge", "Notepad"], "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.9}
+{"app": "paint", "ctx": "thread", "op": "dump", "ok": true, "i": 0, "nodes": 232, "ms": 336.7, "capped": false, "types": {"50000": 65, "50003": 1, "50004": 2, "50006": 46, "50007": 53, "50008": 2, "50010": 2, "50011": 4, "50013": 4, "50014": 1, "50015": 3, "50020": 27, "50025": 1, "50026": 10, "50027": 4, "50032": 1, "50033": 5, "50037": 1}}
+{"app": "paint", "ctx": "thread", "op": "dump", "ok": true, "i": 1, "nodes": 232, "ms": 215.5, "capped": false, "types": null}
+{"app": "paint", "ctx": "thread", "op": "dump", "ok": true, "i": 2, "nodes": 232, "ms": 201.8, "capped": false, "types": null}
+{"app": "paint", "ctx": "thread", "op": "dump", "ok": true, "i": 3, "nodes": 232, "ms": 185.2, "capped": false, "types": null}
+{"app": "paint", "ctx": "thread", "op": "dump", "ok": true, "i": 4, "nodes": 232, "ms": 192.7, "capped": false, "types": null}
+{"app": "paint", "ctx": "thread", "op": "dump", "ok": true, "i": 5, "nodes": 232, "ms": 213.5, "capped": false, "types": null}
+{"app": "paint", "ctx": "thread", "op": "dump", "ok": true, "i": 6, "nodes": 232, "ms": 208.5, "capped": false, "types": null}
+{"app": "paint", "ctx": "thread", "op": "dump", "ok": true, "i": 7, "nodes": 232, "ms": 214.5, "capped": false, "types": null}
+{"app": "paint", "ctx": "thread", "op": "dump", "ok": true, "i": 8, "nodes": 232, "ms": 178.6, "capped": false, "types": null}
+{"app": "paint", "ctx": "thread", "op": "dump", "ok": true, "i": 9, "nodes": 232, "ms": 177.3, "capped": false, "types": null}
+{"app": "paint", "ctx": "thread", "op": "dump", "ok": true, "i": 10, "nodes": 232, "ms": 173.4, "capped": false, "types": null}
+{"app": "paint", "ctx": "proc", "op": "dump", "ok": true, "i": 0, "nodes": 232, "ms": 194.9, "capped": false, "types": {"50000": 65, "50003": 1, "50004": 2, "50006": 46, "50007": 53, "50008": 2, "50010": 2, "50011": 4, "50013": 4, "50014": 1, "50015": 3, "50020": 27, "50025": 1, "50026": 10, "50027": 4, "50032": 1, "50033": 5, "50037": 1}}
+{"app": "paint", "ctx": "proc", "op": "dump", "ok": true, "i": 1, "nodes": 232, "ms": 190.0, "capped": false, "types": null}
+{"app": "paint", "ctx": "proc", "op": "dump", "ok": true, "i": 2, "nodes": 232, "ms": 194.0, "capped": false, "types": null}
+{"app": "paint", "ctx": "default", "op": "dump", "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.4}
+{"app": "paint", "ctx": "thread", "op": "press", "pixels_changed": true, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "Microsoft.UI.Content.PopupWindowSiteBridge", "MSPaintApp"], "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 230, "nodes_after": 284}
+{"app": "paint", "ctx": "proc", "op": "press", "pixels_changed": true, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "Microsoft.UI.Content.PopupWindowSiteBridge", "MSPaintApp"], "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 230, "nodes_after": 284}
+{"app": "paint", "ctx": "default", "op": "press", "pixels_changed": false, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "Microsoft.UI.Content.PopupWindowSiteBridge", "MSPaintApp"], "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.4}
+{"app": "libreoffice", "ctx": "thread", "op": "dump", "ok": true, "i": 0, "nodes": 198, "ms": 331.4, "capped": false, "types": {"50000": 61, "50003": 3, "50004": 3, "50010": 2, "50011": 13, "50014": 2, "50017": 1, "50018": 1, "50019": 1, "50020": 12, "50021": 8, "50025": 53, "50030": 1, "50031": 19, "50032": 1, "50036": 1, "50037": 1, "50038": 15}}
+{"app": "libreoffice", "ctx": "thread", "op": "dump", "ok": true, "i": 1, "nodes": 198, "ms": 267.7, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "thread", "op": "dump", "ok": true, "i": 2, "nodes": 198, "ms": 264.9, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "thread", "op": "dump", "ok": true, "i": 3, "nodes": 198, "ms": 257.1, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "thread", "op": "dump", "ok": true, "i": 4, "nodes": 198, "ms": 264.1, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "thread", "op": "dump", "ok": true, "i": 5, "nodes": 198, "ms": 264.6, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "thread", "op": "dump", "ok": true, "i": 6, "nodes": 198, "ms": 263.6, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "thread", "op": "dump", "ok": true, "i": 7, "nodes": 198, "ms": 265.9, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "thread", "op": "dump", "ok": true, "i": 8, "nodes": 198, "ms": 259.3, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "thread", "op": "dump", "ok": true, "i": 9, "nodes": 198, "ms": 261.2, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "thread", "op": "dump", "ok": true, "i": 10, "nodes": 198, "ms": 264.3, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "proc", "op": "dump", "ok": true, "i": 0, "nodes": 198, "ms": 247.8, "capped": false, "types": {"50000": 61, "50003": 3, "50004": 3, "50010": 2, "50011": 13, "50014": 2, "50017": 1, "50018": 1, "50019": 1, "50020": 12, "50021": 8, "50025": 53, "50030": 1, "50031": 19, "50032": 1, "50036": 1, "50037": 1, "50038": 15}}
+{"app": "libreoffice", "ctx": "proc", "op": "dump", "ok": true, "i": 1, "nodes": 198, "ms": 267.8, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "proc", "op": "dump", "ok": true, "i": 2, "nodes": 198, "ms": 215.2, "capped": false, "types": null}
+{"app": "libreoffice", "ctx": "default", "op": "dump", "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.3}
+{"app": "libreoffice", "ctx": "thread", "op": "setvalue", "i": 0, "ok": true, "set_ms": 2049.4, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "thread", "op": "setvalue", "i": 1, "ok": true, "set_ms": 2015.6, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "thread", "op": "setvalue", "i": 2, "ok": true, "set_ms": 2015.8, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "thread", "op": "setvalue", "i": 3, "ok": true, "set_ms": 2017.0, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "thread", "op": "setvalue", "i": 4, "ok": true, "set_ms": 2018.2, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "thread", "op": "setvalue", "i": 5, "ok": true, "set_ms": 2010.1, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "thread", "op": "setvalue", "i": 6, "ok": true, "set_ms": 2022.5, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "thread", "op": "setvalue", "i": 7, "ok": true, "set_ms": 2019.9, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "thread", "op": "setvalue", "i": 8, "ok": true, "set_ms": 2021.7, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "thread", "op": "setvalue", "i": 9, "ok": true, "set_ms": 2019.9, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "proc", "op": "setvalue", "i": 0, "ok": true, "set_ms": 2020.2, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "proc", "op": "setvalue", "i": 1, "ok": true, "set_ms": 2010.2, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "proc", "op": "setvalue", "i": 2, "ok": true, "set_ms": 2013.6, "readback": true, "control_type": 50004, "patterns": ["Value", "Invoke"]}
+{"app": "libreoffice", "ctx": "default", "op": "setvalue", "i": 0, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.5}
+{"app": "libreoffice", "ctx": "default", "op": "setvalue", "i": 1, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.4}
+{"app": "libreoffice", "ctx": "default", "op": "setvalue", "i": 2, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.4}
+{"app": "libreoffice", "op": "picture-after-set", "sigma": 39.99, "hash": "8992fe08f537709e"}
+{"app": "libreoffice", "ctx": "thread", "op": "press", "pixels_changed": true, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "SALTMPSUBFRAME", "SysShadow", "SALFRAME"], "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232}
+{"app": "libreoffice", "ctx": "proc", "op": "press", "pixels_changed": true, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "SALTMPSUBFRAME", "SysShadow", "SALFRAME"], "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 192, "nodes_after": 232}
+{"app": "libreoffice", "ctx": "default", "op": "press", "pixels_changed": true, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "SALFRAME"], "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.4}
+{"app": "chrome", "ctx": "thread", "op": "dump", "ok": true, "i": 0, "nodes": 195, "ms": 200.1, "capped": false, "types": {"50000": 45, "50004": 2, "50015": 2, "50018": 1, "50019": 1, "50020": 58, "50021": 1, "50026": 5, "50030": 6, "50032": 1, "50033": 72, "50038": 1}}
+{"app": "chrome", "ctx": "thread", "op": "dump", "ok": true, "i": 1, "nodes": 195, "ms": 171.6, "capped": false, "types": null}
+{"app": "chrome", "ctx": "thread", "op": "dump", "ok": true, "i": 2, "nodes": 195, "ms": 113.4, "capped": false, "types": null}
+{"app": "chrome", "ctx": "thread", "op": "dump", "ok": true, "i": 3, "nodes": 195, "ms": 130.8, "capped": false, "types": null}
+{"app": "chrome", "ctx": "thread", "op": "dump", "ok": true, "i": 4, "nodes": 195, "ms": 124.2, "capped": false, "types": null}
+{"app": "chrome", "ctx": "thread", "op": "dump", "ok": true, "i": 5, "nodes": 195, "ms": 126.0, "capped": false, "types": null}
+{"app": "chrome", "ctx": "thread", "op": "dump", "ok": true, "i": 6, "nodes": 195, "ms": 160.3, "capped": false, "types": null}
+{"app": "chrome", "ctx": "thread", "op": "dump", "ok": true, "i": 7, "nodes": 195, "ms": 172.7, "capped": false, "types": null}
+{"app": "chrome", "ctx": "thread", "op": "dump", "ok": true, "i": 8, "nodes": 195, "ms": 154.6, "capped": false, "types": null}
+{"app": "chrome", "ctx": "thread", "op": "dump", "ok": true, "i": 9, "nodes": 195, "ms": 161.1, "capped": false, "types": null}
+{"app": "chrome", "ctx": "thread", "op": "dump", "ok": true, "i": 10, "nodes": 195, "ms": 124.7, "capped": false, "types": null}
+{"app": "chrome", "ctx": "proc", "op": "dump", "ok": true, "i": 0, "nodes": 195, "ms": 133.5, "capped": false, "types": {"50000": 45, "50004": 2, "50015": 2, "50018": 1, "50019": 1, "50020": 58, "50021": 1, "50026": 5, "50030": 6, "50032": 1, "50033": 72, "50038": 1}}
+{"app": "chrome", "ctx": "proc", "op": "dump", "ok": true, "i": 1, "nodes": 195, "ms": 127.3, "capped": false, "types": null}
+{"app": "chrome", "ctx": "proc", "op": "dump", "ok": true, "i": 2, "nodes": 195, "ms": 114.5, "capped": false, "types": null}
+{"app": "chrome", "ctx": "default", "op": "dump", "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.4}
+{"app": "chrome", "ctx": "thread", "op": "setvalue", "i": 0, "ok": true, "set_ms": 2013.7, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "thread", "op": "setvalue", "i": 1, "ok": true, "set_ms": 2009.8, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "thread", "op": "setvalue", "i": 2, "ok": true, "set_ms": 2013.0, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "thread", "op": "setvalue", "i": 3, "ok": true, "set_ms": 2004.0, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "thread", "op": "setvalue", "i": 4, "ok": true, "set_ms": 2012.7, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "thread", "op": "setvalue", "i": 5, "ok": true, "set_ms": 2005.3, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "thread", "op": "setvalue", "i": 6, "ok": true, "set_ms": 2004.5, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "thread", "op": "setvalue", "i": 7, "ok": true, "set_ms": 2014.7, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "thread", "op": "setvalue", "i": 8, "ok": true, "set_ms": 2000.3, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "thread", "op": "setvalue", "i": 9, "ok": true, "set_ms": 2002.4, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "proc", "op": "setvalue", "i": 0, "ok": true, "set_ms": 2009.4, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "proc", "op": "setvalue", "i": 1, "ok": true, "set_ms": 1999.2, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "proc", "op": "setvalue", "i": 2, "ok": true, "set_ms": 2007.8, "readback": true, "control_type": 50004, "patterns": ["Value", "Text"]}
+{"app": "chrome", "ctx": "default", "op": "setvalue", "i": 0, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.4}
+{"app": "chrome", "ctx": "default", "op": "setvalue", "i": 1, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.9}
+{"app": "chrome", "ctx": "default", "op": "setvalue", "i": 2, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.5}
+{"app": "chrome", "op": "picture-after-set", "sigma": 69.71, "hash": "d6d55b463dd20098"}
+{"app": "chrome", "ctx": "thread", "op": "press", "clicks_before": 0, "clicks_after": 1, "ok": true, "pattern": "Invoke", "control_type": 50000, "nodes_before": 80, "nodes_after": 195}
+{"app": "vscode", "ctx": "thread", "op": "dump", "ok": true, "i": 0, "nodes": 243, "ms": 246.5, "capped": false, "types": {"50000": 31, "50004": 1, "50007": 7, "50008": 1, "50010": 1, "50011": 7, "50017": 1, "50018": 2, "50019": 6, "50020": 42, "50021": 7, "50026": 121, "50030": 2, "50032": 1, "50033": 13}}
+{"app": "vscode", "ctx": "thread", "op": "dump", "ok": true, "i": 1, "nodes": 243, "ms": 182.6, "capped": false, "types": null}
+{"app": "vscode", "ctx": "thread", "op": "dump", "ok": true, "i": 2, "nodes": 243, "ms": 160.4, "capped": false, "types": null}
+{"app": "vscode", "ctx": "thread", "op": "dump", "ok": true, "i": 3, "nodes": 243, "ms": 239.1, "capped": false, "types": null}
+{"app": "vscode", "ctx": "thread", "op": "dump", "ok": true, "i": 4, "nodes": 243, "ms": 187.0, "capped": false, "types": null}
+{"app": "vscode", "ctx": "thread", "op": "dump", "ok": true, "i": 5, "nodes": 245, "ms": 319.8, "capped": false, "types": null}
+{"app": "vscode", "ctx": "thread", "op": "dump", "ok": true, "i": 6, "nodes": 245, "ms": 174.7, "capped": false, "types": null}
+{"app": "vscode", "ctx": "thread", "op": "dump", "ok": true, "i": 7, "nodes": 245, "ms": 170.5, "capped": false, "types": null}
+{"app": "vscode", "ctx": "thread", "op": "dump", "ok": true, "i": 8, "nodes": 245, "ms": 166.0, "capped": false, "types": null}
+{"app": "vscode", "ctx": "thread", "op": "dump", "ok": true, "i": 9, "nodes": 245, "ms": 157.3, "capped": false, "types": null}
+{"app": "vscode", "ctx": "thread", "op": "dump", "ok": true, "i": 10, "nodes": 245, "ms": 168.1, "capped": false, "types": null}
+{"app": "vscode", "ctx": "proc", "op": "dump", "ok": true, "i": 0, "nodes": 245, "ms": 117.1, "capped": false, "types": {"50000": 32, "50004": 1, "50007": 7, "50008": 1, "50010": 1, "50011": 7, "50017": 1, "50018": 2, "50019": 6, "50020": 42, "50021": 7, "50026": 122, "50030": 2, "50032": 1, "50033": 13}}
+{"app": "vscode", "ctx": "proc", "op": "dump", "ok": true, "i": 1, "nodes": 245, "ms": 106.9, "capped": false, "types": null}
+{"app": "vscode", "ctx": "proc", "op": "dump", "ok": true, "i": 2, "nodes": 245, "ms": 111.4, "capped": false, "types": null}
+{"app": "vscode", "ctx": "default", "op": "dump", "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.4}
+{"app": "vscode", "ctx": "thread", "op": "setvalue", "i": 0, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "thread", "op": "setvalue", "i": 1, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "thread", "op": "setvalue", "i": 2, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "thread", "op": "setvalue", "i": 3, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "thread", "op": "setvalue", "i": 4, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "thread", "op": "setvalue", "i": 5, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "thread", "op": "setvalue", "i": 6, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "thread", "op": "setvalue", "i": 7, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "thread", "op": "setvalue", "i": 8, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "thread", "op": "setvalue", "i": 9, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "proc", "op": "setvalue", "i": 0, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "proc", "op": "setvalue", "i": 1, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "proc", "op": "setvalue", "i": 2, "ok": false, "stage": "SetValue", "hr": "0x80131509", "control_type": 50030, "patterns": ["Value", "Text"]}
+{"app": "vscode", "ctx": "default", "op": "setvalue", "i": 0, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.8}
+{"app": "vscode", "ctx": "default", "op": "setvalue", "i": 1, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.5}
+{"app": "vscode", "ctx": "default", "op": "setvalue", "i": 2, "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.3}
+{"app": "vscode", "op": "picture-after-set", "sigma": 26.02, "hash": "6831ff1dbf8f86e2"}
+{"app": "vscode", "ctx": "thread", "op": "press", "pixels_changed": true, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "Chrome_WidgetWin_1"], "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326}
+{"app": "vscode", "ctx": "proc", "op": "press", "pixels_changed": true, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "Chrome_WidgetWin_1"], "ok": true, "pattern": "ExpandCollapse", "control_type": 50011, "nodes_before": 231, "nodes_after": 326}
+{"app": "vscode", "ctx": "default", "op": "press", "pixels_changed": false, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "Chrome_WidgetWin_1"], "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.9}
+{"app": "explorer-separate", "ctx": "thread", "op": "dump", "ok": true, "i": 0, "nodes": 183, "ms": 286.9, "capped": false, "types": {"50000": 49, "50004": 8, "50006": 11, "50007": 1, "50008": 2, "50010": 1, "50011": 1, "50013": 2, "50014": 2, "50017": 1, "50018": 1, "50019": 1, "50020": 33, "50023": 1, "50024": 19, "50026": 14, "50027": 2, "50031": 14, "50032": 1, "50033": 14, "50034": 1, "50037": 1, "50040": 3}}
+{"app": "explorer-separate", "ctx": "thread", "op": "dump", "ok": true, "i": 1, "nodes": 183, "ms": 200.9, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "thread", "op": "dump", "ok": true, "i": 2, "nodes": 183, "ms": 253.6, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "thread", "op": "dump", "ok": true, "i": 3, "nodes": 183, "ms": 205.0, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "thread", "op": "dump", "ok": true, "i": 4, "nodes": 183, "ms": 208.9, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "thread", "op": "dump", "ok": true, "i": 5, "nodes": 183, "ms": 204.1, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "thread", "op": "dump", "ok": true, "i": 6, "nodes": 183, "ms": 233.0, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "thread", "op": "dump", "ok": true, "i": 7, "nodes": 183, "ms": 201.1, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "thread", "op": "dump", "ok": true, "i": 8, "nodes": 183, "ms": 199.3, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "thread", "op": "dump", "ok": true, "i": 9, "nodes": 183, "ms": 196.8, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "thread", "op": "dump", "ok": true, "i": 10, "nodes": 183, "ms": 204.3, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "proc", "op": "dump", "ok": true, "i": 0, "nodes": 183, "ms": 203.0, "capped": false, "types": {"50000": 49, "50004": 8, "50006": 11, "50007": 1, "50008": 2, "50010": 1, "50011": 1, "50013": 2, "50014": 2, "50017": 1, "50018": 1, "50019": 1, "50020": 33, "50023": 1, "50024": 19, "50026": 14, "50027": 2, "50031": 14, "50032": 1, "50033": 14, "50034": 1, "50037": 1, "50040": 3}}
+{"app": "explorer-separate", "ctx": "proc", "op": "dump", "ok": true, "i": 1, "nodes": 183, "ms": 198.0, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "proc", "op": "dump", "ok": true, "i": 2, "nodes": 183, "ms": 195.8, "capped": false, "types": null}
+{"app": "explorer-separate", "ctx": "default", "op": "dump", "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.6}
+{"app": "explorer-separate", "ctx": "thread", "op": "press", "pixels_changed": false, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "CabinetWClass"], "ok": false, "stage": "find", "err": "no element named Home"}
+{"app": "explorer-separate", "ctx": "proc", "op": "press", "pixels_changed": false, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "CabinetWClass"], "ok": false, "stage": "find", "err": "no element named Home"}
+{"app": "explorer-separate", "ctx": "default", "op": "press", "pixels_changed": false, "hidden_classes": ["UAC_InputIndicatorOverlayWnd", "CabinetWClass"], "ok": false, "stage": "ElementFromHandle", "hr": "0x80040201", "ms": 0.5}
