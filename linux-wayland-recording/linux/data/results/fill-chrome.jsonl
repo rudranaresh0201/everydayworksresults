@@ -1,0 +1,15 @@
+{"kind": "script", "rep": 1, "inserts": 6, "fields": 6, "span_ms": 11.7, "field_focus_changes": 0, "texts": ["fillvalue5", "fillvalue4", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue0"]}
+{"kind": "script", "rep": 2, "inserts": 6, "fields": 6, "span_ms": 10.7, "field_focus_changes": 0, "texts": ["fillvalue0", "fillvalue4", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue5"]}
+{"kind": "script", "rep": 3, "inserts": 6, "fields": 6, "span_ms": 11.8, "field_focus_changes": 0, "texts": ["fillvalue3", "fillvalue1", "fillvalue2", "fillvalue4", "fillvalue0", "fillvalue5"]}
+{"kind": "script", "rep": 4, "inserts": 6, "fields": 6, "span_ms": 7.9, "field_focus_changes": 0, "texts": ["fillvalue3", "fillvalue2", "fillvalue4", "fillvalue5", "fillvalue0", "fillvalue1"]}
+{"kind": "script", "rep": 5, "inserts": 6, "fields": 6, "span_ms": 12.6, "field_focus_changes": 0, "texts": ["fillvalue5", "fillvalue4", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue0"]}
+{"kind": "script", "rep": 6, "inserts": 6, "fields": 6, "span_ms": 11.1, "field_focus_changes": 0, "texts": ["fillvalue0", "fillvalue4", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue5"]}
+{"kind": "script", "rep": 7, "inserts": 6, "fields": 6, "span_ms": 9.6, "field_focus_changes": 0, "texts": ["fillvalue3", "fillvalue1", "fillvalue2", "fillvalue4", "fillvalue0", "fillvalue5"]}
+{"kind": "script", "rep": 8, "inserts": 6, "fields": 6, "span_ms": 9.3, "field_focus_changes": 0, "texts": ["fillvalue2", "fillvalue3", "fillvalue4", "fillvalue0", "fillvalue1", "fillvalue5"]}
+{"kind": "script", "rep": 9, "inserts": 6, "fields": 6, "span_ms": 7.3, "field_focus_changes": 0, "texts": ["fillvalue5", "fillvalue3", "fillvalue4", "fillvalue2", "fillvalue0", "fillvalue1"]}
+{"kind": "script", "rep": 10, "inserts": 6, "fields": 6, "span_ms": 11.9, "field_focus_changes": 0, "texts": ["fillvalue0", "fillvalue4", "fillvalue5", "fillvalue3", "fillvalue2", "fillvalue1"]}
+{"kind": "tabbing", "rep": 0, "inserts": 3, "fields": 3, "span_ms": 81.9, "field_focus_changes": 3}
+{"kind": "tabbing", "rep": 1, "inserts": 3, "fields": 3, "span_ms": 82.1, "field_focus_changes": 3}
+{"kind": "tabbing", "rep": 2, "inserts": 3, "fields": 3, "span_ms": 82.4, "field_focus_changes": 3}
+{"kind": "tabbing", "rep": 3, "inserts": 3, "fields": 3, "span_ms": 65.8, "field_focus_changes": 3}
+{"kind": "tabbing", "rep": 4, "inserts": 3, "fields": 3, "span_ms": 83.2, "field_focus_changes": 3}

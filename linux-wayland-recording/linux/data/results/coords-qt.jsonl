@@ -1,0 +1,4 @@
+{"app": "qt", "pos": "start", "truth_logical": [721.6, 427.2, 120.0, 60.0], "screen": null, "window": null, "frame_screen": null, "frame_window": null, "frame_png_size": [1536, 864], "scale_k": 1.25}
+{"app": "qt", "pos": "maximised", "truth_logical": [217.6, 190.4, 120.0, 60.0], "screen": null, "window": null, "frame_screen": null, "frame_window": null, "frame_png_size": [1536, 864], "scale_k": 1.25}
+{"app": "qt", "pos": "dragged-1", "truth_logical": [438.4, 393.6, 120.0, 60.0], "screen": null, "window": null, "frame_screen": null, "frame_window": null, "frame_png_size": [1536, 864], "scale_k": 1.25}
+{"app": "qt", "pos": "dragged-2", "truth_logical": [798.4, 573.6, 120.0, 60.0], "screen": null, "window": null, "frame_screen": null, "frame_window": null, "frame_png_size": [1536, 864], "scale_k": 1.25}

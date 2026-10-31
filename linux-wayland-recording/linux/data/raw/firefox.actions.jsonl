@@ -1,0 +1,29 @@
+{"event": "app_up", "s": 1.55, "name": "Firefox", "pid": 68180}
+{"event": "geom", "frame": [0, 0, 1468, 832], "origin": [67.5, 32.0], "screen": [1536, 864], "ext_screen": [0, 0, 1468, 832], "frame_states": ["active", "enabled", "focusable", "opaque", "resizable", "sensitive", "showing", "visible"]}
+{"action": "toolbar", "rep": 0, "t0": 7512.4031, "t1": 7513.5266, "err": null}
+{"action": "toolbar", "rep": 1, "t0": 7515.0626, "t1": 7516.1936, "err": null}
+{"action": "toolbar", "rep": 2, "t0": 7517.2072, "t1": 7518.346, "err": null}
+{"sub": "typing", "t": 7520.276903656}
+{"action": "type", "rep": 0, "t0": 7519.3562, "t1": 7521.2445, "err": null}
+{"sub": "typing", "t": 7523.859838438}
+{"action": "type", "rep": 1, "t0": 7522.9357, "t1": 7524.8249, "err": null}
+{"sub": "typing", "t": 7526.754756864}
+{"action": "type", "rep": 2, "t0": 7525.831, "t1": 7527.7222, "err": null}
+{"action": "menu", "rep": 0, "t0": 7528.7322, "t1": 7531.5284, "err": null}
+{"action": "menu", "rep": 1, "t0": 7533.1153, "t1": 7535.8816, "err": null}
+{"action": "menu", "rep": 2, "t0": 7536.889, "t1": 7539.7014, "err": null}
+{"action": "right", "rep": 0, "t0": 7540.7144, "t1": 7542.1049, "err": null}
+{"action": "right", "rep": 1, "t0": 7543.6428, "t1": 7545.0478, "err": null}
+{"action": "right", "rep": 2, "t0": 7546.0543, "t1": 7547.4475, "err": null}
+{"action": "select", "rep": 0, "t0": 7548.4603, "t1": 7549.8726, "err": null}
+{"action": "select", "rep": 1, "t0": 7551.4071, "t1": 7552.8198, "err": null}
+{"action": "select", "rep": 2, "t0": 7553.8326, "t1": 7555.249, "err": null}
+{"action": "check", "rep": 0, "t0": 7556.2568, "t1": 7556.5806, "err": null}
+{"action": "check", "rep": 1, "t0": 7558.1173, "t1": 7558.4433, "err": null}
+{"action": "check", "rep": 2, "t0": 7559.4522, "t1": 7559.7776, "err": null}
+{"action": "scroll", "rep": 0, "t0": 7560.7884, "t1": 7562.3186, "err": null}
+{"action": "scroll", "rep": 1, "t0": 7563.8561, "t1": 7565.3817, "err": null}
+{"action": "scroll", "rep": 2, "t0": 7566.3888, "t1": 7567.9148, "err": null}
+{"action": "save", "rep": 0, "t0": 7568.9292, "t1": 7571.4454, "err": null}
+{"action": "save", "rep": 1, "t0": 7572.986, "t1": 7575.5655, "err": null}
+{"action": "save", "rep": 2, "t0": 7576.5734, "t1": 7579.1282, "err": null}

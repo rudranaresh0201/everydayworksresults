@@ -1,0 +1,10 @@
+{"cond": "click-letters", "active": true, "key_events": 0}
+{"cond": "click-letters", "active": true, "key_events": 0}
+{"cond": "click-letters", "active": true, "key_events": 0}
+{"cond": "click-letters", "active": true, "key_events": 0}
+{"cond": "click-letters", "active": true, "key_events": 0}
+{"cond": "click-letters", "active": true, "key_events": 0}
+{"cond": "click-letters", "active": true, "key_events": 0}
+{"cond": "click-letters", "active": true, "key_events": 0}
+{"cond": "click-letters", "active": true, "key_events": 0}
+{"cond": "click-letters", "active": true, "key_events": 0}

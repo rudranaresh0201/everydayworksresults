@@ -1,0 +1,25 @@
+{"kind": "script", "rep": 1, "inserts": 7, "fields": 7, "span_ms": 67.6, "field_focus_changes": 0, "texts": ["fillvalue5", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue4", "fillvalue0", "￼"]}
+{"kind": "script", "rep": 2, "inserts": 7, "fields": 7, "span_ms": 277.1, "field_focus_changes": 0, "texts": ["fillvalue5", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue4", "fillvalue0", "￼"]}
+{"kind": "script", "rep": 3, "inserts": 7, "fields": 7, "span_ms": 435.1, "field_focus_changes": 0, "texts": ["fillvalue5", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue4", "fillvalue0", "￼"]}
+{"kind": "script", "rep": 4, "inserts": 7, "fields": 7, "span_ms": 673.5, "field_focus_changes": 0, "texts": ["fillvalue5", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue4", "fillvalue0", "￼"]}
+{"kind": "script", "rep": 5, "inserts": 7, "fields": 7, "span_ms": 185.4, "field_focus_changes": 0, "texts": ["￼", "fillvalue5", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue4", "fillvalue0"]}
+{"kind": "script", "rep": 6, "inserts": 7, "fields": 7, "span_ms": 15.0, "field_focus_changes": 0, "texts": ["￼", "fillvalue5", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue4", "fillvalue0"]}
+{"kind": "script", "rep": 7, "inserts": 7, "fields": 7, "span_ms": 135.4, "field_focus_changes": 0, "texts": ["fillvalue5", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue4", "fillvalue0", "￼"]}
+{"kind": "script", "rep": 8, "inserts": 7, "fields": 7, "span_ms": 307.5, "field_focus_changes": 0, "texts": ["fillvalue5", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue4", "fillvalue0", "￼"]}
+{"kind": "script", "rep": 9, "inserts": 7, "fields": 7, "span_ms": 477.5, "field_focus_changes": 0, "texts": ["fillvalue5", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue4", "fillvalue0", "￼"]}
+{"kind": "script", "rep": 10, "inserts": 7, "fields": 7, "span_ms": 660.9, "field_focus_changes": 0, "texts": ["fillvalue5", "fillvalue3", "fillvalue2", "fillvalue1", "fillvalue4", "fillvalue0", "￼"]}
+{"kind": "tabbing", "rep": 0, "inserts": 3, "fields": 3, "span_ms": 76.9, "field_focus_changes": 3}
+{"kind": "tabbing", "rep": 1, "inserts": 4, "fields": 4, "span_ms": 135.7, "field_focus_changes": 3}
+{"kind": "tabbing", "rep": 2, "inserts": 4, "fields": 4, "span_ms": 249.3, "field_focus_changes": 3}
+{"kind": "tabbing", "rep": 3, "inserts": 4, "fields": 4, "span_ms": 427.1, "field_focus_changes": 3}
+{"kind": "tabbing", "rep": 4, "inserts": 4, "fields": 4, "span_ms": 565.1, "field_focus_changes": 3}
+{"kind": "autofill", "rep": 0, "inserts": 8, "fields": 8, "span_ms": 335.1, "field_focus_changes": 2, "order": ["Habit fill p", "Country", "City", "Street", "Last name", "Postcode", "First name", ""]}
+{"kind": "autofill", "rep": 1, "inserts": 3, "fields": 2, "span_ms": 1056.7, "field_focus_changes": 2, "order": ["Habit fill p", "", ""]}
+{"kind": "autofill", "rep": 2, "inserts": 8, "fields": 8, "span_ms": 784.1, "field_focus_changes": 2, "order": ["Habit fill p", "City", "Country", "Street", "First name", "Last name", "Postcode", ""]}
+{"kind": "autofill", "rep": 3, "inserts": 2, "fields": 2, "span_ms": 526.6, "field_focus_changes": 2, "order": ["Habit fill p", ""]}
+{"kind": "autofill", "rep": 4, "inserts": 8, "fields": 8, "span_ms": 255.0, "field_focus_changes": 2, "order": ["Habit fill p", "City", "Country", "Street", "First name", "Last name", "Postcode", ""]}
+{"kind": "autofill", "rep": 5, "inserts": 3, "fields": 2, "span_ms": 1086.5, "field_focus_changes": 2, "order": ["Habit fill p", "", ""]}
+{"kind": "autofill", "rep": 6, "inserts": 8, "fields": 8, "span_ms": 835.3, "field_focus_changes": 2, "order": ["Habit fill p", "City", "Country", "Street", "First name", "Last name", "Postcode", ""]}
+{"kind": "autofill", "rep": 7, "inserts": 2, "fields": 2, "span_ms": 579.3, "field_focus_changes": 2, "order": ["Habit fill p", ""]}
+{"kind": "autofill", "rep": 8, "inserts": 8, "fields": 8, "span_ms": 304.8, "field_focus_changes": 2, "order": ["Habit fill p", "City", "Country", "Street", "First name", "Last name", "Postcode", ""]}
+{"kind": "autofill", "rep": 9, "inserts": 3, "fields": 2, "span_ms": 1104.6, "field_focus_changes": 2, "order": ["Habit fill p", "", ""]}

@@ -1,0 +1,35 @@
+{"event": "app_up", "s": 0.52, "name": "gnome-text-editor", "pid": 55234}
+{"event": "geom", "frame": [0, 0, 1469, 832], "origin": [67.0, 32.0], "screen": [1536, 864], "ext_screen": [0, 0, 1469, 832], "frame_states": ["active", "sensitive", "showing", "visible"]}
+{"action": "toolbar", "rep": 0, "t0": 6571.1749, "t1": 6572.3705, "err": null}
+{"action": "toolbar", "rep": 1, "t0": 6574.1105, "t1": 6575.3335, "err": null}
+{"action": "toolbar", "rep": 2, "t0": 6576.3484, "t1": 6577.5491, "err": null}
+{"sub": "typing", "t": 6579.477298204}
+{"action": "type", "rep": 0, "t0": 6578.5641, "t1": 6580.4509, "err": null}
+{"sub": "typing", "t": 6582.903960993}
+{"action": "type", "rep": 1, "t0": 6581.9885, "t1": 6583.8715, "err": null}
+{"sub": "typing", "t": 6585.794844572}
+{"action": "type", "rep": 2, "t0": 6584.8799, "t1": 6586.7697, "err": null}
+{"action": "menu", "rep": 0, "t0": 6587.7819, "t1": 6590.5535, "err": null}
+{"action": "menu", "rep": 1, "t0": 6592.2936, "t1": 6595.0629, "err": null}
+{"action": "menu", "rep": 2, "t0": 6596.0738, "t1": 6598.8353, "err": null}
+{"action": "right", "rep": 0, "t0": 6599.85, "t1": 6601.2201, "err": null}
+{"action": "right", "rep": 1, "t0": 6602.7586, "t1": 6604.1562, "err": null}
+{"action": "right", "rep": 2, "t0": 6605.1718, "t1": 6606.5441, "err": null}
+{"action": "select", "rep": 0, "t0": 6607.553, "t1": 6608.9558, "err": null}
+{"action": "select", "rep": 1, "t0": 6610.4943, "t1": 6611.9013, "err": null}
+{"action": "select", "rep": 2, "t0": 6612.9088, "t1": 6614.3144, "err": null}
+{"sub": "target", "role": "toggle button"}
+{"action": "check", "rep": 0, "t0": 6615.3276, "t1": 6617.8306, "err": null}
+{"sub": "target", "role": "toggle button"}
+{"action": "check", "rep": 1, "t0": 6619.3697, "t1": 6621.9419, "err": null}
+{"sub": "target", "role": "toggle button"}
+{"action": "check", "rep": 2, "t0": 6622.9518, "t1": 6625.488, "err": null}
+{"action": "scroll", "rep": 0, "t0": 6626.5016, "t1": 6628.0157, "err": null}
+{"action": "scroll", "rep": 1, "t0": 6629.7526, "t1": 6631.2704, "err": null}
+{"action": "scroll", "rep": 2, "t0": 6632.2837, "t1": 6633.7998, "err": null}
+{"action": "save", "rep": 0, "t0": 6634.8091, "t1": 6637.2524, "err": null}
+{"action": "save", "rep": 1, "t0": 6638.7938, "t1": 6641.2404, "err": null}
+{"action": "save", "rep": 2, "t0": 6642.2496, "t1": 6644.6675, "err": null}
+{"action": "plainbtn", "rep": 0, "t0": 6645.6781, "t1": 6646.8341, "err": null}
+{"action": "plainbtn", "rep": 1, "t0": 6648.5731, "t1": 6649.7301, "err": null}
+{"action": "plainbtn", "rep": 2, "t0": 6650.742, "t1": 6651.908, "err": null}

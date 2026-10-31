@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><title>Habit fill page</title>
+<form id=f autocomplete=on>
+<p><label>First name <input id=a name=fname autocomplete=given-name></label></p>
+<p><label>Last name <input id=b name=lname autocomplete=family-name></label></p>
+<p><label>Street <input id=c name=street autocomplete=street-address></label></p>
+<p><label>City <input id=d name=city autocomplete=address-level2></label></p>
+<p><label>Postcode <input id=e name=zip autocomplete=postal-code></label></p>
+<p><label>Country <input id=g name=country autocomplete=country-name></label></p>
+<p><label>Extra one <input id=h name=x1></label></p>
+<p><label>Extra two <input id=i name=x2></label></p>
+</form>
+<p><button id=fill>Fill by script</button> <button id=clear>Clear</button></p>
+<script>
+const ids='abcdeg'.split('');
+fill.onclick=()=>ids.forEach((k,n)=>document.getElementById(k).value='fillvalue'+n);
+clear.onclick=()=>ids.concat(['h','i']).forEach(k=>document.getElementById(k).value='');
+</script>
