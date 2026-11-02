@@ -1,0 +1,164 @@
+﻿start 11/02/2026 11:37:40
+=== notepad 11:37:40
+{'recipe': 'R0', 'window': True, 'host': {'image': 'Notepad.exe', 'kind': 'Store package', 'integrity': 'Medium', 'restricted': False, 'user_deny_only': False, 'deny': [], 'restricting': []}, 'title_has_file': True, 'text_loaded': True, 'save_call': {'cmd': 'save', 'ok': True}, 'file_has_saved_text': True, 'host_in_job': True, 'host_alive_after_job_close': False} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103', 'ms': 6185}]
+{'recipe': 'R1', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000022', 'ms': 129}]
+{'recipe': 'R2', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000022', 'ms': 47}]
+{'recipe': 'R3', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000022', 'ms': 61}]
+{'recipe': 'R4', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000022', 'ms': 41}]
+{'recipe': 'L', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103', 'ms': 6133}]
+{'recipe': 'X2', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000409', 'ms': 7177}]
+{'recipe': 'X2M', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000409', 'ms': 413}]
+{'recipe': 'X3', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000409', 'ms': 5823}]
+{'recipe': 'X3M', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'error', 'step': 'CreateProcessAsUserW', 'err': 5, 'exited': None, 'exit_code': None, 'ms': None}]
+{'recipe': 'X4', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xE0464645', 'ms': 5559}]
+{'recipe': 'X4M', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xE0464645', 'ms': 379}]
+{'recipe': 'X4U', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xE0464645', 'ms': 5256}]
+{'recipe': 'X4D', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000409', 'ms': 5250}]
+{'recipe': 'X4DM', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000409', 'ms': 419}]
+{'recipe': 'X4DU', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000409', 'ms': 5668}]
+{'recipe': 'XD', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000409', 'ms': 5005}]
+{'recipe': 'XD4', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000409', 'ms': 5754}]
+{'recipe': 'XA', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000409', 'ms': 405}]
+{'recipe': 'XAL', 'window': False, 'host': None, 'title_has_file': None, 'text_loaded': None, 'save_call': None, 'file_has_saved_text': None, 'host_in_job': None, 'host_alive_after_job_close': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103', 'ms': 6120}]
+{'recipe': 'R2+warmup', 'window': True, 'host': {'image': 'notepad.exe', 'kind': 'System32', 'integrity': 'Low', 'restricted': False, 'user_deny_only': False, 'deny': ['Everyone', 'BUILTIN\\Users', 'INTERACTIVE'], 'restricting': []}, 'title_has_file': True, 'text_loaded': True, 'save_call': {'cmd': 'save', 'ok': True, 'via': 'win32'}, 'file_has_saved_text': False, 'host_in_job': True} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103', 'ms': 6041}]
+{'recipe': 'R4+warmup', 'window': True, 'host': {'image': 'notepad.exe', 'kind': 'System32', 'integrity': 'Low', 'restricted': False, 'user_deny_only': True, 'deny': ['Everyone', 'BUILTIN\\Users', 'INTERACTIVE'], 'restricting': []}, 'title_has_file': True, 'text_loaded': True, 'save_call': {'cmd': 'save', 'ok': True, 'via': 'win32'}, 'file_has_saved_text': False, 'host_in_job': True} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103', 'ms': 6028}]
+=== libreoffice 11:45:26
+{'recipe': 'R0', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 6748}, 'seconds': 6.8, 'output_file': True, 'output_bytes': 8855}, 'gui_doc_window': True, 'gui_doc_window_s': 1.7, 'gui_window_classes': ['SALFRAME'], 'host': {'image': 'soffice.bin', 'kind': 'other', 'integrity': 'Medium', 'restricted': False, 'user_deny_only': False, 'deny': [], 'restricting': []}} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'R1', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 14}, 'seconds': 0.1, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': [], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000022'}]
+{'recipe': 'R2', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 21}, 'seconds': 0.2, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': [], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000022'}]
+{'recipe': 'R3', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 15}, 'seconds': 0.1, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': [], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000022'}]
+{'recipe': 'R4', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 13}, 'seconds': 0.1, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': [], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000022'}]
+{'recipe': 'L', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0x0000004D', 'ms': 3907}, 'seconds': 4.0, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['#32770'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'X2', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': False, 'exit_code': '0x00000103', 'ms': 70023}, 'seconds': 70.2, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'X2M', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 63649}, 'seconds': 63.8, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0x00000001'}]
+{'recipe': 'X3', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': False, 'exit_code': '0x00000103', 'ms': 70019}, 'seconds': 70.1, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'X3M', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 2398}, 'seconds': 2.5, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'X4', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 59311}, 'seconds': 59.4, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0x00000001'}]
+{'recipe': 'X4M', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': False, 'exit_code': '0x00000103', 'ms': 70022}, 'seconds': 70.1, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'X4U', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 66484}, 'seconds': 66.6, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'X4D', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 56790}, 'seconds': 56.9, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0x00000001'}]
+{'recipe': 'X4DM', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 3340}, 'seconds': 3.6, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'X4DU', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': False, 'exit_code': '0x00000103', 'ms': 70025}, 'seconds': 70.1, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'XD', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 19824}, 'seconds': 20.0, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'XD4', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 1446}, 'seconds': 1.6, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': [], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0x00000001'}]
+{'recipe': 'XA', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': False, 'exit_code': '0x00000103', 'ms': 70010}, 'seconds': 70.1, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'XAL', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 8806}, 'seconds': 9.0, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': ['SALFRAME'], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'R2+warmup', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 56}, 'seconds': 0.2, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': [], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000022'}]
+{'recipe': 'R4+warmup', 'profile': 'ordinary %APPDATA% folder', 'docs': 'Documents', 'headless': {'outcome': {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 81}, 'seconds': 0.2, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': [], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': True, 'exit_code': '0xC0000022'}]
+icacls failed C:\wrt-test\lo-region Successfully processed 0 files; Failed processing 1 files
+ *S-1-5-21-1111111111-2222222222-3333333333-4002: No mapping between account names and security IDs was done.
+
+label failed C:\wrt-test\lo-region Successfully processed 0 files; Failed processing 1 files
+ C:\wrt-test\lo-region: Access is denied.
+
+{'recipe': 'XA', 'profile': 'granted', 'docs': 'granted', 'headless': {'outcome': {'start': True, 'exited': False, 'exit_code': '0x00000103', 'ms': 70007}, 'seconds': 70.1, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': [], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+{'recipe': 'XAL', 'profile': 'granted', 'docs': 'granted', 'headless': {'outcome': {'start': True, 'exited': False, 'exit_code': '0x00000103', 'ms': 70024}, 'seconds': 70.2, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': [], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}]
+=== job 12:10:39
+R0 close-handle {'listed': [{'pid': 21348, 'image': 'probe.exe'}, {'pid': 20560, 'image': 'probe.exe'}, {'pid': 20564, 'image': 'probe.exe'}], 'after': [{'pid': 21348, 'alive': False}, {'pid': 20560, 'alive': False}, {'pid': 20564, 'alive': False}], 'chain_pids': None, 'alive': None} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+R0 kill-launcher {'listed': None, 'after': None, 'chain_pids': [55088, 26212, 53424], 'alive': []} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+R1 close-handle {'listed': [{'pid': 57584, 'image': 'probe.exe'}], 'after': [{'pid': 57584, 'alive': False}], 'chain_pids': None, 'alive': None} [('chain', False, 5), ('chain-sleep', True, 0)]
+R1 kill-launcher {'listed': None, 'after': None, 'chain_pids': [58288], 'alive': []} [('chain', False, 5), ('chain-sleep', True, 0)]
+R2 close-handle {'listed': [{'pid': 57608, 'image': 'probe.exe'}], 'after': [{'pid': 57608, 'alive': False}], 'chain_pids': None, 'alive': None} [('chain', False, 5), ('chain-sleep', True, 0)]
+R2 kill-launcher {'listed': None, 'after': None, 'chain_pids': [58100], 'alive': []} [('chain', False, 5), ('chain-sleep', True, 0)]
+R3 close-handle {'listed': [{'pid': 55796, 'image': 'probe.exe'}], 'after': [{'pid': 55796, 'alive': False}], 'chain_pids': None, 'alive': None} [('chain', False, 5), ('chain-sleep', True, 0)]
+R3 kill-launcher {'listed': None, 'after': None, 'chain_pids': [54172], 'alive': []} [('chain', False, 5), ('chain-sleep', True, 0)]
+R4 close-handle {'listed': [{'pid': 53988, 'image': 'probe.exe'}], 'after': [{'pid': 53988, 'alive': False}], 'chain_pids': None, 'alive': None} [('chain', False, 5), ('chain-sleep', True, 0)]
+R4 kill-launcher {'listed': None, 'after': None, 'chain_pids': [58020], 'alive': []} [('chain', False, 5), ('chain-sleep', True, 0)]
+L close-handle {'listed': [{'pid': 57376, 'image': 'probe.exe'}, {'pid': 57364, 'image': 'probe.exe'}, {'pid': 58360, 'image': 'probe.exe'}], 'after': [{'pid': 57376, 'alive': False}, {'pid': 57364, 'alive': False}, {'pid': 58360, 'alive': False}], 'chain_pids': None, 'alive': None} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+L kill-launcher {'listed': None, 'after': None, 'chain_pids': [57916, 57492, 56068], 'alive': []} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+X2 close-handle {'listed': [{'pid': 24764, 'image': 'probe.exe'}, {'pid': 57616, 'image': 'probe.exe'}, {'pid': 52148, 'image': 'probe.exe'}], 'after': [{'pid': 24764, 'alive': False}, {'pid': 57616, 'alive': False}, {'pid': 52148, 'alive': False}], 'chain_pids': None, 'alive': None} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+X2 kill-launcher {'listed': None, 'after': None, 'chain_pids': [50364, 57828, 16496], 'alive': []} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+X4D close-handle {'listed': [{'pid': 58800, 'image': 'probe.exe'}, {'pid': 58820, 'image': 'probe.exe'}, {'pid': 58840, 'image': 'probe.exe'}], 'after': [{'pid': 58800, 'alive': False}, {'pid': 58820, 'alive': False}, {'pid': 58840, 'alive': False}], 'chain_pids': None, 'alive': None} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+X4D kill-launcher {'listed': None, 'after': None, 'chain_pids': [59232, 59252, 59272], 'alive': []} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+XD4 close-handle {'listed': [{'pid': 58768, 'image': 'probe.exe'}, {'pid': 58960, 'image': 'probe.exe'}, {'pid': 23156, 'image': 'probe.exe'}], 'after': [{'pid': 58768, 'alive': False}, {'pid': 58960, 'alive': False}, {'pid': 23156, 'alive': False}], 'chain_pids': None, 'alive': None} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+XD4 kill-launcher {'listed': None, 'after': None, 'chain_pids': [56968, 47552, 58640], 'alive': []} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+XA close-handle {'listed': [{'pid': 58772, 'image': 'probe.exe'}, {'pid': 58764, 'image': 'probe.exe'}, {'pid': 58784, 'image': 'probe.exe'}], 'after': [{'pid': 58772, 'alive': False}, {'pid': 58764, 'alive': False}, {'pid': 58784, 'alive': False}], 'chain_pids': None, 'alive': None} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+XA kill-launcher {'listed': None, 'after': None, 'chain_pids': [54044, 57304, 14492], 'alive': []} [('chain', True, 0), ('chain-sleep', True, 0), ('chain', True, 0), ('chain-sleep', True, 0), ('chain-sleep', True, 0)]
+R0 breakaway [(False, 5)]
+X2 breakaway [(False, 5)]
+X4D breakaway [(False, 5)]
+{'recipe': 'R0', 'how': 'explorer-handoff', 'window': True, 'host_token': {'image': 'explorer.exe', 'kind': 'other', 'integrity': 'Medium', 'restricted': False, 'user_deny_only': False, 'deny': [], 'restricting': []}, 'window_survived_job_close': True, 'listed': [], 'spawn': [{'ok': True, 'err': 0}]}
+{'recipe': 'X2', 'how': 'explorer-handoff', 'window': False, 'host_token': None, 'window_survived_job_close': False, 'listed': [], 'spawn': [{'ok': True, 'err': 0}]}
+{'recipe': 'X4D', 'how': 'explorer-handoff', 'window': False, 'host_token': None, 'window_survived_job_close': False, 'listed': [], 'spawn': [{'ok': True, 'err': 0}]}
+=== grants 12:14:43
+icacls failed C:\wrt-test\grants\driver-code Successfully processed 0 files; Failed processing 1 files
+ *S-1-5-21-1111111111-2222222222-3333333333-4001: No mapping between account names and security IDs was done.
+
+icacls failed C:\wrt-test\grants\driver-run Successfully processed 0 files; Failed processing 1 files
+ *S-1-5-21-1111111111-2222222222-3333333333-4001: No mapping between account names and security IDs was done.
+
+label failed C:\wrt-test\grants\driver-run Successfully processed 0 files; Failed processing 1 files
+ C:\wrt-test\grants\driver-run: Access is denied.
+
+icacls failed C:\wrt-test\grants\app-region Successfully processed 0 files; Failed processing 1 files
+ *S-1-5-21-1111111111-2222222222-3333333333-4002: No mapping between account names and security IDs was done.
+
+label failed C:\wrt-test\grants\app-region Successfully processed 0 files; Failed processing 1 files
+ C:\wrt-test\grants\app-region: Access is denied.
+
+C:\wrt-test\grants\driver-code BUILTIN\Administrators:(I)(OI)(CI)(F)
+                               NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+                               BUILTIN\Users:(I)(OI)(CI)(RX)
+                               NT AUTHORITY\Authenticated Users:(I)(M)
+                               NT AUTHORITY\Authenticated Users:(I)(OI)(CI)(IO)(M)
+
+Successfully processed 1 files; Failed processing 0 files
+
+C:\wrt-test\grants\driver-run BUILTIN\Administrators:(I)(OI)(CI)(F)
+                              NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+                              BUILTIN\Users:(I)(OI)(CI)(RX)
+                              NT AUTHORITY\Authenticated Users:(I)(M)
+                              NT AUTHORITY\Authenticated Users:(I)(OI)(CI)(IO)(M)
+
+Successfully processed 1 files; Failed processing 0 files
+
+C:\wrt-test\grants\app-region BUILTIN\Administrators:(I)(OI)(CI)(F)
+                              NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+                              BUILTIN\Users:(I)(OI)(CI)(RX)
+                              NT AUTHORITY\Authenticated Users:(I)(M)
+                              NT AUTHORITY\Authenticated Users:(I)(OI)(CI)(IO)(M)
+
+Successfully processed 1 files; Failed processing 0 files
+
+C:\wrt-test\grants\app-region\EverydayHabit BUILTIN\Administrators:(OI)(CI)(F)
+                                            NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                                            <machine-name>\<user>:(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+
+Traceback (most recent call last):
+  File "C:\Users\<user>\exp-win\wrt\run_apps.py", line 449, in <module>
+    {"notepad": lambda: notepad(rest), "libreoffice": lambda: libreoffice(rest), "job": lambda: job(rest), "grants": grants, "tls": tls, "chrome": chrome}[a]()
+  File "C:\Users\<user>\exp-win\wrt\run_apps.py", line 344, in grants
+    who = next(v for k, v in labels.items() if os.path.dirname(files[k]) == d)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+=== tls 12:14:44
+R0 {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 10692} {'root_certs': 39, 'ctx_certs': 32, 'tls_error': "TimeoutError('The read operation timed out')"} []
+L {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 10320} {'root_certs': 39, 'ctx_certs': 32, 'tls_error': "TimeoutError('The read operation timed out')"} []
+R1 {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 13} None []
+R2 {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 6} None []
+R3 {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 12} None []
+R4 {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 7} None []
+X2 {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 10837} {'root_certs': 39, 'ctx_certs': 32, 'tls_error': "TimeoutError('The read operation timed out')"} []
+X3 {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 10770} {'root_certs': 39, 'ctx_certs': 31, 'tls_error': "TimeoutError('The read operation timed out')"} []
+X4D {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 10353} {'root_certs': 39, 'ctx_certs': 32, 'tls_error': "TimeoutError('The read operation timed out')"} []
+XD4 {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 507} {'root_certs': 39, 'ctx_certs': 32, 'status_line': 'HTTP/1.1 403 Forbidden', 'verified': True} []
+XA {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 666} {'root_certs': 39, 'ctx_certs': 32, 'status_line': 'HTTP/1.1 403 Forbidden', 'verified': True} []
+=== chrome 12:16:54
+{'recipe': 'R0', 'seconds': 1.2, 'page_fetched': True, 'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 1198}, 'output_bytes': 3947}
+{'recipe': 'L', 'seconds': 0.3, 'page_fetched': False, 'outcome': {'start': True, 'exited': True, 'exit_code': '0x80000003', 'ms': 226}, 'output_bytes': 1563}
+   tail: []
+{'recipe': 'R2', 'seconds': 0.1, 'page_fetched': False, 'outcome': {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 43}, 'output_bytes': 1603}
+   tail: []
+{'recipe': 'R4', 'seconds': 0.1, 'page_fetched': False, 'outcome': {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 37}, 'output_bytes': 1651}
+   tail: []
+{'recipe': 'X2', 'seconds': 0.1, 'page_fetched': False, 'outcome': {'start': True, 'exited': True, 'exit_code': '0xFFFF7001', 'ms': 77}, 'output_bytes': 2099}
+   tail: ['[1102/121702.837:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:431] OpenProcess: Access is denied. (0x5)', '[1102/121702.885:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating']
+{'recipe': 'X4D', 'seconds': 0.2, 'page_fetched': False, 'outcome': {'start': True, 'exited': True, 'exit_code': '0xFFFF7001', 'ms': 137}, 'output_bytes': 2043}
+   tail: ['[1102/121704.405:ERROR:third_party\\crashpad\\crashpad\\util\\win\\registration_protocol_win.cc:108] CreateFile: Access is denied. (0x5)', '[1102/121704.454:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating']
+{'recipe': 'XD4', 'seconds': 0.2, 'page_fetched': False, 'outcome': {'start': True, 'exited': True, 'exit_code': '0xFFFF7001', 'ms': 131}, 'output_bytes': 2167}
+   tail: ['[1102/121706.014:ERROR:third_party\\crashpad\\crashpad\\util\\win\\registration_protocol_win.cc:108] CreateFile: Access is denied. (0x5)', '[1102/121706.054:ERROR:third_party\\crashpad\\crashpad\\client\\crashpad_client_win.cc:145] crash server failed to launch, self-terminating']
+{'recipe': 'XD4+no-sandbox', 'seconds': 0.2, 'page_fetched': False, 'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000015', 'ms': 123}, 'output_bytes': 2376}
+   tail: ['[1102/121707.528:ERROR:third_party\\crashpad\\crashpad\\util\\win\\registration_protocol_win.cc:108] CreateFile: Access is denied. (0x5)', '[59936:60112:1102/121707.572:ERROR:chrome\\app\\chrome_main_delegate.cc:624] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes']
+done 11/02/2026 12:17:08

@@ -1,0 +1,155 @@
+﻿start 11/02/2026 12:21:07
+=== invalid 12:21:07
+LibreOffice rows without a real grant moved: 2
+old TLS rows moved
+=== tls 12:21:07
+R0 {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 205} None ['File "C:\\wrt-kit\\tls_check.py", line 17']
+L {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 185} None ['File "C:\\wrt-kit\\tls_check.py", line 17']
+R1 {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 12} None []
+R2 {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 16} None []
+R3 {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 15} None []
+R4 {'start': True, 'exited': True, 'exit_code': '0xC0000022', 'ms': 10} None []
+X2 {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 201} None ['File "C:\\wrt-kit\\tls_check.py", line 17']
+X3 {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 200} None ['File "C:\\wrt-kit\\tls_check.py", line 17']
+X4D {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 167} None ['File "C:\\wrt-kit\\tls_check.py", line 17']
+XD4 {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 195} None ['File "C:\\wrt-kit\\tls_check.py", line 17']
+XA {'start': True, 'exited': True, 'exit_code': '0x00000001', 'ms': 208} None ['File "C:\\wrt-kit\\tls_check.py", line 17']
+=== grants 12:21:15
+C:\wrt-test\grants\driver-code BUILTIN\Administrators:(OI)(CI)(F)
+                               NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                               <machine-name>\<user>:(OI)(CI)(F)
+                               S-1-5-21-1111111111-2222222222-3333333333-4001:(OI)(CI)(RX)
+
+Successfully processed 1 files; Failed processing 0 files
+
+C:\wrt-test\grants\driver-run BUILTIN\Administrators:(OI)(CI)(F)
+                              NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                              <machine-name>\<user>:(OI)(CI)(F)
+                              S-1-5-21-1111111111-2222222222-3333333333-4001:(OI)(CI)(R,W,D)
+                              Mandatory Label\Low Mandatory Level:(OI)(CI)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+
+C:\wrt-test\grants\app-region BUILTIN\Administrators:(OI)(CI)(F)
+                              NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                              <machine-name>\<user>:(OI)(CI)(F)
+                              S-1-5-21-1111111111-2222222222-3333333333-4002:(OI)(CI)(M)
+                              Mandatory Label\Low Mandatory Level:(OI)(CI)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+
+C:\wrt-test\grants\app-region\EverydayHabit BUILTIN\Administrators:(OI)(CI)(F)
+                                            NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                                            <machine-name>\<user>:(OI)(CI)(F)
+                                            Mandatory Label\Low Mandatory Level:(I)(OI)(CI)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+
+R0 {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 49}
+    driver-code                              read=ok write=ok create=ok list=ok dll=ok
+    driver-run                               read=ok write=ok create=ok list=ok dll=ok
+    app-region                               read=ok write=ok create=ok list=ok dll=ok
+    app-region\EverydayHabit (protected)     read=ok write=ok create=ok list=ok dll=ok
+L {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 52}
+    driver-code                              read=ok write=5 create=5 list=ok dll=ok
+    driver-run                               read=ok write=ok create=ok list=ok dll=ok
+    app-region                               read=ok write=ok create=ok list=ok dll=ok
+    app-region\EverydayHabit (protected)     read=ok write=ok create=ok list=ok dll=ok
+X2 {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 40}
+    driver-code                              read=5 write=5 create=5 list=5 dll=5
+    driver-run                               read=5 write=5 create=5 list=5 dll=5
+    app-region                               read=5 write=5 create=5 list=5 dll=5
+    app-region\EverydayHabit (protected)     read=5 write=5 create=5 list=5 dll=5
+X4D {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 39}
+    driver-code                              read=5 write=5 create=5 list=5 dll=5
+    driver-run                               read=5 write=5 create=5 list=5 dll=5
+    app-region                               read=5 write=5 create=5 list=5 dll=5
+    app-region\EverydayHabit (protected)     read=5 write=5 create=5 list=5 dll=5
+XD {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 44}
+    driver-code                              read=ok write=5 create=5 list=ok dll=ok
+    driver-run                               read=ok write=ok create=ok list=ok dll=5
+    app-region                               read=5 write=5 create=5 list=5 dll=5
+    app-region\EverydayHabit (protected)     read=5 write=5 create=5 list=5 dll=5
+XD4 {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 43}
+    driver-code                              read=ok write=5 create=5 list=ok dll=ok
+    driver-run                               read=ok write=ok create=ok list=ok dll=5
+    app-region                               read=5 write=5 create=5 list=5 dll=5
+    app-region\EverydayHabit (protected)     read=5 write=5 create=5 list=5 dll=5
+XAL {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 43}
+    driver-code                              read=5 write=5 create=5 list=5 dll=5
+    driver-run                               read=5 write=5 create=5 list=5 dll=5
+    app-region                               read=ok write=ok create=ok list=ok dll=ok
+    app-region\EverydayHabit (protected)     read=5 write=5 create=5 list=5 dll=5
+XA {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 42}
+    driver-code                              read=5 write=5 create=5 list=5 dll=5
+    driver-run                               read=5 write=5 create=5 list=5 dll=5
+    app-region                               read=ok write=ok create=ok list=ok dll=ok
+    app-region\EverydayHabit (protected)     read=5 write=5 create=5 list=5 dll=5
+{'kind': 'image', 'recipe': 'XD4', 'exe': 'driver code folder', 'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 58}, 'ran': True}
+{'kind': 'image', 'recipe': 'XA', 'exe': 'not granted to this token', 'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 27}, 'ran': True}
+{'kind': 'image', 'recipe': 'X4D', 'exe': 'user-only folder', 'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 218}, 'ran': True}
+{'kind': 'image', 'recipe': 'X2', 'exe': 'user-only folder', 'outcome': {'start': True, 'exited': True, 'exit_code': '0x00000000', 'ms': 30}, 'ran': True}
+=== logrant 12:21:21
+C:\wrt-test\lo-region BUILTIN\Administrators:(OI)(CI)(F)
+                      NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                      <machine-name>\<user>:(OI)(CI)(F)
+                      S-1-5-21-1111111111-2222222222-3333333333-4002:(OI)(CI)(M)
+                      Mandatory Label\Low Mandatory Level:(OI)(CI)(NW)
+
+Successfully processed 1 files; Failed processing 0 files
+
+{'recipe': 'XA', 'profile': 'granted', 'docs': 'granted', 'headless': {'outcome': {'start': True, 'exited': False, 'exit_code': '0x00000103', 'ms': 70017}, 'seconds': 70.1, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': [], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}] profile files 2
+{'recipe': 'XAL', 'profile': 'granted', 'docs': 'granted', 'headless': {'outcome': {'start': True, 'exited': False, 'exit_code': '0x00000103', 'ms': 70007}, 'seconds': 70.1, 'output_file': False, 'output_bytes': 0}, 'gui_doc_window': False, 'gui_doc_window_s': None, 'gui_window_classes': [], 'host': None} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103'}] profile files 2
+=== npwarm 12:24:44
+{'recipe': 'R1+warmup', 'window': True, 'host': {'image': 'notepad.exe', 'kind': 'System32', 'integrity': 'Medium', 'restricted': False, 'user_deny_only': False, 'deny': ['Everyone', 'BUILTIN\\Users', 'INTERACTIVE'], 'restricting': []}, 'title_has_file': True, 'text_loaded': True, 'save_call': {'cmd': 'save', 'ok': True, 'via': 'win32'}, 'file_changed': True, 'file_has_saved_text': True, 'host_in_job': True} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103', 'ms': 6089}]
+{'recipe': 'R3+warmup', 'window': True, 'host': {'image': 'notepad.exe', 'kind': 'System32', 'integrity': 'Medium', 'restricted': False, 'user_deny_only': True, 'deny': ['Everyone', 'BUILTIN\\Users', 'INTERACTIVE'], 'restricting': []}, 'title_has_file': True, 'text_loaded': True, 'save_call': {'cmd': 'save', 'ok': True, 'via': 'win32'}, 'file_changed': True, 'file_has_saved_text': True, 'host_in_job': True} [{'launch': 'waited', 'step': None, 'err': None, 'exited': False, 'exit_code': '0x00000103', 'ms': 6041}]
+=== tree 12:25:33
+built 10000 files in 6.2 s, 20 folders
+10000 /T rep 0: grant 5645 ms (deep True), remove 6262 ms (deep False)
+10000 top rep 0: grant 1590 ms (deep True), remove 1343 ms (deep False)
+10000 api rep 0: grant 1370 ms (deep True), remove 1470 ms (deep False)
+10000 /T rep 1: grant 6001 ms (deep True), remove 6198 ms (deep False)
+10000 top rep 1: grant 1375 ms (deep True), remove 1380 ms (deep False)
+10000 api rep 1: grant 1320 ms (deep True), remove 1302 ms (deep False)
+10000 /T rep 2: grant 6656 ms (deep True), remove 7191 ms (deep False)
+10000 top rep 2: grant 1268 ms (deep True), remove 1357 ms (deep False)
+10000 api rep 2: grant 1824 ms (deep True), remove 1761 ms (deep False)
+10000 /T rep 3: grant 6697 ms (deep True), remove 5503 ms (deep False)
+10000 top rep 3: grant 1438 ms (deep True), remove 1456 ms (deep False)
+10000 api rep 3: grant 1322 ms (deep True), remove 1346 ms (deep False)
+10000 /T rep 4: grant 5446 ms (deep True), remove 5483 ms (deep False)
+10000 top rep 4: grant 1472 ms (deep True), remove 1471 ms (deep False)
+10000 api rep 4: grant 1439 ms (deep True), remove 1323 ms (deep False)
+built 30000 files in 18.9 s, 60 folders
+30000 /T rep 0: grant 17253 ms (deep True), remove 17380 ms (deep False)
+30000 top rep 0: grant 4115 ms (deep True), remove 4056 ms (deep False)
+30000 api rep 0: grant 4143 ms (deep True), remove 4088 ms (deep False)
+30000 /T rep 1: grant 17084 ms (deep True), remove 16770 ms (deep False)
+30000 top rep 1: grant 4071 ms (deep True), remove 4800 ms (deep False)
+30000 api rep 1: grant 4588 ms (deep True), remove 4761 ms (deep False)
+30000 /T rep 2: grant 20172 ms (deep True), remove 17050 ms (deep False)
+30000 top rep 2: grant 4100 ms (deep True), remove 3968 ms (deep False)
+30000 api rep 2: grant 3999 ms (deep True), remove 4088 ms (deep False)
+30000 /T rep 3: grant 16316 ms (deep True), remove 16335 ms (deep False)
+30000 top rep 3: grant 4397 ms (deep True), remove 4860 ms (deep False)
+30000 api rep 3: grant 4977 ms (deep True), remove 4178 ms (deep False)
+30000 /T rep 4: grant 17343 ms (deep True), remove 16903 ms (deep False)
+30000 top rep 4: grant 4063 ms (deep True), remove 4065 ms (deep False)
+30000 api rep 4: grant 4072 ms (deep True), remove 3887 ms (deep False)
+built 100000 files in 61.9 s, 200 folders
+100000 /T rep 0: grant 59168 ms (deep True), remove 56449 ms (deep False)
+100000 top rep 0: grant 14268 ms (deep True), remove 15480 ms (deep False)
+100000 api rep 0: grant 15829 ms (deep True), remove 14580 ms (deep False)
+100000 /T rep 1: grant 58859 ms (deep True), remove 60691 ms (deep False)
+100000 top rep 1: grant 16820 ms (deep True), remove 21022 ms (deep False)
+100000 api rep 1: grant 18205 ms (deep True), remove 18562 ms (deep False)
+100000 /T rep 2: grant 71558 ms (deep True), remove 72240 ms (deep False)
+100000 top rep 2: grant 18528 ms (deep True), remove 18038 ms (deep False)
+100000 api rep 2: grant 17854 ms (deep True), remove 17377 ms (deep False)
+100000 /T rep 3: grant 62618 ms (deep True), remove 46450 ms (deep False)
+100000 top rep 3: grant 11996 ms (deep True), remove 11812 ms (deep False)
+100000 api rep 3: grant 12322 ms (deep True), remove 11666 ms (deep False)
+100000 /T rep 4: grant 56036 ms (deep True), remove 52516 ms (deep False)
+100000 top rep 4: grant 12004 ms (deep True), remove 12043 ms (deep False)
+100000 api rep 4: grant 12302 ms (deep True), remove 12253 ms (deep False)
+done 11/02/2026 12:47:52

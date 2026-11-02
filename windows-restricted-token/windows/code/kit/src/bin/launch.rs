@@ -1,4 +1,4 @@
-﻿//! launch.exe â€” start a program with a restricted copy of my own token, inside a kill-on-close job.
+//! launch.exe â€” start a program with a restricted copy of my own token, inside a kill-on-close job.
 //!
 //! launch.exe [--disable A,B,..] [--restrict A,B,..] [--low] [--dacl-fix] [--no-job]
 //!            [--wait MS] [--close-after MS] [--cwd DIR] -- <command line>
@@ -104,6 +104,8 @@ fn main() {
     let (mut disable, mut restrict, mut low, mut dacl_fix, mut use_job) = (String::new(), String::new(), false, false, true);
     let (mut wait_ms, mut close_after, mut cwd): (Option<u32>, Option<u32>, Option<String>) = (None, None, None);
     let mut warmup: Option<String> = None;
+    let mut uilimit = false;
+    let mut desktop: Option<String> = None;
     let mut i = 0;
     while i < args.len() {
         match args[i].as_str() {
@@ -117,6 +119,7 @@ fn main() {
             }
             "--low" => low = true,
             "--dacl-fix" => dacl_fix = true,
+            "--uilimit" => uilimit = true,
             "--no-job" => use_job = false,
             "--wait" => {
                 i += 1;
@@ -129,6 +132,10 @@ fn main() {
             "--warmup" => {
                 i += 1;
                 warmup = Some(args[i].clone())
+            }
+            "--desktop" => {
+                i += 1;
+                desktop = Some(args[i].clone())
             }
             "--cwd" => {
                 i += 1;
@@ -196,7 +203,7 @@ fn main() {
     }
 
     if dacl_fix {
-        // Default DACL for objects the child creates: full access to my logon SID and SYSTEM, plus my user SID.
+        // Default DACL for objects the child creates: full access to my logon SID, SYSTEM, my user SID, and each restricting SID.
         // Without it, a child whose user SID is deny-only cannot open the objects it creates itself.
         let mut sids: Vec<Sid> = vec![];
         if let Some(l) = logon_sid(tok) {
@@ -204,6 +211,10 @@ fn main() {
         }
         sids.extend(Sid::parse("S-1-5-18"));
         sids.extend(Sid::parse(&user_sid(tok)));
+        // the child must pass the restricting check on its own objects too
+        for r in &res_s {
+            sids.extend(Sid::parse(r));
+        }
         let size: u32 = 8 + sids.iter().map(|s| 8 + unsafe { GetLengthSid(s.0) }).sum::<u32>() + 64;
         let mut acl = vec![0u64; (size as usize + 7) / 8];
         let pacl = acl.as_mut_ptr() as *mut ACL;
@@ -234,6 +245,28 @@ fn main() {
         };
     }
 
+    if use_job && uilimit {
+        // Chromium's UI limits: no clipboard, no handles to windows of others, no desktop or settings changes.
+        let ui = JOBOBJECT_BASIC_UI_RESTRICTIONS {
+            UIRestrictionsClass: JOB_OBJECT_UILIMIT_HANDLES
+                | JOB_OBJECT_UILIMIT_READCLIPBOARD
+                | JOB_OBJECT_UILIMIT_WRITECLIPBOARD
+                | JOB_OBJECT_UILIMIT_GLOBALATOMS
+                | JOB_OBJECT_UILIMIT_DESKTOP
+                | JOB_OBJECT_UILIMIT_DISPLAYSETTINGS
+                | JOB_OBJECT_UILIMIT_EXITWINDOWS
+                | JOB_OBJECT_UILIMIT_SYSTEMPARAMETERS,
+        };
+        unsafe {
+            SetInformationJobObject(
+                job,
+                JobObjectBasicUIRestrictions,
+                &ui as *const _ as *const c_void,
+                std::mem::size_of::<JOBOBJECT_BASIC_UI_RESTRICTIONS>() as u32,
+            )
+        };
+    }
+
     let mut injob = 0;
     unsafe { IsProcessInJob(GetCurrentProcess(), null_mut(), &mut injob) };
     say(format!(
@@ -255,6 +288,10 @@ fn main() {
         si.hStdInput = GetStdHandle(STD_INPUT_HANDLE);
         si.hStdOutput = GetStdHandle(STD_OUTPUT_HANDLE);
         si.hStdError = GetStdHandle(STD_ERROR_HANDLE);
+    }
+    let deskw = desktop.as_ref().map(|d| wide(d));
+    if let Some(d) = &deskw {
+        si.lpDesktop = d.as_ptr() as *mut u16;
     }
     let mut pi: PROCESS_INFORMATION = unsafe { std::mem::zeroed() };
     let mut cl = wide(&cmdline);

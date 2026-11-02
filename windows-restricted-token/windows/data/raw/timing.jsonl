@@ -1,0 +1,92 @@
+{"kind": "real-count", "folder": "%LOCALAPPDATA%", "files": 853761, "folders": 136903, "reparse_points_skipped": 6, "walk_seconds": 156.0, "sample_folders": 4000, "protected_dacl": 1, "owner_not_user": 4, "unreadable": 0}
+{"kind": "real-count", "folder": "%APPDATA%", "files": 25239, "folders": 4209, "reparse_points_skipped": 1, "walk_seconds": 4.6, "sample_folders": 4000, "protected_dacl": 5, "owner_not_user": 14, "unreadable": 0}
+{"kind": "icacls-T", "op": "grant", "files": 10000, "rep": 0, "ms": 5645, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 10000, "rep": 0, "ms": 6262, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 10000, "rep": 0, "ms": 1590, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 10000, "rep": 0, "ms": 1343, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 10000, "rep": 0, "ms": 1370, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 10000, "rep": 0, "ms": 1470, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 10000, "rep": 1, "ms": 6001, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 10000, "rep": 1, "ms": 6198, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 10000, "rep": 1, "ms": 1375, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 10000, "rep": 1, "ms": 1380, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 10000, "rep": 1, "ms": 1320, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 10000, "rep": 1, "ms": 1302, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 10000, "rep": 2, "ms": 6656, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 10000, "rep": 2, "ms": 7191, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 10000, "rep": 2, "ms": 1268, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 10000, "rep": 2, "ms": 1357, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 10000, "rep": 2, "ms": 1824, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 10000, "rep": 2, "ms": 1761, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 10000, "rep": 3, "ms": 6697, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 10000, "rep": 3, "ms": 5503, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 10000, "rep": 3, "ms": 1438, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 10000, "rep": 3, "ms": 1456, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 10000, "rep": 3, "ms": 1322, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 10000, "rep": 3, "ms": 1346, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 10000, "rep": 4, "ms": 5446, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 10000, "rep": 4, "ms": 5483, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 10000, "rep": 4, "ms": 1472, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 10000, "rep": 4, "ms": 1471, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 10000, "rep": 4, "ms": 1439, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 10000, "rep": 4, "ms": 1323, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 30000, "rep": 0, "ms": 17253, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 30000, "rep": 0, "ms": 17380, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 30000, "rep": 0, "ms": 4115, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 30000, "rep": 0, "ms": 4056, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 30000, "rep": 0, "ms": 4143, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 30000, "rep": 0, "ms": 4088, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 30000, "rep": 1, "ms": 17084, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 30000, "rep": 1, "ms": 16770, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 30000, "rep": 1, "ms": 4071, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 30000, "rep": 1, "ms": 4800, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 30000, "rep": 1, "ms": 4588, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 30000, "rep": 1, "ms": 4761, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 30000, "rep": 2, "ms": 20172, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 30000, "rep": 2, "ms": 17050, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 30000, "rep": 2, "ms": 4100, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 30000, "rep": 2, "ms": 3968, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 30000, "rep": 2, "ms": 3999, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 30000, "rep": 2, "ms": 4088, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 30000, "rep": 3, "ms": 16316, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 30000, "rep": 3, "ms": 16335, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 30000, "rep": 3, "ms": 4397, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 30000, "rep": 3, "ms": 4860, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 30000, "rep": 3, "ms": 4977, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 30000, "rep": 3, "ms": 4178, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 30000, "rep": 4, "ms": 17343, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 30000, "rep": 4, "ms": 16903, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 30000, "rep": 4, "ms": 4063, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 30000, "rep": 4, "ms": 4065, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 30000, "rep": 4, "ms": 4072, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 30000, "rep": 4, "ms": 3887, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 100000, "rep": 0, "ms": 59168, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 100000, "rep": 0, "ms": 56449, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 100000, "rep": 0, "ms": 14268, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 100000, "rep": 0, "ms": 15480, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 100000, "rep": 0, "ms": 15829, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 100000, "rep": 0, "ms": 14580, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 100000, "rep": 1, "ms": 58859, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 100000, "rep": 1, "ms": 60691, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 100000, "rep": 1, "ms": 16820, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 100000, "rep": 1, "ms": 21022, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 100000, "rep": 1, "ms": 18205, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 100000, "rep": 1, "ms": 18562, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 100000, "rep": 2, "ms": 71558, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 100000, "rep": 2, "ms": 72240, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 100000, "rep": 2, "ms": 18528, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 100000, "rep": 2, "ms": 18038, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 100000, "rep": 2, "ms": 17854, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 100000, "rep": 2, "ms": 17377, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 100000, "rep": 3, "ms": 62618, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 100000, "rep": 3, "ms": 46450, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 100000, "rep": 3, "ms": 11996, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 100000, "rep": 3, "ms": 11812, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 100000, "rep": 3, "ms": 12322, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 100000, "rep": 3, "ms": 11666, "deep_file_has_it": false}
+{"kind": "icacls-T", "op": "grant", "files": 100000, "rep": 4, "ms": 56036, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-T", "op": "remove", "files": 100000, "rep": 4, "ms": 52516, "code": 0, "deep_file_has_it": false}
+{"kind": "icacls-top", "op": "grant", "files": 100000, "rep": 4, "ms": 12004, "code": 0, "deep_file_has_it": true}
+{"kind": "icacls-top", "op": "remove", "files": 100000, "rep": 4, "ms": 12043, "code": 0, "deep_file_has_it": false}
+{"kind": "SetNamedSecurityInfo", "op": "grant", "files": 100000, "rep": 4, "ms": 12302, "deep_file_has_it": true}
+{"kind": "SetNamedSecurityInfo", "op": "remove", "files": 100000, "rep": 4, "ms": 12253, "deep_file_has_it": false}

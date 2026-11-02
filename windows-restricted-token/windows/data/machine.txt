@@ -1,0 +1,14 @@
+run: 2026-11-02 11:05:03 +05:30
+Microsoft Windows 11 Home Single Language 10.0.26200
+25H2
+9711
+Intel(R) Core(TM) Ultra 5 125H
+7.5
+battery status (1 = on battery, 2 = on AC): 1, 74%
+disk: SSD NTFS
+Notepad 11.2607.14.0
+LibreOffice 26.8.1.1
+Chrome 156.0.8078.74
+realtime AV: Windows Defender, Quick Heal Internet Security
+cargo toolchain: stable-x86_64-pc-windows-msvc, windows-sys 0.59
+rustc 1.99.1 (58cf8f9c3 2026-10-13)

@@ -1,12 +1,14 @@
-# Windows results — windows-restricted-token (IN PROGRESS)
-Partial round, 2026-11-02, Windows 11 Home 10.0.26200. Stopped partway through; the brief's matrix, the apps, the timing test and the job test are not done yet.
+# windows-restricted-token — Windows
 
-**Main result so far: the spec's recipe stops every program from starting.** It disables `Users`, `Everyone` and `INTERACTIVE` (R1–R4). Under it, every process dies while loading with 0xC0000022, including `cmd.exe`.
-- Disabling `Everyone` blocks `\KnownDlls`.
-- Disabling `Users` blocks the System32 DLLs (0xC0000135).
-- Chromium-style restricting SIDs (Users, Everyone, logon SID, RESTRICTED; Low integrity) let programs start while hiding the user's own files.
+**Finished 2026-11-02.** One laptop, run unattended by Claude Code. Start with [`findings-windows.md`](findings-windows.md).
 
-What's here:
-- `NOTES.md`: the findings so far (1–9) and the remaining steps, written as a handoff.
-- `code/`: `launch.exe` (restricted token + Low + kill-on-close job, optional Chromium-style warm-up) and `probe.exe` (access checks, one JSON line each). No built binaries.
-  - The last probe additions (hread/hwrite, dpapi, credcount) have not been compiled yet.
+**The result in one line:** the spec's token recipe stops every program from starting. A different recipe confines files and works for Python and TLS, but Notepad, LibreOffice and Chrome did not run under it.
+
+| Path | What |
+|---|---|
+| `findings-windows.md` | The answers, findings F1 to F18, and what was not tested |
+| `data/analysis.md` | Result tables, generated from the raw data |
+| `data/machine.txt` | Machine and app versions |
+| `data/raw/` | Every result, redacted. `invalid-rows/` holds rows from faulty test runs, kept for the record |
+| `code/` | Launcher, probe and drivers. `code/reproduce-findings.ps1` re-runs the core check of most findings |
+| `NOTES.md` | Open items and how to make the team PR |

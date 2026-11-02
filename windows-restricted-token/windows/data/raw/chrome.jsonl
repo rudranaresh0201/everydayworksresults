@@ -1,0 +1,8 @@
+{"recipe": "R0", "seconds": 1.2, "page_fetched": true, "outcome": {"start": true, "exited": true, "exit_code": "0x00000000", "ms": 1198}, "output_bytes": 3947}
+{"recipe": "L", "seconds": 0.3, "page_fetched": false, "outcome": {"start": true, "exited": true, "exit_code": "0x80000003", "ms": 226}, "output_bytes": 1563}
+{"recipe": "R2", "seconds": 0.1, "page_fetched": false, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 43}, "output_bytes": 1603}
+{"recipe": "R4", "seconds": 0.1, "page_fetched": false, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 37}, "output_bytes": 1651}
+{"recipe": "X2", "seconds": 0.1, "page_fetched": false, "outcome": {"start": true, "exited": true, "exit_code": "0xFFFF7001", "ms": 77}, "output_bytes": 2099}
+{"recipe": "X4D", "seconds": 0.2, "page_fetched": false, "outcome": {"start": true, "exited": true, "exit_code": "0xFFFF7001", "ms": 137}, "output_bytes": 2043}
+{"recipe": "XD4", "seconds": 0.2, "page_fetched": false, "outcome": {"start": true, "exited": true, "exit_code": "0xFFFF7001", "ms": 131}, "output_bytes": 2167}
+{"recipe": "XD4+no-sandbox", "seconds": 0.2, "page_fetched": false, "outcome": {"start": true, "exited": true, "exit_code": "0x00000015", "ms": 123}, "output_bytes": 2376}

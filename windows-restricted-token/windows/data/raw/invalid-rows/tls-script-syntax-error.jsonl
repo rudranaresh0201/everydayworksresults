@@ -1,0 +1,33 @@
+{"recipe": "R0", "rep": 0, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 223}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "R0", "rep": 1, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 219}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "R0", "rep": 2, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 205}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "L", "rep": 0, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 174}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "L", "rep": 1, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 190}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "L", "rep": 2, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 185}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "R1", "rep": 0, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 8}, "python": null, "raw": []}
+{"recipe": "R1", "rep": 1, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 10}, "python": null, "raw": []}
+{"recipe": "R1", "rep": 2, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 12}, "python": null, "raw": []}
+{"recipe": "R2", "rep": 0, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 13}, "python": null, "raw": []}
+{"recipe": "R2", "rep": 1, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 11}, "python": null, "raw": []}
+{"recipe": "R2", "rep": 2, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 16}, "python": null, "raw": []}
+{"recipe": "R3", "rep": 0, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 15}, "python": null, "raw": []}
+{"recipe": "R3", "rep": 1, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 11}, "python": null, "raw": []}
+{"recipe": "R3", "rep": 2, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 15}, "python": null, "raw": []}
+{"recipe": "R4", "rep": 0, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 13}, "python": null, "raw": []}
+{"recipe": "R4", "rep": 1, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 13}, "python": null, "raw": []}
+{"recipe": "R4", "rep": 2, "outcome": {"start": true, "exited": true, "exit_code": "0xC0000022", "ms": 10}, "python": null, "raw": []}
+{"recipe": "X2", "rep": 0, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 221}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "X2", "rep": 1, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 198}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "X2", "rep": 2, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 201}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "X3", "rep": 0, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 157}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "X3", "rep": 1, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 190}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "X3", "rep": 2, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 200}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "X4D", "rep": 0, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 233}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "X4D", "rep": 1, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 191}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "X4D", "rep": 2, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 167}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "XD4", "rep": 0, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 178}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "XD4", "rep": 1, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 167}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "XD4", "rep": 2, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 195}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "XA", "rep": 0, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 181}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "XA", "rep": 1, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 193}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}
+{"recipe": "XA", "rep": 2, "outcome": {"start": true, "exited": true, "exit_code": "0x00000001", "ms": 208}, "python": null, "raw": ["File \"C:\\wrt-kit\\tls_check.py\", line 17", "t.sendall((\"HEAD / HTTP/1.1", "^"]}

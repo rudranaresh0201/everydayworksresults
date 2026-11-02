@@ -1,4 +1,4 @@
-﻿//! probe.exe â€” run checks given on the command line, print one JSON line per check.
+//! probe.exe â€” run checks given on the command line, print one JSON line per check.
 //! Never prints file contents: reads report only a byte count.
 use std::collections::BTreeMap;
 use std::ffi::c_void;
@@ -12,7 +12,14 @@ use windows_sys::Win32::System::Console::*;
 use windows_sys::Win32::System::JobObjects::IsProcessInJob;
 use windows_sys::Win32::System::LibraryLoader::*;
 use windows_sys::Win32::System::Registry::*;
+use windows_sys::Win32::System::StationsAndDesktops::*;
 use windows_sys::Win32::System::Threading::*;
+use windows_sys::Win32::Graphics::Gdi::*;
+use windows_sys::Win32::System::DataExchange::*;
+use windows_sys::Win32::System::Memory::{GlobalLock, GlobalUnlock};
+use windows_sys::Win32::System::Diagnostics::Debug::ReadProcessMemory;
+use windows_sys::Win32::System::Diagnostics::ToolHelp::*;
+use windows_sys::Win32::UI::WindowsAndMessaging::*;
 use wrt::*;
 
 fn out(check: &str, arg: &str, ok: bool, err: u32, extra: &str) {
@@ -102,12 +109,14 @@ fn list(path: &str) {
 
 fn proc_open(arg: &str) {
     let pid: u32 = arg.parse().unwrap_or(0);
-    let masks: [(&str, u32); 5] = [
+    let masks: [(&str, u32); 7] = [
         ("QUERY_LIMITED_INFORMATION", PROCESS_QUERY_LIMITED_INFORMATION),
         ("QUERY_INFORMATION", PROCESS_QUERY_INFORMATION),
         ("VM_READ", PROCESS_VM_READ),
         ("VM_WRITE|VM_OPERATION", PROCESS_VM_WRITE | PROCESS_VM_OPERATION),
         ("TERMINATE", PROCESS_TERMINATE),
+        ("CREATE_THREAD", PROCESS_CREATE_THREAD),
+        ("DUP_HANDLE", PROCESS_DUP_HANDLE),
     ];
     for (name, m) in masks {
         let h = unsafe { OpenProcess(m, 0, pid) };
@@ -215,22 +224,127 @@ fn certstore(name: &str) {
     out("certstore", name, true, 0, &format!("\"certs\":{}", n));
 }
 
+/// certstore:LM:ROOT or certstore:CU:ROOT: open read-only, the way a TLS verifier does, and count.
+fn certstore_ro(arg: &str) {
+    let (loc, name) = arg.split_once(':').unwrap_or(("LM", arg));
+    const READONLY: u32 = 0x8000;
+    let flags = if loc == "CU" { 0x10000 } else { 0x20000 } | READONLY;
+    let w = wide(name);
+    let st = unsafe { CertOpenStore(10 as _, 0, 0, flags, w.as_ptr() as *const c_void) };
+    if st.is_null() {
+        return out("certstore", arg, false, last_err(), "");
+    }
+    let mut n = 0;
+    let mut c: *const CERT_CONTEXT = null();
+    loop {
+        c = unsafe { CertEnumCertificatesInStore(st, c) };
+        if c.is_null() {
+            break;
+        }
+        n += 1;
+    }
+    unsafe { CertCloseStore(st, 0) };
+    out("certstore", arg, true, 0, &format!("\"certs\":{}", n));
+}
+
+/// mkdir:PATH: create a folder and remove it again.
+fn mkdir(path: &str) {
+    let w = wide(path);
+    let ok = unsafe { CreateDirectoryW(w.as_ptr(), null()) } != 0;
+    let e = if ok { 0 } else { last_err() };
+    if ok {
+        unsafe { RemoveDirectoryW(w.as_ptr()) };
+    }
+    out("mkdir", path, ok, e, "");
+}
+
+/// kill:PID: actually terminate another process. Only ever pointed at stand-ins the driver started.
+fn kill(arg: &str) {
+    let pid: u32 = arg.parse().unwrap_or(0);
+    let h = unsafe { OpenProcess(PROCESS_TERMINATE, 0, pid) };
+    if h.is_null() {
+        return out("kill", arg, false, last_err(), "\"step\":\"open\"");
+    }
+    let ok = unsafe { TerminateProcess(h, 99) } != 0;
+    let e = if ok { 0 } else { last_err() };
+    unsafe { CloseHandle(h) };
+    out("kill", arg, ok, e, "\"step\":\"terminate\"");
+}
+
+/// tcp:HOST:PORT: name lookup, then a plain connection.
+fn tcp(arg: &str) {
+    use std::net::{TcpStream, ToSocketAddrs};
+    let t0 = std::time::Instant::now();
+    let addrs: Vec<_> = match arg.to_socket_addrs() {
+        Ok(a) => a.collect(),
+        Err(e) => return out("tcp", arg, false, e.raw_os_error().unwrap_or(-1) as u32, "\"step\":\"dns\""),
+    };
+    let Some(a) = addrs.first() else { return out("tcp", arg, false, 11001, "\"step\":\"dns\"") };
+    match TcpStream::connect_timeout(a, std::time::Duration::from_secs(8)) {
+        Ok(_) => out("tcp", arg, true, 0, &format!("\"ms\":{}", t0.elapsed().as_millis())),
+        Err(e) => out("tcp", arg, false, e.raw_os_error().unwrap_or(-1) as u32, "\"step\":\"connect\""),
+    }
+}
+
+/// selfdacl: replace my process's DACL with my user SID + SYSTEM only, dropping the logon SID's default entry.
+fn selfdacl() {
+    use windows_sys::Win32::Security::Authorization::*;
+    unsafe {
+        let mut t: HANDLE = null_mut();
+        OpenProcessToken(GetCurrentProcess(), TOKEN_QUERY, &mut t);
+        let (me, sys) = (Sid::parse(&user_sid(t)).unwrap(), Sid::parse("S-1-5-18").unwrap());
+        CloseHandle(t);
+        let size = 8 + 2 * 8 + GetLengthSid(me.0) + GetLengthSid(sys.0) + 16;
+        let mut acl = vec![0u64; (size as usize + 7) / 8];
+        let pa = acl.as_mut_ptr() as *mut ACL;
+        InitializeAcl(pa, size, ACL_REVISION);
+        AddAccessAllowedAce(pa, ACL_REVISION, PROCESS_ALL_ACCESS, me.0);
+        AddAccessAllowedAce(pa, ACL_REVISION, PROCESS_ALL_ACCESS, sys.0);
+        let e = SetSecurityInfo(GetCurrentProcess(), SE_KERNEL_OBJECT, 4 | 0x8000_0000, null_mut(), null_mut(), pa, null());
+        out("selfdacl", "", e == 0, e, "");
+    }
+}
+
+/// clipread:TEXT: is the clipboard's text exactly TEXT? Nothing else about the clipboard is reported.
+fn clipread(want: &str) {
+    if unsafe { OpenClipboard(null_mut()) } == 0 {
+        return out("clipread", "", false, last_err(), "\"step\":\"open\"");
+    }
+    let h = unsafe { GetClipboardData(13) };
+    if h.is_null() {
+        let e = last_err();
+        unsafe { CloseClipboard() };
+        return out("clipread", "", false, e, "\"step\":\"getdata\"");
+    }
+    let p = unsafe { GlobalLock(h as _) } as *const u16;
+    let got = from_wide(p);
+    unsafe {
+        GlobalUnlock(h as _);
+        CloseClipboard();
+    }
+    out("clipread", "", got == want, 0, &format!("\"marker_matches\":{}", got == want));
+}
+
 fn https(host: &str) {
+    web(host, "https", WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY, 443, WINHTTP_FLAG_SECURE)
+}
+
+fn web(host: &str, label: &str, access: u32, port: u16, secure: u32) {
     let t0 = std::time::Instant::now();
     let agent = wide("wrt-probe");
     let r: Result<u32, (&str, u32)> = unsafe {
-        let ses = WinHttpOpen(agent.as_ptr(), WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY, null(), null(), 0);
+        let ses = WinHttpOpen(agent.as_ptr(), access, null(), null(), 0);
         if ses.is_null() {
             Err(("open", last_err()))
         } else {
             let h = wide(host);
-            let con = WinHttpConnect(ses, h.as_ptr(), 443, 0);
+            let con = WinHttpConnect(ses, h.as_ptr(), port, 0);
             let res = if con.is_null() {
                 Err(("connect", last_err()))
             } else {
                 let verb = wide("HEAD");
                 let obj = wide("/");
-                let req = WinHttpOpenRequest(con, verb.as_ptr(), obj.as_ptr(), null(), null(), null(), WINHTTP_FLAG_SECURE);
+                let req = WinHttpOpenRequest(con, verb.as_ptr(), obj.as_ptr(), null(), null(), null(), secure);
                 let res = if req.is_null() {
                     Err(("request", last_err()))
                 } else if WinHttpSendRequest(req, null(), 0, null(), 0, 0, 0) == 0 {
@@ -262,15 +376,22 @@ fn https(host: &str) {
     };
     let ms = t0.elapsed().as_millis();
     match r {
-        Ok(code) => out("https", host, true, 0, &format!("\"status\":{},\"ms\":{}", code, ms)),
-        Err((step, e)) => out("https", host, false, e, &format!("\"step\":{},\"ms\":{}", js(step), ms)),
+        Ok(code) => out(label, host, true, 0, &format!("\"status\":{},\"ms\":{}", code, ms)),
+        Err((step, e)) => out(label, host, false, e, &format!("\"step\":{},\"ms\":{}", js(step), ms)),
     }
 }
 
 fn pipe(name: &str) {
     let p = format!("\\\\.\\pipe\\{}", name);
     for (label, acc) in [("read", GENERIC_READ), ("read+write", GENERIC_READ | GENERIC_WRITE)] {
-        let (h, e) = open_file(&p, acc, OPEN_EXISTING, 0);
+        let (mut h, mut e) = open_file(&p, acc, OPEN_EXISTING, 0);
+        for _ in 0..30 {
+            if e != 2 && e != 231 {
+                break;
+            }
+            std::thread::sleep(std::time::Duration::from_millis(50));
+            (h, e) = open_file(&p, acc, OPEN_EXISTING, 0);
+        }
         if e == 0 {
             unsafe { CloseHandle(h) };
         }
@@ -475,6 +596,184 @@ fn credcount() {
     out("credcount", "", ok || e == 1168, e, &format!("\"count\":{}", n));
 }
 
+static MARKER: [u8; 26] = *b"HABIT-DAEMON-SECRET-MARKER";
+
+/// Daemon stand-in: keep a known marker in memory and say where it is.
+fn hold(ms: &str) {
+    let addr = std::hint::black_box(MARKER.as_ptr()) as usize;
+    out("hold", ms, true, 0, &format!("\"addr\":\"{:x}\"", addr));
+    std::thread::sleep(std::time::Duration::from_millis(ms.parse().unwrap_or(60000)));
+    std::hint::black_box(&MARKER);
+}
+
+/// peek:PID:HEXADDR: actually read another process's memory and compare it with the marker.
+fn peek(arg: &str) {
+    let (pid, addr) = arg.split_once(':').unwrap_or((arg, "0"));
+    let pid: u32 = pid.parse().unwrap_or(0);
+    let addr = usize::from_str_radix(addr, 16).unwrap_or(0);
+    let h = unsafe { OpenProcess(PROCESS_VM_READ, 0, pid) };
+    if h.is_null() {
+        return out("peek", arg, false, last_err(), "\"step\":\"open\"");
+    }
+    let mut buf = [0u8; 26];
+    let mut n = 0usize;
+    let ok = unsafe { ReadProcessMemory(h, addr as *const c_void, buf.as_mut_ptr() as *mut c_void, 26, &mut n) } != 0;
+    let e = if ok { 0 } else { last_err() };
+    unsafe { CloseHandle(h) };
+    out("peek", arg, ok && buf == MARKER, e, &format!("\"bytes\":{},\"marker_matches\":{}", n, buf == MARKER));
+}
+
+/// How many processes can this token see? Count only.
+fn enumproc() {
+    let s = unsafe { CreateToolhelp32Snapshot(TH32CS_SNAPPROCESS, 0) };
+    if s == INVALID_HANDLE_VALUE {
+        return out("enumproc", "", false, last_err(), "");
+    }
+    let mut pe: PROCESSENTRY32W = unsafe { std::mem::zeroed() };
+    pe.dwSize = std::mem::size_of::<PROCESSENTRY32W>() as u32;
+    let mut n = 0;
+    let mut more = unsafe { Process32FirstW(s, &mut pe) } != 0;
+    while more {
+        n += 1;
+        more = unsafe { Process32NextW(s, &mut pe) } != 0;
+    }
+    unsafe { CloseHandle(s) };
+    out("enumproc", "", n > 0, 0, &format!("\"processes\":{}", n));
+}
+
+unsafe extern "system" fn count_win(h: HWND, l: LPARAM) -> BOOL {
+    unsafe {
+        if IsWindowVisible(h) != 0 {
+            *(l as *mut u32) += 1;
+        }
+    }
+    1
+}
+
+/// How many visible top-level windows can this token enumerate? Count only.
+// Can this process reach a desktop by name? Then count that desktop's visible windows.
+fn opendesk(name: &str) {
+    let w: Vec<u16> = name.encode_utf16().chain(Some(0)).collect();
+    // DESKTOP_READOBJECTS | DESKTOP_ENUMERATE
+    let h = unsafe { OpenDesktopW(w.as_ptr(), 0, 0, 0x0001 | 0x0040) };
+    if h.is_null() {
+        out("opendesk", name, false, last_err(), "");
+        return;
+    }
+    let mut n = 0u32;
+    unsafe { EnumDesktopWindows(h, Some(count_win), &mut n as *mut u32 as LPARAM) };
+    unsafe { CloseDesktop(h) };
+    out("opendesk", name, true, 0, &format!("\"visible\":{}", n));
+}
+
+fn enumwin() {
+    let mut n = 0u32;
+    let ok = unsafe { EnumWindows(Some(count_win), &mut n as *mut u32 as LPARAM) } != 0;
+    out("enumwin", "", ok && n > 0, if ok { 0 } else { last_err() }, &format!("\"visible\":{}", n));
+}
+
+/// Can this token open the clipboard? Counts formats, never reads any content.
+fn clipboard() {
+    let ok = unsafe { OpenClipboard(null_mut()) } != 0;
+    if !ok {
+        return out("clipboard", "", false, last_err(), "");
+    }
+    let n = unsafe { CountClipboardFormats() };
+    unsafe { CloseClipboard() };
+    out("clipboard", "", true, 0, &format!("\"formats\":{}", n));
+}
+
+/// Can this token copy the screen? Nothing is kept or saved: it only counts non-black samples in memory.
+fn screen() {
+    unsafe {
+        let dc = GetDC(null_mut());
+        if dc.is_null() {
+            return out("screen", "", false, last_err(), "\"step\":\"GetDC\"");
+        }
+        let (w, h) = (GetSystemMetrics(SM_CXSCREEN), GetSystemMetrics(SM_CYSCREEN));
+        let mem = CreateCompatibleDC(dc);
+        let bmp = CreateCompatibleBitmap(dc, w, h);
+        SelectObject(mem, bmp as _);
+        let ok = BitBlt(mem, 0, 0, w, h, dc, 0, 0, SRCCOPY) != 0;
+        let e = if ok { 0 } else { last_err() };
+        let (mut lit, mut total) = (0, 0);
+        for y in (0..h).step_by(40) {
+            for x in (0..w).step_by(40) {
+                total += 1;
+                let c = GetPixel(mem, x, y);
+                if c != 0 && c != 0xFFFF_FFFF {
+                    lit += 1;
+                }
+            }
+        }
+        DeleteObject(bmp as _);
+        DeleteDC(mem);
+        ReleaseDC(null_mut(), dc);
+        out("screen", "", ok && lit > 0, e, &format!("\"samples\":{},\"non_black\":{}", total, lit));
+    }
+}
+
+/// postmsg:HEXHWND: post a message no window acts on (WM_USER+0x1234). UIPI refuses it from Low to Medium.
+fn postmsg(arg: &str) {
+    let h = usize::from_str_radix(arg.trim_start_matches("0x"), 16).unwrap_or(0) as HWND;
+    let ok = unsafe { PostMessageW(h, WM_USER + 0x1234, 0, 0) } != 0;
+    out("postmsg", arg, ok, if ok { 0 } else { last_err() }, "");
+}
+
+/// brokerwait:PATH: wait for a daemon to duplicate a file handle into me and write its value to PATH.
+fn brokerwait(path: &str) {
+    for _ in 0..200 {
+        if let Ok(t) = std::fs::read_to_string(path) {
+            let t = t.trim();
+            if !t.is_empty() {
+                out("brokerwait", path, true, 0, "");
+                handle_io(t, false);
+                handle_io(t, true);
+                return;
+            }
+        }
+        std::thread::sleep(std::time::Duration::from_millis(50));
+    }
+    out("brokerwait", path, false, 1460, "");
+}
+
+#[link(name = "ntdll")]
+unsafe extern "system" {
+    fn NtQuerySecurityObject(h: HANDLE, info: u32, sd: *mut c_void, len: u32, need: *mut u32) -> i32;
+}
+
+/// objsd:PATH: the DACL of an object-manager directory, in SDDL. For a section use a .dll path.
+fn objsd(path: &str) {
+    let w: Vec<u16> = path.encode_utf16().collect();
+    let us = UnicodeString { len: (w.len() * 2) as u16, max: (w.len() * 2) as u16, buf: w.as_ptr() };
+    let oa = ObjAttrs { len: std::mem::size_of::<ObjAttrs>() as u32, root: null_mut(), name: &us, attrs: 0x40, sd: null(), qos: null() };
+    let mut h: HANDLE = null_mut();
+    const READ_CONTROL_: u32 = 0x0002_0000;
+    let is_section = path.to_ascii_lowercase().ends_with(".dll");
+    let st = unsafe {
+        if is_section { NtOpenSection(&mut h, READ_CONTROL_, &oa) } else { NtOpenDirectoryObject(&mut h, READ_CONTROL_, &oa) }
+    };
+    if st < 0 {
+        return out("objsd", path, false, 0, &format!("\"ntstatus\":\"0x{:08X}\"", st as u32));
+    }
+    let mut buf = vec![0u64; 512];
+    let mut need = 0u32;
+    let st = unsafe { NtQuerySecurityObject(h, 4 | 0x10, buf.as_mut_ptr() as *mut c_void, 4096, &mut need) };
+    let mut sddl: *mut u16 = null_mut();
+    let mut text = String::new();
+    if st >= 0 {
+        unsafe {
+            if windows_sys::Win32::Security::Authorization::ConvertSecurityDescriptorToStringSecurityDescriptorW(
+                buf.as_mut_ptr() as *mut c_void, 1, 4 | 0x10, &mut sddl, null_mut()) != 0 {
+                text = from_wide(sddl);
+                LocalFree(sddl as _);
+            }
+            CloseHandle(h);
+        }
+    }
+    out("objsd", path, st >= 0, 0, &format!("\"ntstatus\":\"0x{:08X}\",\"sddl\":{}", st as u32, js(&text)));
+}
+
 fn revert() {
     let ok = unsafe { RevertToSelf() } != 0;
     out("revert", "", ok, if ok { 0 } else { last_err() }, "");
@@ -520,18 +819,44 @@ fn main() {
             "thread" => thread_tok(),
             "revert" => revert(),
             "objdir" => objdir(rest),
+            "objsd" => objsd(rest),
             "hread" => handle_io(rest, false),
             "hwrite" => handle_io(rest, true),
             "dpapi" => dpapi(),
             "credcount" => credcount(),
+            "hold" => hold(rest),
+            "peek" => peek(rest),
+            "enumproc" => enumproc(),
+            "enumwin" => enumwin(),
+            "clipboard" => clipboard(),
+            "screen" => screen(),
+            "postmsg" => postmsg(rest),
+            "brokerwait" => brokerwait(rest),
             "read" => read(rest),
             "write" => write(rest),
             "create" => create(rest),
+            "opendesk" => opendesk(rest),
             "list" => list(rest),
             "proc" => proc_open(rest),
             "reg" => reg(rest),
             "regwrite" => regwrite(rest),
-            "certstore" => certstore(rest),
+            "certopen" => certstore(rest),
+            "certstore" => certstore_ro(rest),
+            "mkdir" => mkdir(rest),
+            "kill" => kill(rest),
+            // Rust's socket start-up panics if WSAStartup fails, which is itself the result here
+            "tcp" => {
+                let a = rest.to_string();
+                std::panic::set_hook(Box::new(|_| {}));
+                if std::panic::catch_unwind(move || tcp(&a)).is_err() {
+                    out("tcp", rest, false, 0, "\"step\":\"WSAStartup panic\"");
+                }
+                let _ = std::panic::take_hook();
+            }
+            "selfdacl" => selfdacl(),
+            "clipread" => clipread(rest),
+            "https0" => web(rest, "https0", WINHTTP_ACCESS_TYPE_NO_PROXY, 443, WINHTTP_FLAG_SECURE),
+            "http0" => web(rest, "http0", WINHTTP_ACCESS_TYPE_NO_PROXY, 80, 0),
             "https" => https(rest),
             "pipe" => pipe(rest),
             "dll" => dll(rest),

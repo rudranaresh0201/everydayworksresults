@@ -1,0 +1,90 @@
+{"recipe": "R0", "rep": 0, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 1, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 2, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 3, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 4, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 5, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 6, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 7, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 8, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 9, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 10, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 11, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 12, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 13, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "R0", "rep": 14, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 0, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 1, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 2, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 3, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 4, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 5, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 6, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 7, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 8, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 9, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 10, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 11, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 12, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 13, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "L", "rep": 14, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X2", "rep": 0, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 1, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 2, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 3, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 4, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 5, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 6, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 7, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 8, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 9, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 10, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 11, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 12, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 13, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X2", "rep": 14, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 0, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 1, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 2, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 3, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 4, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 5, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 6, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 7, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 8, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 9, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 10, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 11, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 12, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 13, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X3", "rep": 14, "result": "context error: SSLError(524324, '[SSL] unknown error (_ssl.c:3138)')"}
+{"recipe": "X4D", "rep": 0, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 1, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 2, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 3, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 4, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 5, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 6, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 7, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 8, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 9, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 10, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 11, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 12, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 13, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "X4D", "rep": 14, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 0, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 1, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 2, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 3, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 4, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 5, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 6, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 7, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 8, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 9, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 10, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 11, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 12, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 13, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}
+{"recipe": "XA", "rep": 14, "result": "ctx_certs=32 verified=True status=HTTP/1.1 200 OK error="}

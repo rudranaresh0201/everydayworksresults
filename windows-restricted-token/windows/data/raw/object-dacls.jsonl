@@ -1,0 +1,9 @@
+﻿{"pid":32668,"check":"objsd","arg":"\\KnownDlls","ok":true,"err":0,"ntstatus":"0x00000000","sddl":"D:(A;;CCDCLCSWSDRCWDWO;;;BA)(A;;CCDCRC;;;WD)(A;;CCDCRC;;;AC)(A;;CCDCRC;;;RC)(A;;CCDCRC;;;S-1-15-2-2)S:"}
+{"pid":32668,"check":"objsd","arg":"\\KnownDlls\\kernel32.dll","ok":true,"err":0,"ntstatus":"0x00000000","sddl":"D:(A;;CCDCLCSWRC;;;WD)(A;;CCDCLCSWRC;;;AC)(A;;CCDCLCSWRC;;;S-1-15-2-2)(A;;CCDCLCSWRC;;;RC)(A;;CCDCLCSWRPSDRCWDWO;;;BA)S:AI(ML;;NW;;;LW)"}
+{"pid":32668,"check":"objsd","arg":"\\BaseNamedObjects","ok":true,"err":0,"ntstatus":"0x00000000","sddl":"D:(A;;CCDCLCSWRC;;;WD)(A;;DC;;;RC)(A;;CCDCLCSWSDRCWDWO;;;S-1-5-90-0-0)(A;;CCDCLCSWSDRCWDWO;;;SY)S:AI(ML;;NW;;;LW)"}
+{"pid":32668,"check":"objsd","arg":"\\Sessions\\1\\BaseNamedObjects","ok":true,"err":0,"ntstatus":"0x00000000","sddl":"D:(A;;CCDCLCSWSDRCWDWO;;;S-1-5-90-0-1)(A;;CCDCLCSWSDRCWDWO;;;SY)(A;OICIIO;GA;;;SY)(A;OICIIO;GA;;;CO)(A;;CCDCLCSWSDRCWDWO;;;S-1-5-21-<machine>-1001)(A;OICIIO;GA;;;S-1-5-5-0-256405)(A;;CCDCLCSWRC;;;S-1-5-5-0-256405)(A;;CCDCLCSWRC;;;BA)(A;CI;CCDC;;;WD)(A;;DC;;;RC)S:(ML;;NW;;;LW)"}
+{"pid":32668,"check":"certstore","arg":"LM:ROOT","ok":true,"err":0,"certs":39}
+{"pid":32668,"check":"certstore","arg":"CU:ROOT","ok":true,"err":0,"certs":39}
+{"pid":32668,"check":"tcp","arg":"www.microsoft.com:443","ok":true,"err":0,"ms":38}
+{"pid":32668,"check":"http0","arg":"www.microsoft.com","ok":true,"err":0,"status":200,"ms":53}
+{"pid":32668,"check":"https0","arg":"www.microsoft.com","ok":true,"err":0,"status":200,"ms":260}
