@@ -15,3 +15,4 @@ Results of the everyday-habit experiments, one folder per experiment (Windows an
 - `windows-hidden-desktop/windows/` — Windows side, the brief itself: findings F1–F16. **A hidden-desktop window can be photographed** with `PrintWindow(PW_RENDERFULLCONTENT)`; Windows Graphics Capture refuses. Locked screen not tested.
 - `linux-virtual-display/container-partial/` — a partial Docker run, stopped early, cross-check only. **Not the real Linux round,** which belongs in `linux-virtual-display/linux/`.
 - `linux-virtual-display/linux/` — the Linux round on private stand-ins: findings F1–F12, notes, raw data, pictures, code.
+- `windows-restricted-token/windows/` — **in progress.** Windows side so far: the spec's token recipe (Users, Everyone, INTERACTIVE disabled) stops every program from starting; the Chromium-style restricting-SIDs recipe works. Notes, handoff, code.
