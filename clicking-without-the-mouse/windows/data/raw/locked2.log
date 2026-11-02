@@ -1,0 +1,26 @@
+routes now {'wts_flags': 1, 'input_desktop': {'opened': True, 'err': 0, 'name': 'Default'}, 'fg': 'other', 'display': 1, 'idle': 186}
+after lock {'wts_flags': 0, 'input_desktop': {'opened': True, 'err': 0, 'name': 'Default'}, 'fg': None, 'display': 0, 'idle': 236}
+display off True after 0
+calc-press tree {'ApplicationFrameWindow': {'descendants': 7, 'target': False}, 'Windows.UI.Core.CoreWindow': {'descendants': 0, 'target': False}}
+editor-set tree {'Notepad': {'descendants': 45, 'target': True}}
+checkbox tree {'ApplicationFrameWindow': {'descendants': 7, 'target': False}, 'Windows.UI.Core.CoreWindow': {'descendants': 0, 'target': False}}
+web-set tree {'Chrome_WidgetWin_1': {'descendants': 54, 'target': False}}
+open before lock calc-press af 0 rep 0 worked False locked True True display 0 -> 0 ['find']
+open before lock calc-press af 0 rep 1 worked False locked True True display 0 -> 0 ['find']
+open before lock editor-set af 0 rep 0 worked True locked True True display 0 -> 0 [True, True]
+open before lock editor-set af 0 rep 1 worked True locked True True display 0 -> 0 [True, True]
+open before lock checkbox af 0 rep 0 worked False locked True True display 0 -> 0 ['find']
+open before lock checkbox af 0 rep 1 worked False locked True True display 0 -> 0 ['find']
+open before lock web-set af 0 rep 0 worked False locked True True display 0 -> 0 ['find', 'find']
+open before lock web-set af 0 rep 1 worked False locked True True display 0 -> 0 ['find', 'find']
+open before lock calc-press af 1 rep 0 worked False locked True True display 0 -> 0 ['find']
+open before lock editor-set af 1 rep 0 worked True locked True True display 0 -> 1 [True, True]
+open before lock checkbox af 1 rep 0 worked False locked True True display 0 -> 0 ['find']
+open before lock web-set af 1 rep 0 worked False locked True True display 0 -> 0 ['find', 'find']
+started calc-press window 3.2 locked True display 0 seen {'ApplicationFrameWindow': {'descendants': 7, 'target': False}, 'Windows.UI.Core.CoreWindow': {'descendants': 68, 'target': True}} worked False
+started editor-set window 2.8 locked True display 0 seen {'Notepad': {'descendants': 45, 'target': True}} worked True
+started checkbox window 2.6 locked True display 0 seen {'ApplicationFrameWindow': {'descendants': 7, 'target': False}, 'Windows.UI.Core.CoreWindow': {'descendants': 70, 'target': True}} worked False
+started web-set window 26.9 locked True display 0 seen {'Chrome_WidgetWin_1': {'descendants': 54, 'target': False}} worked False
+finished, waiting for the password
+after unlock checkbox 0 -> 1 original 1
+done

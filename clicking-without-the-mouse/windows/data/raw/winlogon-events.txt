@@ -1,0 +1,10 @@
+﻿13:28:37 811 The winlogon notification subscriber <TermSrv> began handling the notification event (4).
+14:32:40 811 The winlogon notification subscriber <TermSrv> began handling the notification event (5).
+16:09:20 811 The winlogon notification subscriber <TermSrv> began handling the notification event (4).
+16:10:54 811 The winlogon notification subscriber <TermSrv> began handling the notification event (5).
+16:20:34 811 The winlogon notification subscriber <TermSrv> began handling the notification event (4).
+16:28:30 811 The winlogon notification subscriber <TermSrv> began handling the notification event (5).
+16:32:30 811 The winlogon notification subscriber <TermSrv> began handling the notification event (4).
+16:42:45 811 The winlogon notification subscriber <TermSrv> began handling the notification event (5).
+16:46:02 811 The winlogon notification subscriber <TermSrv> began handling the notification event (4).
+16:55:09 811 The winlogon notification subscriber <TermSrv> began handling the notification event (5).

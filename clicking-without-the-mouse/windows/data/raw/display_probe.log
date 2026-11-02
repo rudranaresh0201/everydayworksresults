@@ -1,0 +1,4 @@
+{"s": 0, "display": 1, "idle": 47, "es": "0x0"}
+{"s": 10, "display": 1, "idle": 57, "es": "0x0"}
+{"s": 20, "display": 0, "idle": 67, "es": "0x0"}
+off, then {"display": 0, "idle": 72}

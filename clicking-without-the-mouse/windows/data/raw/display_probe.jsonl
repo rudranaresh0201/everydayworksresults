@@ -1,0 +1,4 @@
+{"t": "15:55:55", "test": "calc-press", "off_after_s": 58, "display": 0, "idle_at_end": 61, "lowest_idle": 3}
+{"t": "15:57:02", "test": "editor-set", "off_after_s": 58, "display": 0, "idle_at_end": 61, "lowest_idle": 3}
+{"t": "15:58:09", "test": "checkbox", "off_after_s": 58, "display": 0, "idle_at_end": 61, "lowest_idle": 3}
+{"t": "15:59:17", "test": "web-set", "off_after_s": 58, "display": 0, "idle_at_end": 61, "lowest_idle": 3}

@@ -1,0 +1,151 @@
+﻿start 11/02/2026 15:18:38
+=== matrix 15:18:38
+calc-press  front           rep0 af=1 setup=True worked=True late=- calls=[True] ms=[12.6] side={}
+calc-press  front           rep1 af=1 setup=True worked=True late=- calls=[True] ms=[4.7] side={}
+calc-press  front           rep2 af=1 setup=True worked=True late=- calls=[True] ms=[6.9] side={}
+calc-press  front           rep0 af=0 setup=True worked=True late=- calls=[True] ms=[3.3] side={}
+calc-press  front           rep1 af=0 setup=True worked=True late=- calls=[True] ms=[3.1] side={}
+calc-press  front           rep2 af=0 setup=True worked=True late=- calls=[True] ms=[3.2] side={}
+editor-set  front           rep0 af=1 setup=True worked=True late=- calls=[True, True] ms=[23.9, 242.5] side={}
+editor-set  front           rep1 af=1 setup=True worked=True late=- calls=[True, True] ms=[16.9, 196.1] side={}
+editor-set  front           rep2 af=1 setup=True worked=True late=- calls=[True, True] ms=[19.8, 160.7] side={'fg_is_target': (True, False)}
+editor-set  front           rep0 af=0 setup=True worked=True late=- calls=[True, True] ms=[2.3, 324.9] side={}
+editor-set  front           rep1 af=0 setup=True worked=True late=- calls=[True, True] ms=[1.2, 339.8] side={}
+editor-set  front           rep2 af=0 setup=True worked=True late=- calls=[True, True] ms=[1.1, 326.2] side={}
+checkbox    front           rep0 af=1 setup=True worked=True late=- calls=[True] ms=[31.3] side={}
+checkbox    front           rep1 af=1 setup=True worked=True late=- calls=[True] ms=[11.6] side={}
+checkbox    front           rep2 af=1 setup=True worked=True late=- calls=[True] ms=[9.0] side={}
+checkbox    front           rep0 af=0 setup=True worked=True late=- calls=[True] ms=[4.4] side={}
+checkbox    front           rep1 af=0 setup=True worked=True late=- calls=[True] ms=[6.2] side={}
+checkbox    front           rep2 af=0 setup=True worked=True late=- calls=[True] ms=[6.8] side={}
+web-set     front           rep0 af=1 setup=True worked=True late=- calls=[True, True] ms=[14.8, 2.0] side={}
+web-set     front           rep1 af=1 setup=True worked=True late=- calls=[True, True] ms=[18.3, 1.8] side={}
+web-set     front           rep2 af=1 setup=True worked=True late=- calls=[True, True] ms=[17.4, 2.4] side={}
+web-set     front           rep0 af=0 setup=True worked=True late=- calls=[True, True] ms=[5.0, 1.5] side={}
+web-set     front           rep1 af=0 setup=True worked=True late=- calls=[True, True] ms=[2.2, 1.7] side={}
+web-set     front           rep2 af=0 setup=True worked=True late=- calls=[True, True] ms=[4.4, 1.8] side={}
+calc-press  behind          rep0 af=1 setup=True worked=True late=- calls=[True] ms=[72.1] side={'fg_is_target': (False, True), 'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+calc-press  behind          rep1 af=1 setup=True worked=True late=- calls=[True] ms=[45.6] side={'fg_is_target': (False, True), 'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+calc-press  behind          rep2 af=1 setup=True worked=True late=- calls=[True] ms=[38.4] side={'fg_is_target': (False, True), 'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+calc-press  behind          rep0 af=0 setup=True worked=True late=- calls=[True] ms=[4.4] side={}
+calc-press  behind          rep1 af=0 setup=True worked=True late=- calls=[True] ms=[5.1] side={}
+calc-press  behind          rep2 af=0 setup=True worked=True late=- calls=[True] ms=[2.9] side={}
+editor-set  behind          rep0 af=1 setup=True worked=True late=- calls=[True, True] ms=[22.2, 179.3] side={'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+editor-set  behind          rep1 af=1 setup=True worked=True late=- calls=[True, True] ms=[32.3, 201.7] side={'fg_is_target': (False, True), 'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+editor-set  behind          rep2 af=1 setup=True worked=True late=- calls=[True, True] ms=[26.3, 180.5] side={'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+editor-set  behind          rep0 af=0 setup=True worked=True late=- calls=[True, True] ms=[1.7, 344.4] side={}
+editor-set  behind          rep1 af=0 setup=True worked=True late=- calls=[True, True] ms=[1.0, 344.9] side={}
+editor-set  behind          rep2 af=0 setup=True worked=True late=- calls=[True, True] ms=[1.2, 314.8] side={}
+checkbox    behind          rep0 af=1 setup=True worked=True late=- calls=[True] ms=[54.5] side={'fg_is_target': (False, True), 'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+checkbox    behind          rep1 af=1 setup=True worked=True late=- calls=[True] ms=[48.1] side={'fg_is_target': (False, True), 'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+checkbox    behind          rep2 af=1 setup=True worked=True late=- calls=[True] ms=[68.7] side={'fg_is_target': (False, True), 'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+checkbox    behind          rep0 af=0 setup=True worked=True late=- calls=[True] ms=[6.8] side={}
+checkbox    behind          rep1 af=0 setup=True worked=True late=- calls=[True] ms=[5.7] side={}
+checkbox    behind          rep2 af=0 setup=True worked=True late=- calls=[True] ms=[7.4] side={}
+web-set     behind          rep0 af=1 setup=True worked=True late=- calls=[True, True] ms=[35.5, 10.1] side={'fg_is_target': (False, True), 'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+web-set     behind          rep1 af=1 setup=True worked=True late=- calls=[True, True] ms=[29.9, 10.7] side={'fg_is_target': (False, True), 'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+web-set     behind          rep2 af=1 setup=True worked=True late=- calls=[True, True] ms=[17.3, 11.3] side={'fg_is_target': (False, True), 'fg_is_cover': (True, False), 'target_above_cover': (False, True)}
+web-set     behind          rep0 af=0 setup=True worked=True late=- calls=[True, True] ms=[4.1, 1.3] side={}
+web-set     behind          rep1 af=0 setup=True worked=True late=- calls=[True, True] ms=[1.8, 2.1] side={}
+web-set     behind          rep2 af=0 setup=True worked=True late=- calls=[True, True] ms=[4.3, 2.1] side={}
+calc-press  minimised       rep0 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+calc-press  minimised       rep1 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+calc-press  minimised       rep2 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+calc-press  minimised       rep0 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+calc-press  minimised       rep1 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+calc-press  minimised       rep2 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+editor-set  minimised       rep0 af=1 setup=True worked=False late=False calls=[True, 'find Save'] ms=[13.4, None] side={}
+editor-set  minimised       rep1 af=1 setup=True worked=False late=False calls=[True, 'find Save'] ms=[6.9, None] side={}
+editor-set  minimised       rep2 af=1 setup=True worked=False late=False calls=[True, 'find Save'] ms=[6.6, None] side={}
+editor-set  minimised       rep0 af=0 setup=True worked=False late=False calls=[True, 'find Save'] ms=[2.2, None] side={}
+editor-set  minimised       rep1 af=0 setup=True worked=False late=False calls=[True, 'find Save'] ms=[1.1, None] side={}
+editor-set  minimised       rep2 af=0 setup=True worked=False late=False calls=[True, 'find Save'] ms=[5.1, None] side={}
+checkbox    minimised       rep0 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+checkbox    minimised       rep1 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+checkbox    minimised       rep2 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+checkbox    minimised       rep0 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+checkbox    minimised       rep1 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+checkbox    minimised       rep2 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+web-set     minimised       rep0 af=1 setup=True worked=True late=- calls=[True, True] ms=[14.7, 1.8] side={}
+web-set     minimised       rep1 af=1 setup=True worked=True late=- calls=[True, True] ms=[14.9, 2.6] side={}
+web-set     minimised       rep2 af=1 setup=True worked=True late=- calls=[True, True] ms=[6.8, 3.4] side={}
+web-set     minimised       rep0 af=0 setup=True worked=True late=- calls=[True, True] ms=[5.1, 4.3] side={}
+web-set     minimised       rep1 af=0 setup=True worked=True late=- calls=[True, True] ms=[5.7, 2.3] side={}
+web-set     minimised       rep2 af=0 setup=True worked=True late=- calls=[True, True] ms=[4.0, 3.2] side={}
+calc-press  minimised-long  rep0 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+calc-press  minimised-long  rep0 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+editor-set  minimised-long  rep0 af=1 setup=True worked=False late=False calls=[True, 'find Save'] ms=[13.5, None] side={}
+editor-set  minimised-long  rep0 af=0 setup=True worked=False late=False calls=[True, 'find Save'] ms=[2.0, None] side={}
+checkbox    minimised-long  rep0 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+checkbox    minimised-long  rep0 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+web-set     minimised-long  rep0 af=1 setup=True worked=True late=- calls=[True, True] ms=[39.9, 3.8] side={}
+web-set     minimised-long  rep0 af=0 setup=True worked=True late=- calls=[True, True] ms=[4.3, 2.8] side={}
+calc-press  desktop         rep0 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+calc-press  desktop         rep1 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+calc-press  desktop         rep2 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+calc-press  desktop         rep0 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+calc-press  desktop         rep1 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+calc-press  desktop         rep2 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+editor-set  desktop         rep0 af=1 setup=True worked=False late=False calls=['find', 'find File'] ms=[None, None] side={}
+editor-set  desktop         rep1 af=1 setup=True worked=False late=False calls=['find', 'find File'] ms=[None, None] side={}
+editor-set  desktop         rep2 af=1 setup=True worked=False late=False calls=['find', 'find File'] ms=[None, None] side={}
+editor-set  desktop         rep0 af=0 setup=True worked=False late=False calls=['find', 'find File'] ms=[None, None] side={}
+editor-set  desktop         rep1 af=0 setup=True worked=False late=False calls=['find', 'find File'] ms=[None, None] side={}
+editor-set  desktop         rep2 af=0 setup=True worked=False late=False calls=['find', 'find File'] ms=[None, None] side={}
+checkbox    desktop         rep0 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+checkbox    desktop         rep1 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+checkbox    desktop         rep2 af=1 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+checkbox    desktop         rep0 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+checkbox    desktop         rep1 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+checkbox    desktop         rep2 af=0 setup=True worked=False late=False calls=['find'] ms=[None] side={}
+web-set     desktop         rep0 af=1 setup=True worked=True late=- calls=[True, True] ms=[34.9, 16.0] side={'fg_is_target': (False, True), 'target_on_current_desktop': (False, True), 'user_view_still_on_first_desktop': (True, False)}
+web-set     desktop         rep1 af=1 setup=True worked=True late=- calls=[True, True] ms=[32.5, 11.6] side={'fg_is_target': (False, True), 'target_on_current_desktop': (False, True), 'user_view_still_on_first_desktop': (True, False)}
+web-set     desktop         rep2 af=1 setup=True worked=True late=- calls=[True, True] ms=[23.7, 16.5] side={'fg_is_target': (False, True), 'target_on_current_desktop': (False, True), 'user_view_still_on_first_desktop': (True, False)}
+web-set     desktop         rep0 af=0 setup=True worked=True late=- calls=[True, True] ms=[7.0, 3.6] side={}
+web-set     desktop         rep1 af=0 setup=True worked=True late=- calls=[True, True] ms=[2.9, 2.6] side={}
+web-set     desktop         rep2 af=0 setup=True worked=True late=- calls=[True, True] ms=[3.7, 3.6] side={}
+=== speed 15:46:02
+front af 1 rep 0 setup True n 100 median 6.615 blocks [15, 15, 15, 15, 15, 15, 10] 
+front af 1 rep 1 setup True n 100 median 5.425 blocks [15, 15, 15, 15, 15, 15, 10] 
+front af 1 rep 2 setup True n 100 median 6.26 blocks [15, 15, 15, 15, 15, 15, 10] 
+front af 0 rep 0 setup True n 100 median 5.5649999999999995 blocks [15, 15, 15, 15, 15, 15, 10] 
+front af 0 rep 1 setup True n 100 median 5.44 blocks [15, 15, 15, 15, 15, 15, 10] 
+front af 0 rep 2 setup True n 100 median 5.24 blocks [15, 15, 15, 15, 15, 15, 10] 
+behind af 1 rep 0 setup True n 100 median 5.6850000000000005 blocks [15, 15, 15, 15, 15, 15, 10] 
+behind af 1 rep 1 setup True n 100 median 5.495 blocks [15, 15, 15, 15, 15, 15, 10] 
+behind af 1 rep 2 setup True n 100 median 5.58 blocks [15, 15, 15, 15, 15, 15, 10] 
+behind af 0 rep 0 setup True n 100 median 4.949999999999999 blocks [15, 15, 15, 15, 15, 15, 10] 
+behind af 0 rep 1 setup True n 100 median 4.725 blocks [15, 15, 15, 15, 15, 15, 10] 
+behind af 0 rep 2 setup True n 100 median 4.99 blocks [15, 15, 15, 15, 15, 15, 10] 
+=== tricky 15:47:46
+disabled Calculator button Memory recall enabled False call ok False call 0x80040200 display changed False
+disabled Calculator button Clear all memory enabled False call ok False call 0x80040200 display changed False
+disabled web button call ok False call 0x80040200 page saw 0
+div with role=button, click listener call ok True None None page saw 1
+read-only web field call ok False call 0x80131509 value locked
+field against page copy {"field":"555","state":"555","events":1}
+system Save as dialog, Cancel menu True None top level True found True press True None gone after True
+vs code window True
+VS Code activity bar Search (Ctrl+Shift+F) call False find None panel before False after False
+VS Code activity bar Extensions (Ctrl+Shift+X) call False pattern no Invoke panel before False after False
+vs code tabs ['Explorer (Ctrl+Shift+E)', 'Search (Ctrl+Shift+F)', 'Source Control (Ctrl+Shift+G)', 'Run and Debug (Ctrl+Shift+D)', 'Extensions (Ctrl+Shift+X)', 'Chat (Ctrl+Alt+I)']
+=== asleep 15:48:40
+waiting for the display to go off
+display 1 after 180 s
+calc-press af 1 rep 0 worked True display 1 -> 1 [True]
+calc-press af 1 rep 1 worked True display 1 -> 1 [True]
+calc-press af 0 rep 0 worked True display 1 -> 1 [True]
+calc-press af 0 rep 1 worked False display 1 -> 1 [True]
+editor-set af 1 rep 0 worked True display 1 -> 1 [True, True]
+editor-set af 1 rep 1 worked True display 1 -> 1 [True, True]
+editor-set af 0 rep 0 worked True display 1 -> 1 [True, True]
+editor-set af 0 rep 1 worked True display 1 -> 1 [True, True]
+checkbox af 1 rep 0 worked True display 1 -> 1 [True]
+checkbox af 1 rep 1 worked True display 1 -> 1 [True]
+checkbox af 0 rep 0 worked True display 1 -> 1 [True]
+checkbox af 0 rep 1 worked True display 1 -> 1 [True]
+web-set af 1 rep 0 worked True display 1 -> 1 [True, True]
+web-set af 1 rep 1 worked True display 1 -> 1 [True, True]
+web-set af 0 rep 0 worked True display 1 -> 1 [True, True]
+web-set af 0 rep 1 worked True display 1 -> 1 [True, True]
+done 11/02/2026 15:53:15

@@ -1,0 +1,24 @@
+waiting for an idle machine
+part1 display off True
+part1 web opened with display 1 locked False seen {'Chrome_WidgetWin_1': {'descendants': 64, 'target': True}} worked True
+part2 opened with display 1
+before lock calc-press {'ApplicationFrameWindow': {'descendants': 76, 'target': True}}
+before lock editor-set {'Notepad': {'descendants': 45, 'target': True}}
+before lock checkbox {'ApplicationFrameWindow': {'descendants': 78, 'target': True}}
+before lock web-set {'Chrome_WidgetWin_1': {'descendants': 64, 'target': True}}
+part2 display off True after 32
+locked and off calc-press {'ApplicationFrameWindow': {'descendants': 7, 'target': False}, 'Windows.UI.Core.CoreWindow': {'descendants': 0, 'target': False}}
+locked and off editor-set {'Notepad': {'descendants': 45, 'target': True}}
+locked and off checkbox {'ApplicationFrameWindow': {'descendants': 7, 'target': False}, 'Windows.UI.Core.CoreWindow': {'descendants': 0, 'target': False}}
+locked and off web-set {'Chrome_WidgetWin_1': {'descendants': 64, 'target': True}}
+cell calc-press rep 0 worked False locked True display 0 -> 0 ['find']
+cell calc-press rep 1 worked False locked True display 0 -> 0 ['find']
+cell editor-set rep 0 worked True locked True display 0 -> 0 [True, True]
+cell editor-set rep 1 worked True locked True display 0 -> 0 [True, True]
+cell checkbox rep 0 worked False locked True display 0 -> 0 ['find']
+cell checkbox rep 1 worked False locked True display 0 -> 0 ['find']
+cell web-set rep 0 worked True locked True display 0 -> 0 [True, True]
+cell web-set rep 1 worked True locked True display 0 -> 0 [True, True]
+finished, waiting for the password
+after unlock checkbox 1 -> 1
+done

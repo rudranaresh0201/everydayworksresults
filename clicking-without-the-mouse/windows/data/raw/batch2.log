@@ -1,0 +1,84 @@
+=== asleep_tree 16:16:41
+display on        calc-press  display 1 {"ApplicationFrameWindow": {"descendants": 76, "target": true}}
+display on        checkbox    display 1 {"ApplicationFrameWindow": {"descendants": 78, "target": true}}
+display 0 after 106
+display off       calc-press  display 0 {"ApplicationFrameWindow": {"descendants": 7, "target": false}, "Windows.UI.Core.CoreWindow": {"descendants": 0, "target": false}}
+display off       checkbox    display 0 {"ApplicationFrameWindow": {"descendants": 7, "target": false}, "Windows.UI.Core.CoreWindow": {"descendants": 0, "target": false}}
+display on again  calc-press  display 1 {"ApplicationFrameWindow": {"descendants": 76, "target": true}}
+display on again  checkbox    display 1 {"ApplicationFrameWindow": {"descendants": 82, "target": true}}
+press after wake {'worked': True, 'before': 'Display is 0', 'now': 'Display is 7', 'via': 'ApplicationFrameWindow'} foreground changed False
+=== vscode 16:19:19
+front pointer moved False foreground changed False 
+   button Go Back (Alt+LeftArrow)                  ok False 0x80040200 nodes [187, 187] changed False 
+   button Go Forward (Alt+RightArrow)              ok False 0x80040200 nodes [187, 187] changed False 
+   button More Actions                             ok False no Invoke nodes None changed None 
+   button Customize Layout...                      ok True  nodes [187, 252] changed True 
+   button Toggle Primary Side Bar (Ctrl+B)         ok False no Invoke nodes None changed None 
+   button Toggle Panel (Ctrl+J)                    ok False no Invoke nodes None changed None 
+   button Toggle Secondary Side Bar (Ctrl+Alt+B)   ok False no Invoke nodes None changed None 
+   button Views and More Actions...                ok False no Invoke nodes None changed None 
+   button Hide Secondary Side Bar (Ctrl+Alt+B)     ok True  nodes [252, 197] changed True 
+   button Add Context... (Ctrl+/)                  ok False gone nodes None changed None 
+   button Agent                                    ok False gone nodes None changed None 
+   button Configure Tools...                       ok False gone nodes None changed None 
+   tab Search (Ctrl+Shift+F)                    ok True  nodes [197, 218] changed True SelectionItem
+   tab Explorer (Ctrl+Shift+E)                  ok True  nodes [218, 221] changed True SelectionItem
+behind pointer moved False foreground changed False 
+   button Go Back (Alt+LeftArrow)                  ok False 0x80040200 nodes [187, 187] changed False 
+   button Go Forward (Alt+RightArrow)              ok False 0x80040200 nodes [187, 187] changed False 
+   button More Actions                             ok False no Invoke nodes None changed None 
+   button Customize Layout...                      ok True  nodes [187, 252] changed True 
+   button Toggle Primary Side Bar (Ctrl+B)         ok False no Invoke nodes None changed None 
+   button Toggle Panel (Ctrl+J)                    ok False no Invoke nodes None changed None 
+   button Toggle Secondary Side Bar (Ctrl+Alt+B)   ok False no Invoke nodes None changed None 
+   button Views and More Actions...                ok False no Invoke nodes None changed None 
+   button Hide Secondary Side Bar (Ctrl+Alt+B)     ok True  nodes [252, 197] changed True 
+   button Add Context... (Ctrl+/)                  ok False gone nodes None changed None 
+   button Agent                                    ok False gone nodes None changed None 
+   button Configure Tools...                       ok False gone nodes None changed None 
+   tab Search (Ctrl+Shift+F)                    ok True  nodes [197, 218] changed True SelectionItem
+   tab Explorer (Ctrl+Shift+E)                  ok True  nodes [218, 221] changed True SelectionItem
+=== locked 16:20:17
+30 s after locking calc-press tree {'ApplicationFrameWindow': {'descendants': 7, 'target': False}, 'Windows.UI.Core.CoreWindow': {'descendants': 0, 'target': False}}
+30 s after locking editor-set tree {'Notepad': {'descendants': 45, 'target': True}}
+30 s after locking checkbox tree {'ApplicationFrameWindow': {'descendants': 7, 'target': False}, 'Windows.UI.Core.CoreWindow': {'descendants': 0, 'target': False}}
+30 s after locking web-set tree {'Chrome_WidgetWin_1': {'descendants': 64, 'target': True}}
+30 s after locking calc-press af 1 rep 0 worked False ['find']
+30 s after locking calc-press af 1 rep 1 worked False ['find']
+30 s after locking calc-press af 0 rep 0 worked False ['find']
+30 s after locking calc-press af 0 rep 1 worked False ['find']
+30 s after locking editor-set af 1 rep 0 worked True [True, True]
+30 s after locking editor-set af 1 rep 1 worked True [True, True]
+30 s after locking editor-set af 0 rep 0 worked True [True, True]
+30 s after locking editor-set af 0 rep 1 worked True [True, True]
+30 s after locking checkbox af 1 rep 0 worked False ['find']
+30 s after locking checkbox af 1 rep 1 worked False ['find']
+30 s after locking checkbox af 0 rep 0 worked False ['find']
+30 s after locking checkbox af 0 rep 1 worked False ['find']
+30 s after locking web-set af 1 rep 0 worked True [True, True]
+30 s after locking web-set af 1 rep 1 worked True [True, True]
+30 s after locking web-set af 0 rep 0 worked True [True, True]
+30 s after locking web-set af 0 rep 1 worked True [True, True]
+5 min after locking calc-press tree {'ApplicationFrameWindow': {'descendants': 7, 'target': False}, 'Windows.UI.Core.CoreWindow': {'descendants': 0, 'target': False}}
+5 min after locking editor-set tree {'Notepad': {'descendants': 45, 'target': True}}
+5 min after locking checkbox tree {'ApplicationFrameWindow': {'descendants': 7, 'target': False}, 'Windows.UI.Core.CoreWindow': {'descendants': 0, 'target': False}}
+5 min after locking web-set tree {'Chrome_WidgetWin_1': {'descendants': 64, 'target': True}}
+5 min after locking calc-press af 1 rep 0 worked False ['find']
+5 min after locking calc-press af 1 rep 1 worked False ['find']
+5 min after locking calc-press af 0 rep 0 worked False ['find']
+5 min after locking calc-press af 0 rep 1 worked False ['find']
+5 min after locking editor-set af 1 rep 0 worked True [True, True]
+5 min after locking editor-set af 1 rep 1 worked True [True, True]
+5 min after locking editor-set af 0 rep 0 worked True [True, True]
+5 min after locking editor-set af 0 rep 1 worked True [True, True]
+5 min after locking checkbox af 1 rep 0 worked False ['find']
+5 min after locking checkbox af 1 rep 1 worked False ['find']
+5 min after locking checkbox af 0 rep 0 worked False ['find']
+5 min after locking checkbox af 0 rep 1 worked False ['find']
+5 min after locking web-set af 1 rep 0 worked True [True, True]
+5 min after locking web-set af 1 rep 1 worked True [True, True]
+5 min after locking web-set af 0 rep 0 worked True [True, True]
+5 min after locking web-set af 0 rep 1 worked True [True, True]
+=== locked finished 16:29:14
+after unlock checkbox 1 -> 1 original 1
+done 16:29:26
