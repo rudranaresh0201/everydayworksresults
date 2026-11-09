@@ -1,0 +1,10 @@
+{"surface": "x11", "case": "web:Disabled button", "call": true, "why": null, "actions": ["doDefault", "showContextMenu"], "page_before": "S0 D0 F0 I0 V[]", "page_after": "S0 D0 F0 I0 V[]"}
+{"surface": "x11", "case": "web:Fake button made from a div", "call": true, "why": null, "actions": ["press", "showContextMenu"], "page_before": "S0 D0 F0 I0 V[]", "page_after": "S0 D0 F1 I0 V[]"}
+{"surface": "x11", "case": "web:Submit", "call": true, "why": null, "actions": ["press", "showContextMenu"], "page_before": "S0 D0 F1 I0 V[]", "page_after": "S1 D0 F1 I0 V[]"}
+{"surface": "x11", "case": "web:readonly set", "call": {"ok": false, "why": "not found", "wall_ms": 240}}
+{"surface": "x11", "case": "web:amount interfaces", "call": {"ok": false, "why": "no EditableText interface", "role": "entry", "ifaces": ["Accessible", "Action", "Collection", "Component", "Document", "Hyperlink", "Text"], "wall_ms": 186}}
+{"surface": "x11", "case": "calc:disabled element", "call": {"ok": false, "err": null, "ms": 0.67, "actions": ["click"], "used": "click", "role": "button", "name": "Undo", "wall_ms": 334}, "before": "", "after": ""}
+{"surface": "x11", "case": "editor:disabled element", "call": {"ok": false, "why": "no disabled element showing", "wall_ms": 331}, "before": ["note.txt (~/) - Text Editor"], "after": ["note.txt (~/) - Text Editor"]}
+{"surface": "x11", "case": "dialog buttons", "host": "xdg-desktop-portal-gtk", "count": 3, "has_cancel": ["Cancel"]}
+{"surface": "x11", "case": "save-as dialog cancel", "host": "xdg-desktop-portal-gtk", "call": true, "why": null, "cancel_still_there": false}
+{"surface": "x11", "case": "dialog buttons", "host": "gnome-text-editor", "count": 6, "has_cancel": []}

@@ -1,0 +1,21 @@
+display :62 up (a11y-on), files in /var/tmp/xs-62
+== signals
+  lo-calc a.xlsx #0: open holders=['soffice.bin'] markers=['.~lock.a.xlsx#'] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=['.~lock.a.xlsx#']
+  lo-calc a.xlsx #1: open holders=['soffice.bin'] markers=['.~lock.a.xlsx#'] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=['.~lock.a.xlsx#']
+  lo-calc a.xlsx #2: open holders=['soffice.bin'] markers=['.~lock.a.xlsx#'] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=['.~lock.a.xlsx#']
+  lo-calc quarterly_expense_report.xlsx #0: open holders=['soffice.bin'] markers=['.~lock.quarterly_expense_report.xlsx#'] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=['.~lock.quarterly_expense_report.xlsx#']
+  lo-calc quarterly_expense_report.xlsx #1: open holders=['soffice.bin'] markers=['.~lock.quarterly_expense_report.xlsx#'] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=['.~lock.quarterly_expense_report.xlsx#']
+  lo-calc quarterly_expense_report.xlsx #2: open holders=['soffice.bin'] markers=['.~lock.quarterly_expense_report.xlsx#'] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=['.~lock.quarterly_expense_report.xlsx#']
+  text-editor a.csv #0: open holders=[] markers=[] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=[]
+  text-editor a.csv #1: open holders=[] markers=[] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=[]
+  text-editor a.csv #2: open holders=[] markers=[] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=[]
+  vscode a.csv #0: open holders=[] markers=[] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=[]
+  vscode a.csv #1: open holders=[] markers=[] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=[]
+  vscode a.csv #2: open holders=[] markers=[] | clean close=True holders=0 markers=[] | force-quit holders=0 markers=[]
+== saves
+  save lo-calc #0: size 5720->6079 mtime_changed=True inode_changed=True
+  save lo-calc #1: size 6079->6079 mtime_changed=True inode_changed=True
+  save lo-calc #2: size 6079->6076 mtime_changed=True inode_changed=True
+  save lo-calc #3: size 6076->6087 mtime_changed=True inode_changed=True
+  save lo-calc #4: size 6087->6098 mtime_changed=True inode_changed=True
+  save lo-calc #5: size 6098->6107 mtime_changed=True inode_changed=True

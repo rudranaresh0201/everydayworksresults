@@ -1,0 +1,14 @@
+{"case": "names", "n": 37, "names": ["Accounts", "Add Context... (Ctrl+/)", "Add file:v.txt to context", "Agent", "Close", "Close (Ctrl+W)", "Configure Tools...", "Copilot status", "Customize Layout...", "Editor Language Status: $(copilot) No inline suggestion available, Inline suggestions", "Hide Secondary Side Bar (Ctrl+Alt+B)", "LF", "Ln 1, Col 1", "Local", "Manage", "Maximize", "Minimize", "Models, sign in to use Copilot", "More Actions", "More Actions...", "New Chat", "New Chat (Ctrl+N)", "No Problems", "Notifications", "Open Customizations", "Open Quick Access", "Open in Agents Window (Ctrl+Shift+Alt+A)", "Permission picker, Default permissions", "Plain Text", "Screen Reader Optimized", "Sign In", "Spaces: 4", "Split Editor Right (Ctrl+\\) [Alt] Split Editor Down", "Toggle Chat", "UTF-8", "Views and More Actions...", "remote"]}
+{"case": "press", "name": "Accounts", "call": true, "why": null, "used": "open", "nodes_before": 340, "nodes_after": 364}
+{"case": "press", "name": "Add Context... (Ctrl+/)", "call": true, "why": null, "used": "press", "nodes_before": 364, "nodes_after": 432}
+{"case": "press", "name": "Add file:v.txt to context", "call": true, "why": null, "used": "press", "nodes_before": 432, "nodes_after": 341}
+{"case": "press", "name": "Agent", "call": true, "why": null, "used": "open", "nodes_before": 341, "nodes_after": 358}
+{"case": "press", "name": "Close", "call": true, "why": null, "used": "press", "nodes_before": 358, "nodes_after": null}
+{"case": "press", "name": "Close (Ctrl+W)", "call": false, "why": "no app in registry", "used": null, "nodes_before": null, "nodes_after": null}
+{"case": "press", "name": "Configure Tools...", "call": false, "why": "no app in registry", "used": null, "nodes_before": null, "nodes_after": null}
+{"case": "press", "name": "Copilot status", "call": false, "why": "no app in registry", "used": null, "nodes_before": null, "nodes_after": null}
+{"case": "press", "name": "Customize Layout...", "call": false, "why": "no app in registry", "used": null, "nodes_before": null, "nodes_after": null}
+{"case": "press", "name": "Editor Language Status: $(copilot) No inline suggestion available, Inline suggestions", "call": false, "why": "no app in registry", "used": null, "nodes_before": null, "nodes_after": null}
+{"case": "press", "name": "Hide Secondary Side Bar (Ctrl+Alt+B)", "call": false, "why": "no app in registry", "used": null, "nodes_before": null, "nodes_after": null}
+{"case": "press", "name": "LF", "call": false, "why": "no app in registry", "used": null, "nodes_before": null, "nodes_after": null}
+{"case": "setvalue entry", "call": {"ok": false, "why": "no app in registry", "wall_ms": 145}}

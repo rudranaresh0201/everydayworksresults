@@ -1,0 +1,2 @@
+{"stall_s": 60, "moves_sent": 20000, "moves_received": 20000, "clicks_sent": 200, "clicks_received": 200, "closed": [], "inject_s": 3.1, "last_event_after_stall_s": 60.1}
+{"control_no_stall": true, "moves_sent": 5000, "moves_received": 5000}

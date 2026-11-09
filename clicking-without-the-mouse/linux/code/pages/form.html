@@ -1,0 +1,20 @@
+<!doctype html>
+<title>Habit test form</title>
+<h1>Expense</h1>
+<label>Amount <input id="amount" name="amount"></label>
+<label>Readonly <input id="ro" value="fixed" readonly></label>
+<button id="submit">Submit</button>
+<button id="dis" disabled>Disabled button</button>
+<div role="button" tabindex="0" id="fake">Fake button made from a div</div>
+<p id="out">nothing yet</p>
+<script>
+// The window title is how the driver reads the page's own state from outside, with no debugging port.
+let st = {submit: 0, dis: 0, fake: 0, input: 0, last: ""};
+function show() { document.title = "S" + st.submit + " D" + st.dis + " F" + st.fake + " I" + st.input + " V[" + st.last + "]"; }
+const a = document.getElementById("amount");
+a.addEventListener("input", () => { st.input++; show(); });
+document.getElementById("submit").addEventListener("click", () => { st.submit++; st.last = a.value; document.getElementById("out").textContent = "submitted:" + a.value; show(); });
+document.getElementById("dis").addEventListener("click", () => { st.dis++; show(); });
+document.getElementById("fake").addEventListener("click", () => { st.fake++; show(); });
+show();
+</script>

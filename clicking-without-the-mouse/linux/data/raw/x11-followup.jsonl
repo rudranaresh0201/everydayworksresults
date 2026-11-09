@@ -1,0 +1,142 @@
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 0, "n": 30, "calls_true": 30, "landed": 1}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 20, "n": 30, "calls_true": 30, "landed": 3}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 50, "n": 30, "calls_true": 30, "landed": 6}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 100, "n": 30, "calls_true": 30, "landed": 10}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 150, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 200, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 240, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 260, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 300, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 500, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.231, "shown_ms": 251.9}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.24, "shown_ms": 252.7}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.264, "shown_ms": 252.8}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.197, "shown_ms": 252.5}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.325, "shown_ms": 252.2}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.21, "shown_ms": 252.9}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.159, "shown_ms": 253.1}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.214, "shown_ms": 252.4}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.199, "shown_ms": 253.0}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.136, "shown_ms": 252.2}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.229, "shown_ms": 252.5}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.177, "shown_ms": 252.6}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.211, "shown_ms": 252.8}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.195, "shown_ms": 252.8}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.18, "shown_ms": 253.0}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.197, "shown_ms": 252.1}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.219, "shown_ms": 252.9}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.184, "shown_ms": 252.4}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.219, "shown_ms": 252.4}
+{"surface": "x11", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.267, "shown_ms": 252.8}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 0, "n": 30, "calls_true": 30, "landed": 1}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 20, "n": 30, "calls_true": 30, "landed": 3}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 50, "n": 30, "calls_true": 30, "landed": 6}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 100, "n": 30, "calls_true": 30, "landed": 10}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 150, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 200, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 240, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 260, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 300, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 500, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.24, "shown_ms": 252.4}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.319, "shown_ms": 252.4}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.187, "shown_ms": 252.1}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.241, "shown_ms": 252.7}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.216, "shown_ms": 252.1}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.185, "shown_ms": 252.6}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.219, "shown_ms": 252.5}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.222, "shown_ms": 252.5}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.213, "shown_ms": 252.9}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.178, "shown_ms": 252.7}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.159, "shown_ms": 252.4}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.154, "shown_ms": 252.0}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.268, "shown_ms": 253.0}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.308, "shown_ms": 252.5}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.195, "shown_ms": 252.7}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.307, "shown_ms": 252.8}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.205, "shown_ms": 250.6}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.174, "shown_ms": 252.5}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.254, "shown_ms": 251.9}
+{"surface": "x11", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.227, "shown_ms": 253.1}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 0, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 1, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 2, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 3, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 4, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 5, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 6, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 7, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 8, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 9, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 0, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 1, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 2, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 3, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 4, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 5, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 6, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 7, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 8, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 9, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 0, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 1, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 2, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 3, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 4, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 5, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 6, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 7, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 8, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 9, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred-two", "animations": "true", "calls": [true, true], "before": "false", "after_30s_hidden": "false", "after_shown": "true"}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 0, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 1, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 2, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 3, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 4, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 5, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 6, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 7, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 8, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 9, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 0, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 1, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 2, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 3, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 4, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 5, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 6, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 7, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 8, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 9, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 0, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 1, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 2, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 3, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 4, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 5, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 6, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 7, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 8, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "x11", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 9, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "x11", "stage": "deferred-two", "animations": "false", "calls": [true, true], "before": "true", "after_30s_hidden": "true", "after_shown": "false"}
+{"surface": "x11", "stage": "editor-min", "sit": "minimised", "rep": 0, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["0", "0", "0"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "minimised", "rep": 1, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["0", "0", "0"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "minimised", "rep": 2, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["0", "0", "0"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "minimised", "rep": 3, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["0", "0", "0"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "minimised", "rep": 4, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["0", "0", "0"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "minimised", "rep": 5, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["0", "0", "0"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "minimised", "rep": 6, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["0", "0", "0"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "minimised", "rep": 7, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["0", "0", "0"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "minimised", "rep": 8, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["0", "0", "0"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "minimised", "rep": 9, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["0", "0", "0"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "other-desktop", "rep": 0, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["1", "1", "1"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "other-desktop", "rep": 1, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["1", "1", "1"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "other-desktop", "rep": 2, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["1", "1", "1"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "other-desktop", "rep": 3, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["1", "1", "1"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "other-desktop", "rep": 4, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["1", "1", "1"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "other-desktop", "rep": 5, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["1", "1", "1"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "other-desktop", "rep": 6, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["1", "1", "1"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "other-desktop", "rep": 7, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["1", "1", "1"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "other-desktop", "rep": 8, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["1", "1", "1"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}
+{"surface": "x11", "stage": "editor-min", "sit": "other-desktop", "rep": 9, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, true], "target_ws": ["1", "1", "1"], "current_ws": ["0", "0", "0"], "active": ["16777218", "16777218", "16777218"]}

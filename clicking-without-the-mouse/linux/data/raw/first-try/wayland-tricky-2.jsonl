@@ -1,0 +1,9 @@
+{"surface": "wayland", "case": "web:Disabled button", "call": true, "why": null, "actions": ["doDefault", "showContextMenu"], "page_before": "S0 D0 F0 I0 V[]", "page_after": "S0 D0 F0 I0 V[]"}
+{"surface": "wayland", "case": "web:Fake button made from a div", "call": true, "why": null, "actions": ["press", "showContextMenu"], "page_before": "S0 D0 F0 I0 V[]", "page_after": "S0 D0 F1 I0 V[]"}
+{"surface": "wayland", "case": "web:Submit", "call": true, "why": null, "actions": ["press", "showContextMenu"], "page_before": "S0 D0 F1 I0 V[]", "page_after": "S1 D0 F1 I0 V[]"}
+{"surface": "wayland", "case": "web:readonly set", "call": {"ok": false, "why": "not found", "wall_ms": 185}}
+{"surface": "wayland", "case": "web:amount interfaces", "call": {"ok": false, "why": "no EditableText interface", "role": "entry", "ifaces": ["Accessible", "Action", "Collection", "Component", "Document", "Hyperlink", "Text"], "wall_ms": 167}}
+{"surface": "wayland", "case": "calc:disabled element", "call": {"ok": false, "err": null, "ms": 0.28, "actions": ["click"], "used": "click", "role": "button", "name": "Undo", "wall_ms": 237}, "before": "", "after": ""}
+{"surface": "wayland", "case": "editor:disabled element", "call": {"ok": false, "why": "no disabled element showing", "wall_ms": 242}, "before": ["note.txt (~/) - Text Editor"], "after": ["note.txt (~/) - Text Editor"]}
+{"surface": "wayland", "case": "dialog buttons", "host": "gnome-text-editor", "count": 4, "has_cancel": [], "frames": ["note.txt (~/) - Text Editor"]}
+{"surface": "wayland", "case": "save-as dialog cancel", "found": false, "menu": {"ok": true, "err": null, "ms": 69.13, "actions": ["click"], "used": "click", "role": "menu item", "menu_ok": true, "items": 10, "wall_ms": 870}}

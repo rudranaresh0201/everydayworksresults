@@ -1,0 +1,142 @@
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 0, "n": 30, "calls_true": 30, "landed": 1}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 20, "n": 30, "calls_true": 30, "landed": 3}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 50, "n": 30, "calls_true": 30, "landed": 6}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 100, "n": 30, "calls_true": 30, "landed": 10}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 150, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 200, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 240, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 260, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 300, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "gap", "gap_ms": 500, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.823, "shown_ms": 254.5}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.682, "shown_ms": 254.0}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.993, "shown_ms": 256.1}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.704, "shown_ms": 255.0}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.823, "shown_ms": 255.2}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.575, "shown_ms": 253.9}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.735, "shown_ms": 254.7}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.447, "shown_ms": 255.5}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.669, "shown_ms": 253.9}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.558, "shown_ms": 254.6}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.44, "shown_ms": 253.9}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.752, "shown_ms": 256.2}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.816, "shown_ms": 255.5}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.594, "shown_ms": 254.6}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.621, "shown_ms": 254.6}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.741, "shown_ms": 254.6}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.361, "shown_ms": 254.8}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.645, "shown_ms": 253.9}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.751, "shown_ms": 251.3}
+{"surface": "wayland", "stage": "spacing", "sit": "front", "kind": "latency", "call_ms": 0.331, "shown_ms": 255.5}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 0, "n": 30, "calls_true": 30, "landed": 1}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 20, "n": 30, "calls_true": 30, "landed": 3}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 50, "n": 30, "calls_true": 30, "landed": 6}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 100, "n": 30, "calls_true": 30, "landed": 10}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 150, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 200, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 240, "n": 30, "calls_true": 30, "landed": 15}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 260, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 300, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "gap", "gap_ms": 500, "n": 30, "calls_true": 30, "landed": 30}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.698, "shown_ms": 251.6}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.463, "shown_ms": 252.4}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.393, "shown_ms": 251.6}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.661, "shown_ms": 252.0}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.747, "shown_ms": 254.1}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.368, "shown_ms": 252.1}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.461, "shown_ms": 257.5}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 1.33, "shown_ms": 253.1}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 1.37, "shown_ms": 251.9}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.698, "shown_ms": 253.3}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.734, "shown_ms": 251.2}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.867, "shown_ms": 254.6}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.589, "shown_ms": 252.0}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.831, "shown_ms": 252.0}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.7, "shown_ms": 252.3}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.953, "shown_ms": 252.7}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.961, "shown_ms": 251.5}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.517, "shown_ms": 251.4}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.757, "shown_ms": 252.3}
+{"surface": "wayland", "stage": "spacing", "sit": "behind", "kind": "latency", "call_ms": 0.377, "shown_ms": 254.3}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 0, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 1, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 2, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 3, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 4, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 5, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 6, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 7, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 8, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "behind", "rep": 9, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 0, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 1, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 2, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 3, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 4, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 5, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 6, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 7, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 8, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "minimised", "rep": 9, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 0, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 1, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 2, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 3, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 4, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 5, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 6, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 7, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 8, "call": true, "before": "false", "after_3s_hidden": "false", "after_shown": "true", "checked_before": false, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "true", "sit": "other-desktop", "rep": 9, "call": true, "before": "true", "after_3s_hidden": "true", "after_shown": "false", "checked_before": true, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred-two", "animations": "true", "calls": [true, true], "before": "false", "after_30s_hidden": "false", "after_shown": "true"}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 0, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 1, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 2, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 3, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 4, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 5, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 6, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 7, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 8, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "behind", "rep": 9, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 0, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 1, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 2, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 3, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 4, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 5, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 6, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 7, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 8, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "minimised", "rep": 9, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 0, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 1, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 2, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 3, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 4, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 5, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 6, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 7, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 8, "call": true, "before": "true", "after_3s_hidden": "false", "after_shown": "false", "checked_before": true, "checked_after_call": false}
+{"surface": "wayland", "stage": "deferred", "animations": "false", "sit": "other-desktop", "rep": 9, "call": true, "before": "false", "after_3s_hidden": "true", "after_shown": "true", "checked_before": false, "checked_after_call": true}
+{"surface": "wayland", "stage": "deferred-two", "animations": "false", "calls": [true, true], "before": "true", "after_30s_hidden": "true", "after_shown": "true"}
+{"surface": "wayland", "stage": "editor-min", "sit": "minimised", "rep": 0, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, false], "target_ws": [0, 0, 0], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "minimised", "rep": 1, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, false], "target_ws": [0, 0, 0], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "minimised", "rep": 2, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, false], "target_ws": [0, 0, 0], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "minimised", "rep": 3, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, false], "target_ws": [0, 0, 0], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "minimised", "rep": 4, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, false], "target_ws": [0, 0, 0], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "minimised", "rep": 5, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, false], "target_ws": [0, 0, 0], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "minimised", "rep": 6, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, false], "target_ws": [0, 0, 0], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "minimised", "rep": 7, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, false], "target_ws": [0, 0, 0], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "minimised", "rep": 8, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, false], "target_ws": [0, 0, 0], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "minimised", "rep": 9, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [true, true, false], "target_ws": [0, 0, 0], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "other-desktop", "rep": 0, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [false, false, false], "target_ws": [1, 1, 1], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "other-desktop", "rep": 1, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [false, false, false], "target_ws": [1, 1, 1], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "other-desktop", "rep": 2, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [false, false, false], "target_ws": [1, 1, 1], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "other-desktop", "rep": 3, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [false, false, false], "target_ws": [1, 1, 1], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "other-desktop", "rep": 4, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [false, false, false], "target_ws": [1, 1, 1], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "other-desktop", "rep": 5, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [false, false, false], "target_ws": [1, 1, 1], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "other-desktop", "rep": 6, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [false, false, false], "target_ws": [1, 1, 1], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "other-desktop", "rep": 7, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [false, false, false], "target_ws": [1, 1, 1], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "other-desktop", "rep": 8, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [false, false, false], "target_ws": [1, 1, 1], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}
+{"surface": "wayland", "stage": "editor-min", "sit": "other-desktop", "rep": 9, "set_ok": true, "save_ok": true, "save_why": null, "disk": true, "minimised": [false, false, false], "target_ws": [1, 1, 1], "current_ws": [0, 0, 0], "active": ["S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome", "S0 D0 F0 I0 V[] - Google Chrome"]}

@@ -1,0 +1,14 @@
+{"case": "names", "n": 37, "names": ["Accounts", "Add Context... (Ctrl+/)", "Add file:v.txt to context", "Agent", "Close", "Close (Ctrl+W)", "Configure Tools...", "Copilot status", "Customize Layout...", "Editor Language Status: $(copilot) No inline suggestion available, Inline suggestions", "Hide Secondary Side Bar (Ctrl+Alt+B)", "LF", "Ln 1, Col 1", "Local", "Manage", "Maximize", "Minimize", "Models, sign in to use Copilot", "More Actions", "More Actions...", "New Chat", "New Chat (Ctrl+N)", "No Problems", "Notifications", "Open Customizations", "Open Quick Access", "Open in Agents Window (Ctrl+Shift+Alt+A)", "Permission picker, Default permissions", "Plain Text", "Screen Reader Optimized", "Sign In", "Spaces: 4", "Split Editor Right (Ctrl+\\) [Alt] Split Editor Down", "Toggle Chat", "UTF-8", "Views and More Actions...", "remote"]}
+{"case": "press", "name": "Accounts", "call": true, "why": null, "used": "open", "nodes_before": 337, "nodes_after": 361}
+{"case": "press", "name": "Add Context... (Ctrl+/)", "call": true, "why": null, "used": "press", "nodes_before": 361, "nodes_after": 429}
+{"case": "press", "name": "Add file:v.txt to context", "call": true, "why": null, "used": "press", "nodes_before": 429, "nodes_after": 338}
+{"case": "press", "name": "Agent", "call": true, "why": null, "used": "open", "nodes_before": 338, "nodes_after": 355}
+{"case": "press", "name": "Configure Tools...", "call": true, "why": null, "used": "press", "nodes_before": 355, "nodes_after": 343}
+{"case": "press", "name": "Copilot status", "call": true, "why": null, "used": "click", "nodes_before": 343, "nodes_after": 338}
+{"case": "press", "name": "Customize Layout...", "call": true, "why": null, "used": "press", "nodes_before": 338, "nodes_after": 526}
+{"case": "press", "name": "Editor Language Status: $(copilot) No inline suggestion available, Inline suggestions", "call": true, "why": null, "used": "click", "nodes_before": 526, "nodes_after": 526}
+{"case": "press", "name": "Hide Secondary Side Bar (Ctrl+Alt+B)", "call": true, "why": null, "used": "press", "nodes_before": 526, "nodes_after": 425}
+{"case": "press", "name": "LF", "call": true, "why": null, "used": "click", "nodes_before": 425, "nodes_after": 425}
+{"case": "press", "name": "Ln 1, Col 1", "call": true, "why": null, "used": "click", "nodes_before": 425, "nodes_after": 425}
+{"case": "press", "name": "Local", "call": false, "why": "not found", "used": null, "nodes_before": 425, "nodes_after": 425}
+{"case": "setvalue entry", "call": {"ok": false, "why": "no EditableText interface", "role": "entry", "ifaces": ["Accessible", "Action", "Collection", "Component", "Document", "Hypertext", "Hyperlink", "Text"], "wall_ms": 146}}

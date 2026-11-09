@@ -1,0 +1,18 @@
+Mon Nov  2 10:52:53 PM IST 2026
+POWER_SUPPLY_ONLINE=0
+POWER_SUPPLY_STATUS=Discharging
+POWER_SUPPLY_CAPACITY=42
+POWER_SUPPLY_STATUS=Not charging
+POWER_SUPPLY_ONLINE=0
+Ubuntu 26.04.1 LTS
+7.0.0-38-generic
+Model name:                              Intel(R) Core(TM) Ultra 5 125H
+Mem:           6.8Gi       3.3Gi       1.3Gi       820Mi       3.2Gi       3.5Gi
+gnome-calculator 50.0
+Text Editor 50.1 (50.1)
+            GTK: 4.22.4 (Compiled against 4.22.4)
+  GtkSourceView: 5.18.0 (Compiled against 5.18.0)
+Google Chrome 156.0.8078.47 
+GNOME Shell 50.1
+true
+  "version": "1.143.1",
