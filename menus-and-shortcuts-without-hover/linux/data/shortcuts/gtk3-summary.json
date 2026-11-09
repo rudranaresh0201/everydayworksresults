@@ -1,0 +1,190 @@
+{
+ "app": "gtk3",
+ "items": 21,
+ "items_with_chord_in_tree": 12,
+ "by_source": {
+  "keybinding-accel": 12
+ },
+ "matches": [
+  {
+   "chord": [
+    "Ctrl",
+    "n"
+   ],
+   "expect": "New",
+   "hits": [
+    "New"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "o"
+   ],
+   "expect": "Open",
+   "hits": [
+    "Open"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "s"
+   ],
+   "expect": "Save",
+   "hits": [
+    "Save"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl+Shift",
+    "s"
+   ],
+   "expect": "Save As…",
+   "hits": [
+    "Save As…"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "q"
+   ],
+   "expect": "Quit",
+   "hits": [
+    "Quit"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "z"
+   ],
+   "expect": "Undo",
+   "hits": [
+    "Undo"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl+Shift",
+    "z"
+   ],
+   "expect": "Redo",
+   "hits": [
+    "Redo"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "x"
+   ],
+   "expect": "Cut",
+   "hits": [
+    "Cut"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "c"
+   ],
+   "expect": "Copy",
+   "hits": [
+    "Copy"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "v"
+   ],
+   "expect": "Paste",
+   "hits": [
+    "Paste"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "a"
+   ],
+   "expect": "Select All",
+   "hits": [
+    "Select All"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "f"
+   ],
+   "expect": "Find…",
+   "hits": [
+    "Find…"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Alt",
+    "e"
+   ],
+   "expect": null,
+   "hits": [],
+   "sources": [],
+   "correct": true
+  }
+ ],
+ "matcher_correct": 13,
+ "matcher_n": 13
+}

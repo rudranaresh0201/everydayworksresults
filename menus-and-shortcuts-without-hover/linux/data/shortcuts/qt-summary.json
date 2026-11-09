@@ -1,0 +1,195 @@
+{
+ "app": "qt",
+ "items": 18,
+ "items_with_chord_in_tree": 16,
+ "by_source": {
+  "keybinding": 16
+ },
+ "matches": [
+  {
+   "chord": [
+    "Ctrl",
+    "n"
+   ],
+   "expect": "New",
+   "hits": [
+    "New"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "o"
+   ],
+   "expect": "Open",
+   "hits": [
+    "Open"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "s"
+   ],
+   "expect": "Save",
+   "hits": [
+    "Save"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl+Shift",
+    "s"
+   ],
+   "expect": "Save As…",
+   "hits": [
+    "Save As…"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "q"
+   ],
+   "expect": "Quit",
+   "hits": [
+    "Quit"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "z"
+   ],
+   "expect": "Undo",
+   "hits": [
+    "Undo"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl+Shift",
+    "z"
+   ],
+   "expect": "Redo",
+   "hits": [
+    "Redo"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "x"
+   ],
+   "expect": "Cut",
+   "hits": [
+    "Cut"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "c"
+   ],
+   "expect": "Copy",
+   "hits": [
+    "Copy"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "v"
+   ],
+   "expect": "Paste",
+   "hits": [
+    "Paste"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "a"
+   ],
+   "expect": "Select All",
+   "hits": [
+    "Select All"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "f"
+   ],
+   "expect": "Find…",
+   "hits": [
+    "Find…"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Alt",
+    "e"
+   ],
+   "expect": null,
+   "hits": [
+    "Edit",
+    "Preferences"
+   ],
+   "sources": [
+    "keybinding"
+   ],
+   "correct": false
+  }
+ ],
+ "matcher_correct": 12,
+ "matcher_n": 13
+}

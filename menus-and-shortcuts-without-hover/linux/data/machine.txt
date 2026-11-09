@@ -1,0 +1,18 @@
+date: 2026-11-09T10:37:00+05:30
+Ubuntu 26.04.1 LTS
+7.0.0-42-generic
+model name	: Intel(R) Core(TM) Ultra 5 125H
+Mem:           6.8Gi       3.4Gi       1.7Gi       766Mi       2.6Gi       3.4Gi
+power: on battery profile=balanced
+session under test: private Xvfb 1920x1080x24 @96 dpi + Openbox 3.6.1, own D-Bus + AT-SPI bus
+libatspi: 2.60.4-0ubuntu0.1
+at-spi2-core: 2.60.4-0ubuntu0.1
+GTK3: 3.24.52-0ubuntu1  GTK4: 4.22.4+ds-0ubuntu0.1
+Qt (PySide6): 6.12.0
+GNOME Text Editor: Text Editor 50.1 (50.1)
+Nautilus: GNOME nautilus 50.2.2
+GNOME Settings: Local options gnome-control-center 50.3
+LibreOffice: LibreOffice 26.8.1.1 bf6ef2662401c7d6dce671ab4deb26ee0af3a7c1
+Chrome: Google Chrome 156.0.8078.47 
+VS Code: 1.143.1
+Python: Python 3.14.4  PyGObject: 3.56.2

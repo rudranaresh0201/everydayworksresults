@@ -1,0 +1,200 @@
+{
+ "app": "code",
+ "items": 99,
+ "items_with_chord_in_tree": 61,
+ "by_source": {
+  "child-text": 61
+ },
+ "matches": [
+  {
+   "chord": [
+    "Ctrl",
+    "n"
+   ],
+   "expect": "New Text File",
+   "hits": [
+    "New Text File"
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "o"
+   ],
+   "expect": "Open File...",
+   "hits": [
+    "Open File..."
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "s"
+   ],
+   "expect": "Save",
+   "hits": [
+    "Save"
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl+Shift",
+    "s"
+   ],
+   "expect": "Save As...",
+   "hits": [
+    "Save As..."
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "w"
+   ],
+   "expect": "Close Editor",
+   "hits": [
+    "Close Editor"
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "q"
+   ],
+   "expect": "Exit",
+   "hits": [
+    "Exit"
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "z"
+   ],
+   "expect": "Undo",
+   "hits": [
+    "Undo"
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "x"
+   ],
+   "expect": "Cut",
+   "hits": [
+    "Cut"
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "c"
+   ],
+   "expect": "Copy",
+   "hits": [
+    "Copy"
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "f"
+   ],
+   "expect": "Find",
+   "hits": [
+    "Find"
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "h"
+   ],
+   "expect": "Replace",
+   "hits": [
+    "Replace"
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl+Shift",
+    "p"
+   ],
+   "expect": "Command Palette...",
+   "hits": [
+    "Command Palette..."
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    [
+     "Ctrl",
+     "k"
+    ],
+    [
+     "Ctrl",
+     "o"
+    ]
+   ],
+   "expect": "Open Folder...",
+   "hits": [
+    "Open Folder..."
+   ],
+   "sources": [
+    "child-text"
+   ],
+   "correct": true
+  }
+ ],
+ "matcher_correct": 13,
+ "matcher_n": 13
+}

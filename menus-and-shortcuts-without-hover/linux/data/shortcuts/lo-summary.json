@@ -1,0 +1,197 @@
+{
+ "app": "lo",
+ "items": 1435,
+ "items_with_chord_in_tree": 149,
+ "by_source": {
+  "keybinding-accel": 149
+ },
+ "matches": [
+  {
+   "chord": [
+    "Ctrl",
+    "o"
+   ],
+   "expect": "Open...",
+   "hits": [
+    "Open..."
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "s"
+   ],
+   "expect": "Save",
+   "hits": [
+    "Save"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl+Shift",
+    "s"
+   ],
+   "expect": "Save As...",
+   "hits": [
+    "Save As...",
+    "Scientific"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": false
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "p"
+   ],
+   "expect": "Print...",
+   "hits": [
+    "Print..."
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "z"
+   ],
+   "expect": "Undo",
+   "hits": [
+    "Undo"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "y"
+   ],
+   "expect": "Redo",
+   "hits": [
+    "Redo"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "x"
+   ],
+   "expect": "Cut",
+   "hits": [
+    "Cut"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "c"
+   ],
+   "expect": "Copy",
+   "hits": [
+    "Copy"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "f"
+   ],
+   "expect": "Find...",
+   "hits": [
+    "Find...",
+    "Function..."
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": false
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "h"
+   ],
+   "expect": "Find and Replace...",
+   "hits": [
+    "Find and Replace...",
+    "Value Highlighting"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": false
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "1"
+   ],
+   "expect": "Cells...",
+   "hits": [
+    "Cells..."
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl+Shift",
+    "v"
+   ],
+   "expect": "Paste Special...",
+   "hits": [
+    "Paste Special..."
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  },
+  {
+   "chord": [
+    "Ctrl",
+    "q"
+   ],
+   "expect": "Exit LibreOffice",
+   "hits": [
+    "Exit LibreOffice"
+   ],
+   "sources": [
+    "keybinding-accel"
+   ],
+   "correct": true
+  }
+ ],
+ "matcher_correct": 10,
+ "matcher_n": 13
+}

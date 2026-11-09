@@ -1,0 +1,218 @@
+{
+ "gtk3/gtk3-saveas": {
+  "n": 10,
+  "result": 10,
+  "opened": 10,
+  "pointer_moved": 0,
+  "menu_left_open": 0
+ },
+ "gtk3/gtk3-recent": {
+  "n": 10,
+  "result": 10,
+  "opened": 10,
+  "pointer_moved": 0,
+  "menu_left_open": 0
+ },
+ "gtk3/gtk3-combo": {
+  "n": 10,
+  "result": 10,
+  "opened": 0,
+  "pointer_moved": 0,
+  "route1_selection_ok": 0,
+  "route1_ret": {
+   "True": 10
+  },
+  "route2_ok": 10,
+  "popup_left_open": 0
+ },
+ "gtk3/gtk3-context": {
+  "n": 10,
+  "result": 0,
+  "opened": 0,
+  "pointer_moved": 0
+ },
+ "gtk3/returntab": {
+  "n": 10,
+  "result": 10,
+  "opened": 0,
+  "pointer_moved": 0
+ },
+ "gtk3/modal-sameconn": {
+  "n": 10,
+  "result": 0,
+  "opened": 0,
+  "pointer_moved": 0,
+  "first_read_ms": "15587 (15580–16388) n=10",
+  "later_reads_ms": "4005 (3205–4005) n=20",
+  "reads_ok_during": "0/30",
+  "reads_ok_after_close": "30/30",
+  "other_process_saw_app": 10
+ },
+ "gtk3/dialog-default": {
+  "n": 10,
+  "result": 10,
+  "opened": 0,
+  "pointer_moved": 0
+ },
+ "qt/qt-saveas": {
+  "n": 10,
+  "result": 10,
+  "opened": 10,
+  "pointer_moved": 0,
+  "press_call_ms": "259 (237–293) n=10",
+  "menu_left_open": 0
+ },
+ "qt/qt-recent": {
+  "n": 10,
+  "result": 10,
+  "opened": 10,
+  "pointer_moved": 0,
+  "menu_left_open": 10
+ },
+ "qt/qt-combo": {
+  "n": 10,
+  "result": 0,
+  "opened": 0,
+  "pointer_moved": 0,
+  "route1_selection_ok": 0,
+  "route1_ret": {
+   "True": 10
+  },
+  "route2_ok": 0,
+  "popup_left_open": 10
+ },
+ "qt/qt-context": {
+  "n": 10,
+  "result": 0,
+  "opened": 0,
+  "pointer_moved": 0
+ },
+ "qt/returntab": {
+  "n": 10,
+  "result": 10,
+  "opened": 0,
+  "pointer_moved": 0
+ },
+ "qt/modal-sameconn": {
+  "n": 10,
+  "result": 10,
+  "opened": 0,
+  "pointer_moved": 0,
+  "first_read_ms": "2 (2–2) n=10",
+  "later_reads_ms": "2 (2–2) n=20",
+  "reads_ok_during": "30/30",
+  "reads_ok_after_close": "30/30",
+  "other_process_saw_app": 10
+ },
+ "qt/dialog-default": {
+  "n": 10,
+  "result": 10,
+  "opened": 0,
+  "pointer_moved": 0
+ },
+ "lo/lo-format-cells": {
+  "n": 10,
+  "result": 10,
+  "opened": 10,
+  "pointer_moved": 0,
+  "menu_left_open": 0
+ },
+ "lo/lo-insert-cells": {
+  "n": 10,
+  "result": 10,
+  "opened": 10,
+  "pointer_moved": 0,
+  "menu_left_open": 0
+ },
+ "lo/lo-cell-context": {
+  "n": 10,
+  "result": 0,
+  "opened": 0,
+  "pointer_moved": 0
+ },
+ "lo/modal-sameconn": {
+  "n": 10,
+  "result": 10,
+  "opened": 0,
+  "pointer_moved": 0,
+  "first_read_ms": "2 (1–2) n=10",
+  "later_reads_ms": "2 (1–2) n=20",
+  "reads_ok_during": "30/30",
+  "reads_ok_after_close": "30/30",
+  "other_process_saw_app": 10
+ },
+ "lo/dialog-default": {
+  "n": 10,
+  "result": 10,
+  "opened": 0,
+  "pointer_moved": 0
+ },
+ "editor/editor-saveas": {
+  "n": 10,
+  "result": 10,
+  "opened": 10,
+  "pointer_moved": 0,
+  "menu_left_open": 0
+ },
+ "naut/naut-rename-context": {
+  "n": 10,
+  "result": 10,
+  "opened": 10,
+  "pointer_moved": 0
+ },
+ "naut/naut-rename-direct": {
+  "n": 10,
+  "result": 10,
+  "opened": 0,
+  "pointer_moved": 0
+ },
+ "code/code-recent": {
+  "n": 10,
+  "result": 10,
+  "opened": 10,
+  "pointer_moved": 0,
+  "menu_left_open": 0
+ },
+ "code/code-context": {
+  "n": 10,
+  "result": 0,
+  "opened": 0,
+  "pointer_moved": 0
+ },
+ "chrome/chrome-select": {
+  "n": 10,
+  "result": 10,
+  "opened": 0,
+  "pointer_moved": 0,
+  "route1_selection_ok": 0,
+  "route1_ret": {
+   "False": 10
+  },
+  "route2_ok": 10,
+  "popup_left_open": 10
+ },
+ "chrome/chrome-hover": {
+  "n": 10,
+  "result": 10,
+  "opened": 0,
+  "pointer_moved": 0
+ },
+ "chrome/chrome-context": {
+  "n": 10,
+  "result": 10,
+  "opened": 10,
+  "pointer_moved": 0
+ },
+ "settings/settings-dropdown": {
+  "n": 10,
+  "result": 0,
+  "opened": 0,
+  "pointer_moved": 0,
+  "route1_selection_ok": 0,
+  "route1_ret": {
+   "None": 10
+  },
+  "route2_ok": 0,
+  "popup_left_open": 0
+ }
+}

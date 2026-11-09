@@ -1,0 +1,519 @@
+{
+ "chrome-copy-text": {
+  "n": 10,
+  "selection": "CLIPBOARD",
+  "key_to_owner_change_ms": {
+   "n": 10,
+   "median": 27.0,
+   "p10": 25.3,
+   "p90": 28.5,
+   "min": 23.2,
+   "max": 29.5
+  },
+  "owner_pid": {
+   "net_wm_pid missing / xres right": 10
+  },
+  "also_saw": {
+   "CLIPBOARD": 10,
+   "PRIMARY": 10
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 45.5,
+   "p10": 43.4,
+   "p90": 46.6,
+   "min": 41.7,
+   "max": 47.1
+  }
+ },
+ "chrome-download": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 37.3,
+   "p10": 33.9,
+   "p90": 39.6,
+   "min": 32.7,
+   "max": 40.1
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 44.0,
+   "p10": 39.5,
+   "p90": 46.5,
+   "min": 39.0,
+   "max": 47.5
+  },
+  "after_spec_rules": {
+   "exactly one meaningful change to the final file": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    34.8,
+    "create",
+    ".com.google.Chrome.L9FIa5",
+    null
+   ],
+   [
+    34.8,
+    "modify",
+    ".com.google.Chrome.L9FIa5",
+    null
+   ],
+   [
+    43.3,
+    "create",
+    "Unconfirmed 918394.crdownload",
+    null
+   ],
+   [
+    43.3,
+    "rename",
+    ".com.google.Chrome.L9FIa5",
+    "Unconfirmed 918394.crdownload"
+   ],
+   [
+    43.3,
+    "modify",
+    "Unconfirmed 918394.crdownload",
+    null
+   ],
+   [
+    44.9,
+    "create",
+    "report (1).pdf",
+    null
+   ],
+   [
+    44.9,
+    "rename",
+    "Unconfirmed 918394.crdownload",
+    "report (1).pdf"
+   ],
+   [
+    44.9,
+    "modify",
+    "report (1).pdf",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 18.0,
+   "p10": 18.0,
+   "p90": 18.0,
+   "min": 18,
+   "max": 18
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 20,
+   "median": 2.8,
+   "p10": 1.3,
+   "p90": 6.5,
+   "min": 1.0,
+   "max": 8.5
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 31.0,
+   "p10": 29.5,
+   "p90": 31.8,
+   "min": 29.1,
+   "max": 32.2
+  }
+ },
+ "editor-save-existing": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 25.5,
+   "p10": 22.8,
+   "p90": 26.7,
+   "min": 22.6,
+   "max": 28.9
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 29.8,
+   "p10": 27.0,
+   "p90": 46.7,
+   "min": 26.7,
+   "max": 172.3
+  },
+  "after_spec_rules": {
+   "exactly one meaningful change to the final file": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    26.2,
+    "create",
+    ".goutputstream-8N5XY3",
+    null
+   ],
+   [
+    26.2,
+    "modify",
+    ".goutputstream-8N5XY3",
+    null
+   ],
+   [
+    27.8,
+    "modify",
+    ".goutputstream-8N5XY3",
+    null
+   ],
+   [
+    30.3,
+    "rename",
+    ".goutputstream-8N5XY3",
+    "existing.txt"
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 10.0,
+   "p10": 10.0,
+   "p90": 11.0,
+   "min": 10,
+   "max": 11
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 10,
+   "median": 4.0,
+   "p10": 3.6,
+   "p90": 18.9,
+   "min": 3.4,
+   "max": 147.1
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 44.7,
+   "p10": 42.4,
+   "p90": 47.2,
+   "min": 41.6,
+   "max": 48.6
+  }
+ },
+ "editor-save-new": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 530.5,
+   "p10": 528.5,
+   "p90": 532.4,
+   "min": 528.0,
+   "max": 533.2
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 548.7,
+   "p10": 546.0,
+   "p90": 551.7,
+   "min": 544.6,
+   "max": 552.9
+  },
+  "after_spec_rules": {
+   "exactly one meaningful change to the final file": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    533.2,
+    "create",
+    "new-1.txt",
+    null
+   ],
+   [
+    546.2,
+    "modify",
+    "new-1.txt",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 4.0,
+   "p10": 4.0,
+   "p90": 4.0,
+   "min": 4,
+   "max": 4
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 0
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 31.3,
+   "p10": 29.4,
+   "p90": 32.5,
+   "min": 29.4,
+   "max": 32.9
+  }
+ },
+ "lo-copy-cell": {
+  "n": 10,
+  "selection": "CLIPBOARD",
+  "key_to_owner_change_ms": {
+   "n": 10,
+   "median": 25.9,
+   "p10": 24.6,
+   "p90": 27.8,
+   "min": 24.1,
+   "max": 27.8
+  },
+  "owner_pid": {
+   "owner set to none first": 10,
+   "net_wm_pid right / xres right": 10
+  },
+  "also_saw": {
+   "CLIPBOARD": 20
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 44.8,
+   "p10": 42.2,
+   "p90": 45.8,
+   "min": 42.1,
+   "max": 45.8
+  }
+ },
+ "lo-export-pdf": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 559.3,
+   "p10": 556.0,
+   "p90": 583.6,
+   "min": 554.5,
+   "max": 583.6
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 647.6,
+   "p10": 609.6,
+   "p90": 673.5,
+   "min": 608.2,
+   "max": 686.5
+  },
+  "after_spec_rules": {
+   "final file plus extra: changed .~lock.export-N.pdf#, deleted .~lock.export-N.pdf#": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    583.6,
+    "create",
+    ".~lock.export-1.pdf#",
+    null
+   ],
+   [
+    583.6,
+    "modify",
+    ".~lock.export-1.pdf#",
+    null
+   ],
+   [
+    584.1,
+    "create",
+    "lu1193205q2cw.tmp",
+    null
+   ],
+   [
+    642.0,
+    "modify",
+    "lu1193205q2cw.tmp",
+    null
+   ],
+   [
+    642.3,
+    "create",
+    "export-1.pdf",
+    null
+   ],
+   [
+    642.3,
+    "modify",
+    "export-1.pdf",
+    null
+   ],
+   [
+    642.3,
+    "delete",
+    "lu1193205q2cw.tmp",
+    null
+   ],
+   [
+    644.2,
+    "delete",
+    ".~lock.export-1.pdf#",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 22.0,
+   "p10": 22.0,
+   "p90": 22.0,
+   "min": 22,
+   "max": 22
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 0
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 31.4,
+   "p10": 30.5,
+   "p90": 33.3,
+   "min": 30.3,
+   "max": 34.7
+  }
+ },
+ "lo-save-xlsx": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 835.7,
+   "p10": 828.3,
+   "p90": 842.2,
+   "min": 822.9,
+   "max": 843.8
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 928.0,
+   "p10": 910.4,
+   "p90": 954.9,
+   "min": 903.0,
+   "max": 961.9
+  },
+  "after_spec_rules": {
+   "final file plus extra: changed .~lock.calc-N.xlsx#, deleted .~lock.calc-N.xlsx#": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    842.0,
+    "create",
+    ".~lock.calc-1.xlsx#",
+    null
+   ],
+   [
+    842.0,
+    "modify",
+    ".~lock.calc-1.xlsx#",
+    null
+   ],
+   [
+    842.5,
+    "create",
+    "lu1193205q2bx.tmp",
+    null
+   ],
+   [
+    918.0,
+    "modify",
+    "lu1193205q2bx.tmp",
+    null
+   ],
+   [
+    959.7,
+    "modify",
+    "lu1193205q2bx.tmp",
+    null
+   ],
+   [
+    959.9,
+    "create",
+    "calc-1.xlsx",
+    null
+   ],
+   [
+    960.0,
+    "modify",
+    "calc-1.xlsx",
+    null
+   ],
+   [
+    960.0,
+    "delete",
+    "lu1193205q2bx.tmp",
+    null
+   ],
+   [
+    962.5,
+    "delete",
+    ".~lock.calc-0.xlsx#",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 25.0,
+   "p10": 25.0,
+   "p90": 25.0,
+   "min": 25,
+   "max": 25
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 0
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 31.0,
+   "p10": 30.4,
+   "p90": 31.8,
+   "min": 29.5,
+   "max": 32.2
+  }
+ },
+ "xterm-select-to-clipboard": {
+  "n": 10,
+  "selection": "CLIPBOARD",
+  "key_to_owner_change_ms": {
+   "n": 10,
+   "median": 32.2,
+   "p10": 30.6,
+   "p90": 34.2,
+   "min": 29.0,
+   "max": 35.1
+  },
+  "owner_pid": {
+   "net_wm_pid missing / xres right": 10
+  },
+  "also_saw": {
+   "CLIPBOARD": 10
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 16.9,
+   "p10": 16.5,
+   "p90": 18.5,
+   "min": 15.3,
+   "max": 18.8
+  }
+ },
+ "xterm-select": {
+  "n": 10,
+  "selection": "PRIMARY",
+  "key_to_owner_change_ms": {
+   "n": 10,
+   "median": 32.6,
+   "p10": 30.9,
+   "p90": 37.3,
+   "min": 30.8,
+   "max": 38.5
+  },
+  "owner_pid": {
+   "net_wm_pid missing / xres right": 10
+  },
+  "also_saw": {
+   "PRIMARY": 10
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 17.7,
+   "p10": 16.2,
+   "p90": 18.2,
+   "min": 15.8,
+   "max": 18.7
+  }
+ }
+}
