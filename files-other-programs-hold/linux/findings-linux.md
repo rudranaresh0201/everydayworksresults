@@ -1,7 +1,7 @@
 # Findings — files-other-programs-hold, Linux round
 
 **Who:** Rudra (run unattended, 2026-11-09 and 2026-11-21)
-**Code:** private scratch repo `rudranaresh0201/everydayworksresults` (access on request), commit `8000547`, folder `files-other-programs-hold/linux/code/`, plus one change made on 2026-11-21 (an app filter for the saves part, `SAVE_APPS`) on local branch `exp/files-other-programs-hold`. Script names below are in that folder.
+**Code:** private scratch repo `rudranaresh0201/everydayworksresults` (access on request), commit `07bfd45`, folder `files-other-programs-hold/linux/code/`. Script names below are in that folder.
 **Status:** findings written. Linux only. Windows and macOS are not measured.
 
 **What this round is.** The parts of the brief that exist on Linux: the holder probe (Task 2), the applications we have (Task 3), noise, saves and timestamp granularity (Task 4.1–4.2), and the lookup cost (Q6). The applications ran on a **private `Xvfb` display** with Openbox, its own D-Bus session and its own `HOME` (`code/xs`), so their documents were in `/var/tmp/xs-62/home/Documents`. The noise test (Q2) used the real `~/Documents` folder, since that is what the question is about.
