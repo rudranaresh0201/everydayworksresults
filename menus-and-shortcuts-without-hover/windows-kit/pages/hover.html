@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Hover menu test</title>
+<style>
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:24px;font:16px sans-serif}
+nav li{position:relative} nav li ul{display:none;position:absolute;top:100%;left:0;background:#eee;padding:6px;flex-direction:column;gap:4px}
+nav li:hover>ul{display:flex}
+.off{position:absolute;left:-9999px} li:hover>.off{left:0;top:100%;background:#eee;padding:6px}
+#js-menu{display:none;position:absolute;background:#ddd;padding:6px}
+</style></head><body>
+<!-- The three hover menus common on real sites: pure CSS :hover (links always in the page, only hidden),
+     links moved off-screen until hover (present, just not visible), and JavaScript mouseenter (links added to the page only when hovered). -->
+<nav aria-label="Site"><ul>
+ <li><a href="#about">About us</a><ul><li><a href="#history">History</a></li><li><a href="#team">Our team</a></li></ul></li>
+ <li><a href="#research">Research</a><div class="off"><a href="#lab">Lab</a> <a href="#papers">Papers</a></div></li>
+ <li id="js-head"><a href="#admissions">Admissions</a><div id="js-menu"></div></li>
+</ul></nav>
+<p id="where">at: none</p>
+<script>
+const h=document.getElementById('js-head'), m=document.getElementById('js-menu');
+h.addEventListener('mouseenter',()=>{m.innerHTML='<a href="#apply">Apply now</a> <a href="#fees">Fees</a>';m.style.display='block'});
+h.addEventListener('mouseleave',()=>{m.style.display='none';m.innerHTML=''});
+window.addEventListener('hashchange',()=>{document.getElementById('where').textContent='at: '+location.hash});
+</script></body></html>
