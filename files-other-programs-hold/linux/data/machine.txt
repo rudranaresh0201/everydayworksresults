@@ -1,0 +1,11 @@
+A-lx-xvfb, recorded 2026-11-21
+Ubuntu 26.04.1 LTS
+7.0.0-43-generic
+ Intel(R) Core(TM) Ultra 5 125H
+6928 MB RAM
+filesystem of ~/Documents and /var/tmp: ext4
+LibreOffice 26.8.1.1 bf6ef2662401c7d6dce671ab4deb26ee0af3a7c1
+GNOME Text Editor 50.1, GTK 4.22.4
+VS Code 1.143.1
+Openbox 3.6.1 on Xvfb (private display :62, code/xs)
+kernel.yama.ptrace_scope=1

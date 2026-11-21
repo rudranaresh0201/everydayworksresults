@@ -100,7 +100,9 @@ def signals():
                   f"| force-quit holders={len(rec['after_force_quit'][-1]['holders'])} markers={rec['after_force_quit'][-1]['markers']}", flush=True)
 
 def saves():
-    for app, name in [("lo-calc", "a.xlsx"), ("text-editor", "a.csv"), ("vscode", "a.csv")]:
+    todo = [("lo-calc", "a.xlsx"), ("text-editor", "a.csv"), ("vscode", "a.csv")]
+    if os.environ.get("SAVE_APPS"): todo = [t for t in todo if t[0] in os.environ["SAVE_APPS"].split(",")]
+    for app, name in todo:
         f = f"{DOCS}/{name}"; _, _, comm, _ = APPDEF[app]
         w = open_app(app, f)
         for i in range(6):                      # save 0 = warm-up, not counted

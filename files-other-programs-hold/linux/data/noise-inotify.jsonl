@@ -1,0 +1,14 @@
+{"t":10329.093363,"kind":"Create(File)","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10329.093382,"kind":"Access(Open(Any))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10329.093383,"kind":"Modify(Data(Any))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10329.093384,"kind":"Access(Close(Write))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10329.382668,"kind":"Access(Open(Any))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10329.382998,"kind":"Access(Open(Any))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10329.383557,"kind":"Access(Open(Any))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10331.098888,"kind":"Access(Open(Any))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10331.098898,"kind":"Modify(Data(Any))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10331.098899,"kind":"Access(Close(Write))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10331.386671,"kind":"Access(Open(Any))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10331.387048,"kind":"Access(Open(Any))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10331.387770,"kind":"Access(Open(Any))","paths":["~/Documents/habit-holder-probe2.txt"]}
+{"t":10397.108237,"kind":"Remove(File)","paths":["~/Documents/habit-holder-probe2.txt"]}

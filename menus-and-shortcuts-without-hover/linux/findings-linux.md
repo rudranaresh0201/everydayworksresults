@@ -1,7 +1,7 @@
 # Findings — menus-and-shortcuts-without-hover, Linux round
 
 **Who:** Rudra (run unattended, 2026-11-09)
-**Code:** branch `exp/menus-and-shortcuts-without-hover` (local, not pushed), commit `<fill in>`, folder `experiments/menus-and-shortcuts-without-hover/code/`. Script names below are in that folder.
+**Code:** private scratch repo `rudranaresh0201/everydayworksresults` (access on request), commit `3cde078`, folder `menus-and-shortcuts-without-hover/linux/code/`. Script names below are in that folder.
 **Status:** findings written. Linux (X11 on a private display) only. Windows and macOS are not measured.
 
 **What this round is.** Every target in the brief that exists on Linux, plus two small test windows (one GTK 3, one Qt 6) that have a classic menu bar, because GNOME's own apps no longer have one. Each app ran **alone on its own private `Xvfb` display** with Openbox, its own D-Bus session and AT-SPI bus, and its own `HOME` (`code/xs`). The user's desktop was never touched.

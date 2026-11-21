@@ -1,7 +1,7 @@
 # Findings — files-and-clipboard-side-effects, Linux round
 
 **Who:** Rudra (run unattended, 2026-11-09)
-**Code:** branch `exp/files-and-clipboard-side-effects` (local, not pushed), commit `<fill in>`, folder `experiments/files-and-clipboard-side-effects/code/`
+**Code:** private scratch repo `rudranaresh0201/everydayworksresults` (access on request), commit `3cde078`, folder `files-and-clipboard-side-effects/linux/code/`
 **Status:** findings written. Linux (X11 on a private display) only. Windows and macOS not measured.
 
 **What this round is.** The brief's producing actions that exist on Linux, each repeated 10 times after one warm-up, with every raw file event and clipboard change logged on one clock. Every app ran on its own private `Xvfb` display with Openbox, its own D-Bus and its own `HOME` (`code/xs`). The "click" is a key or click injected with `xdotool` into that private display only. The user's desktop and real files were never touched.

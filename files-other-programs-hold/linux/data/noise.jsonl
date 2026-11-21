@@ -1,0 +1,2 @@
+{"phase": "idle", "seconds": 600, "poll_ms": 1000, "scans": 600, "scan_ms_median": 16.28716999948665, "holdings": []}
+{"phase": "after-write", "seconds": 30, "poll_ms": 20, "scans": 1493, "scan_ms_median": 13.29710400023032, "holdings": []}

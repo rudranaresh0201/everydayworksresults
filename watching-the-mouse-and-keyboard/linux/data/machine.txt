@@ -1,0 +1,12 @@
+A-lx-xvfb, recorded 2026-11-21 (runs 2026-11-09)
+Ubuntu 26.04.1 LTS
+7.0.0-43-generic
+ Intel(R) Core(TM) Ultra 5 125H
+6928 MB RAM
+openbox 3.6.1-12ubuntu3
+xdotool 1:3.20160805.1-5.1build1
+xserver-xorg-core 2:21.1.22-1ubuntu1.3
+xvfb 2:21.1.22-1ubuntu1.3
+xwayland 2:24.1.10-1
+logger: xrec (Rust, x11rb 0.14, raw XRecord), RECORD extension 1.13
+Wayland stand-in: private headless GNOME Shell (code/wshell), its own XWayland; input via Mutter RemoteDesktop (code/rd.py)
