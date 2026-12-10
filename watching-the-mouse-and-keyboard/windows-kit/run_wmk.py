@@ -34,7 +34,7 @@ OUT = os.path.join(HERE, "out")
 RAW = os.path.join(OUT, "raw")
 os.makedirs(RAW, exist_ok=True)
 VK_F9 = 0x78
-SWEEP_D = [100, 200, 250, 300, 350, 400, 500, 750, 1000, 2000, 5000]
+SWEEP_D = [int(x) for x in os.environ["SWEEP_D"].split(",")] if os.environ.get("SWEEP_D") else [100, 200, 250, 300, 350, 400, 500, 750, 1000, 2000, 5000]
 
 
 def write(stage, row):
@@ -121,8 +121,44 @@ class Target:
             if r and r[0].get("ev") == "target_ready":
                 l, t, rr, b = r[0]["rect"]
                 self.cx, self.cy = (l + rr) // 2, (t + b) // 2
+                self.pid = r[0]["pid"]
+                self.hwnd = r[0]["hwnd"]
+                self.focus()
                 return
         raise SystemExit("target window did not start")
+
+    def focus(self):
+        """Keys go to the foreground window, so make sure it is the grey window before any key is sent.
+        If it was minimised or covered (the person looked at their screen), restore and raise it WITHOUT
+        clicking, and wait while something else of theirs is in front. Never clicks a protected window.
+        (Added on Windows, see NOTES.md.)"""
+        import ctypes
+        u = wi.u32
+        u.IsIconic.argtypes = [ctypes.c_void_p]
+        u.ShowWindow.argtypes = [ctypes.c_void_p, ctypes.c_int]
+        u.SetForegroundWindow.argtypes = [ctypes.c_void_p]
+        end = time.time() + 120
+        logged = 0
+        while time.time() < end:
+            if wi.foreground_pid() == self.pid:
+                return
+            if u.IsIconic(self.hwnd):
+                u.ShowWindow(self.hwnd, 9)  # SW_RESTORE
+            u.SetWindowPos(self.hwnd, -1, 200, 200, 500, 400, 0x40)  # topmost again, shown
+            wi.key(0xE8)  # an unassigned key: lets SetForegroundWindow through, does nothing
+            u.SetForegroundWindow(self.hwnd)
+            time.sleep(0.4)
+            if wi.foreground_pid() == self.pid:
+                self.cx, self.cy = 450, 400
+                return
+            if logged < 3:
+                logged += 1
+                b = ctypes.create_unicode_buffer(80)
+                u.GetClassNameW(u.GetForegroundWindow(), b, 80)
+                write("focus-log", {"waiting_for_target": True, "foreground_class": b.value, "foreground_pid": wi.foreground_pid(),
+                                    "target_minimised": bool(u.IsIconic(self.hwnd))})
+            time.sleep(1)
+        raise SystemExit("target window could not be brought to the front in 120 s; stopping before any key is sent")
 
     def read(self):
         try:
@@ -164,6 +200,7 @@ def machine():
 def clicks(t, tag0, n, gap_ms):
     sent = []
     for i in range(n):
+        t.focus()
         r = wi.click(t.cx, t.cy, tag=tag0 + i)
         r["tag"] = tag0 + i
         sent.append(r)
@@ -176,8 +213,10 @@ def one_trial(stage, D, rep, t, slow_count=1):
     h = Hook(name, "--delay-ms", str(D), "--slow-count", str(slow_count), "--no-moves")
     wi.move_to(t.cx, t.cy)
     wi.sleep_ms(300)
+    t.focus()
     f9 = wi.key(VK_F9, tag=1000)
     wi.sleep_ms(200)
+    t.focus()
     slow = wi.click(t.cx, t.cy, tag=2000)
     normal = clicks(t, 3001, 5, 100)
     wi.sleep_ms(max(D, 1000) + 1500)
@@ -205,6 +244,7 @@ def smoke():
     wi.move_to(t.cx, t.cy)
     wi.sleep_ms(300)
     clicks(t, 1, 5, 150)
+    t.focus()
     for i in range(5):
         wi.key(ord("A"), tag=100 + i)
         wi.sleep_ms(100)
@@ -235,6 +275,7 @@ def repeat():
             h = Hook(name, "--delay-ms", str(D), "--slow-count", "20", "--no-moves")
             wi.move_to(t.cx, t.cy)
             wi.sleep_ms(300)
+            t.focus()
             wi.key(VK_F9, tag=1000)
             wi.sleep_ms(200)
             sent = clicks(t, 5001, 15, D + 400)
@@ -257,13 +298,16 @@ def flood():
             h = Hook(name, "--delay-ms", str(D))
             wi.move_to(t.cx, t.cy)
             wi.sleep_ms(300)
+            t.focus()
             wi.key(VK_F9, tag=1000)
             wi.sleep_ms(200)
+            t.focus()
             wi.click(t.cx, t.cy, tag=2000)
             q0 = wi.qpc()
             for i in range(2000):
                 wi.move_rel(1 if i % 2 == 0 else -1, 0, tag=10000 + i)
                 if i % 40 == 39:
+                    t.focus()
                     wi.click(t.cx, t.cy, tag=20000 + i // 40)
             q1 = wi.qpc()
             wi.sleep_ms(D + 3000)
@@ -280,6 +324,7 @@ def cbtime():
     h = Hook("cbtime", "--no-moves")
     wi.move_to(t.cx, t.cy)
     wi.sleep_ms(300)
+    t.focus()
     for i in range(1000):
         wi.key(ord("A") + i % 26, tag=30000 + i)
         if i % 50 == 49:
@@ -303,6 +348,7 @@ def watchdog(reps=3, D=None):
             h = Hook(name, "--delay-ms", str(D), "--watchdog", mode, "--watchdog-ms", "2000", "--revive")
             wi.move_to(t.cx, t.cy)
             wi.sleep_ms(500)
+            t.focus()
             wi.key(VK_F9, tag=1000)
             wi.sleep_ms(200)
             q_slow = wi.click(t.cx, t.cy, tag=2000)["q_send"]
@@ -311,6 +357,7 @@ def watchdog(reps=3, D=None):
             i = 0
             while time.time() < end:
                 if i % 4 == 0:
+                    t.focus()
                     r = wi.click(t.cx + (i % 20), t.cy, tag=50000 + i)
                     r["tag"] = 50000 + i
                     sent.append(r)
@@ -336,18 +383,130 @@ def watchdog(reps=3, D=None):
     t.close()
 
 
-def elevated():
-    """Task 5.1. The person approves a UAC prompt, then types and clicks in two Notepads by hand."""
+def _inject(rect, tag0):
+    """The same tagged input elev_helper.py sends, from this (normal-level) process."""
+    l, t, r_, b = rect
+    cx, cy = (l + r_) // 2, (t + b) // 2
+    sent = {"moves": [], "clicks": [], "keys": []}
+    for i in range(20):
+        sent["moves"].append(wi.move_to(l + 40 + i * (r_ - l - 80) // 20, cy + 40, tag=tag0 + i)["accepted"])
+        wi.sleep_ms(30)
+    for i in range(5):
+        sent["clicks"].append(wi.click(cx + i * 10, cy + 60, tag=tag0 + 100 + i)["accepted"])
+        wi.sleep_ms(150)
+    for i, ch in enumerate("QWERTYUIOP"):
+        sent["keys"].append(wi.key(ord(ch), tag=tag0 + 200 + i)["accepted"])
+        wi.sleep_ms(60)
+    return sent
+
+
+def _seen(h, tag0, q0, q1):
+    win = [d for d in h.lines if q0 <= d.get("q", 0) <= q1]
+    tagged = lambda kind, lo, hi: len({d["extra"] for d in win if d.get("ev") == kind and lo <= d.get("extra", 0) < hi})
+    return {"moves": tagged("move", tag0, tag0 + 20), "clicks": tagged("ldown", tag0 + 100, tag0 + 105),
+            "keys": tagged("kdown", tag0 + 200, tag0 + 210)}
+
+
+def _textlen_local(hwnd):
     import ctypes
-    print("\nThis part needs you. It opens Notepad twice: once normally, once as administrator (a UAC prompt).")
-    print("Do not type anything private: only the letters asked for. The logger keeps key CATEGORIES only.\n")
-    for kind in ("normal", "admin"):
+    import ctypes.wintypes as W
+    found = []
+    ENUM = ctypes.WINFUNCTYPE(W.BOOL, W.HWND, W.LPARAM)
+
+    def cb(c, _):
+        b = ctypes.create_unicode_buffer(64)
+        wi.u32.GetClassNameW(c, b, 64)
+        if b.value.startswith("RichEdit"):
+            found.append(c)
+        return True
+    wi.u32.EnumChildWindows(W.HWND(hwnd), ENUM(cb), 0)
+    return wi.u32.SendMessageW(found[0], 0x000E, 0, 0) if found else None
+
+
+class Helper:
+    """elev_helper.py, started through one UAC prompt; talks through files."""
+
+    def __init__(self):
+        import ctypes
+        self.dir = os.path.join(OUT, "elev-comm")
+        if os.path.isdir(self.dir):
+            for f in os.listdir(self.dir):
+                os.remove(os.path.join(self.dir, f))
+        os.makedirs(self.dir, exist_ok=True)
+        self.seq = 0
+        rc = ctypes.windll.shell32.ShellExecuteW(None, "runas", sys.executable,
+                                                 f'"{os.path.join(HERE, "elev_helper.py")}" "{self.dir}"', HERE, 0)
+        self.ready = None
+        for _ in range(1200):  # up to 2 min for the person to approve
+            p = os.path.join(self.dir, "helper-ready.json")
+            if os.path.exists(p):
+                time.sleep(0.2)
+                self.ready = json.load(open(p))
+                break
+            time.sleep(0.1)
+        self.shellexecute_rc = rc
+
+    def call(self, **cmd):
+        with open(os.path.join(self.dir, f"cmd-{self.seq}.json"), "w") as f:
+            json.dump(cmd, f)
+        p = os.path.join(self.dir, f"resp-{self.seq}.json")
+        for _ in range(600):
+            if os.path.exists(p):
+                time.sleep(0.05)
+                self.seq += 1
+                return json.load(open(p))
+            time.sleep(0.05)
+        self.seq += 1
+        return {"timeout": True}
+
+
+def _manual(kind, h, rc, np_pid):
+    """The brief's hand test: the person types and clicks; the panel's Done button ends it."""
+    done = os.path.join(OUT, f"elev-done-{kind}")
+    if os.path.exists(done):
+        os.remove(done)
+    text = (f"[{kind} Notepad]  1. Click inside the Notepad text area.  2. Type  qwertyuiop .  "
+            "3. Click 5 times inside it.  4. Move the pointer around over it for ~5 s.  5. Press Done here.  "
+            "Type nothing else.")
+    pan = subprocess.Popen([sys.executable, os.path.join(HERE, "panel.py"), done, text])
+    q0 = wi.qpc()
+    while not os.path.exists(done) and pan.poll() is None:
+        time.sleep(0.1)
+    q1 = wi.qpc()
+    inside = lambda d: rc[0] <= d.get("x", -1) < rc[2] and rc[1] <= d.get("y", -1) < rc[3]
+    win = [d for d in h.lines if q0 <= d.get("q", 0) <= q1]
+    polls_in = [d for d in win if d.get("ev") == "poll" and d.get("pid") == np_pid]
+    real = lambda d: d.get("inj") is False
+    moves_in = [d for d in win if d.get("ev") == "move" and inside(d) and real(d)]
+    downs_in = [d for d in win if d.get("ev") == "ldown" and inside(d) and real(d)]
+    letters = [d for d in win if d.get("ev") == "kdown" and d.get("cat") == "letter" and real(d)]
+    return {"seconds": round(wi.ms_between(q0, q1) / 1000, 1), "done_pressed": os.path.exists(done),
+            "hook_real_moves_over_notepad": len(moves_in), "hook_real_clicks_over_notepad": len(downs_in),
+            "hook_real_letter_keys": len(letters), "poll_changes_over_notepad": len(polls_in),
+            "poll_detector_fires": len(polls_in) > 0 and len(moves_in) == 0}
+
+
+def elevated(manual=1, only_admin=0):
+    """Task 5.1, in two halves per Notepad (normal, then admin):
+    auto   - tagged moves, 5 clicks, 10 letters injected by this normal-level process (and, for the
+             admin Notepad, the same from the elevated helper); does the hook see them, does Notepad get them?
+    manual - the brief's hand test, with the GetCursorPos poller; ended by the panel's Done button.
+    One UAC prompt (the helper, which starts the admin Notepad). Notepad's saved tabs must be moved aside first."""
+    import ctypes
+    for kind in (("admin",) if only_admin else ("normal", "admin")):
+        for _ in range(120):  # wait until the person has closed any leftover Notepad
+            if not _notepad_windows():
+                break
+            time.sleep(0.5)
         before = set(_notepad_windows())
+        helper = None
         if kind == "normal":
             subprocess.Popen(["notepad.exe"])
         else:
-            print("Approve the UAC prompt (Yes).")
-            ctypes.windll.shell32.ShellExecuteW(None, "runas", "notepad.exe", None, None, 1)
+            helper = Helper()
+            if not helper.ready:
+                write("elevated", {"kind": kind, "error": "helper did not start (UAC declined or timed out)", "rc": helper.shellexecute_rc})
+                return
         hwnd = None
         for _ in range(300):
             time.sleep(0.1)
@@ -362,25 +521,69 @@ def elevated():
         rc = wi.rect(hwnd)
         pid = ctypes.c_ulong()
         wi.u32.GetWindowThreadProcessId(hwnd, ctypes.byref(pid))
+        elev = helper.call(op="elev", hwnd=hwnd) if helper else {"elevated": False, "pid": pid.value}
+        tl = (lambda: helper.call(op="textlen", hwnd=hwnd).get("len")) if helper else (lambda: _textlen_local(hwnd))
         h = Hook(f"elevated-{kind}", "--poll-ms", "200")
+        row = {"kind": kind, "notepad_pid": pid.value, "notepad_elevation": elev, "rect": rc,
+               "helper": helper.ready if helper else None}
+        # auto, from this normal-level process
+        row["textlen_start"] = tl()
+        row["fg_is_notepad_before_auto"] = wi.foreground_pid() == pid.value
         q0 = wi.qpc()
-        input(f"\n[{kind}] Click inside the new Notepad, type the 10 letters  qwertyuiop , click 5 times inside it,\n"
-              "then move the pointer around over it for about 5 seconds. Do not move the window.\n"
-              "Then click this terminal and press Enter. ")
-        q1 = wi.qpc()
+        sent = _inject(rc, 60000)
+        wi.sleep_ms(800)
+        row["auto_normal_level"] = {"sendinput_accepted": {k: sum(v) for k, v in sent.items()},
+                                    "hook_saw": _seen(h, 60000, q0, wi.qpc()), "notepad_text_grew_by": (tl() or 0) - (row["textlen_start"] or 0)}
+        if helper:
+            n0 = tl()
+            q0 = wi.qpc()
+            sent = helper.call(op="inject", rect=rc, tag0=70000)
+            wi.sleep_ms(800)
+            row["auto_elevated_injector"] = {"sendinput_accepted": {k: sum(v) for k, v in sent.items()},
+                                             "hook_saw": _seen(h, 70000, q0, wi.qpc()), "notepad_text_grew_by": (tl() or 0) - (n0 or 0)}
+        if manual:
+            n0 = tl()
+            row["manual"] = _manual(kind, h, rc, pid.value)
+            row["manual"]["notepad_text_grew_by"] = (tl() or 0) - (n0 or 0)
         h.stop()
-        inside = lambda d: rc[0] <= d.get("x", -1) < rc[2] and rc[1] <= d.get("y", -1) < rc[3]
-        win = [d for d in h.lines if q0 <= d.get("q", 0) <= q1]
-        polls_in = [d for d in win if d.get("ev") == "poll" and d.get("pid") == pid.value]
-        moves_in = [d for d in win if d.get("ev") == "move" and inside(d)]
-        downs_in = [d for d in win if d.get("ev") == "ldown" and inside(d)]
-        letters = [d for d in win if d.get("ev") == "kdown" and d.get("cat") == "letter"]
-        write("elevated", {"kind": kind, "notepad_pid": pid.value, "rect": rc, "seconds": round(wi.ms_between(q0, q1) / 1000, 1),
-                           "hook_moves_over_notepad": len(moves_in), "hook_clicks_over_notepad": len(downs_in),
-                           "hook_letter_keys": len(letters), "poll_changes_over_notepad": len(polls_in),
-                           "poll_detector_fires": len(polls_in) > 0 and len(moves_in) == 0})
-        print("Close that Notepad without saving (Don't save). ")
-        input("Press Enter when it is closed. ")
+        if helper:
+            row["close"] = helper.call(op="close", hwnd=hwnd)
+            time.sleep(2)
+            helper.call(op="quit")
+        else:
+            wi.u32.PostMessageW(hwnd, 0x10, 0, 0)
+            time.sleep(2)
+        row["notepad_still_open"] = hwnd in _notepad_windows()
+        write("elevated", row)
+
+
+def hand(D=2000):
+    """Added on Windows (the README's 'confirm one sweep value by hand'): REAL mouse and keyboard, no SendInput.
+    The panel tells the person what to press. The grey window counts the clicks it received; the hook counts its own."""
+    t = Target("hand")
+    h = Hook("hand", "--delay-ms", str(D), "--no-moves", "--arm-vk", "0x5A")
+    done = os.path.join(OUT, "hand-done")
+    if os.path.exists(done):
+        os.remove(done)
+    text = (f"Hand test, real mouse. In the GREY window: 1. press the letter Z once (F9 is a media key on this laptop).  2. click once (this click is slow, about {D // 1000} s).  "
+            "3. at once click 8 more times, about 3 clicks per second, until the pointer stops freezing.  "
+            "4. wait 5 seconds, then click 3 more times.  5. press Done here.")
+    pan = subprocess.Popen([sys.executable, os.path.join(HERE, "panel.py"), done, text])
+    q0 = wi.qpc()
+    while not os.path.exists(done) and pan.poll() is None:
+        time.sleep(0.1)
+    q1 = wi.qpc()
+    h.stop()
+    app = [d for d in t.read() if d.get("ev") == "app_down" and q0 <= d["q"] <= q1]
+    hk = [d for d in h.lines if d.get("ev") == "ldown" and d.get("inj") is False]
+    sb = (h.ev("slow_begin") or [{}])[0].get("q")
+    se = (h.ev("slow_end") or [{}])[0].get("q")
+    during = [d for d in app if sb and se and sb <= d["q"] <= se]
+    lost = [d for d in app if not any(abs(x["q"] - d["q"]) < 0.3 * wi.QPF for x in hk)]
+    write("hand", {"D_ms": D, "app_received_clicks": len(app), "hook_real_clicks": len(hk), "slow_callback_ms": round(wi.ms_between(sb, se), 1) if sb and se else None,
+                   "app_clicks_during_stall": len(during), "app_clicks_hook_never_saw": len(lost),
+                   "arm_key_seen": any(d.get("ev") == "kdown" and d.get("cat") == "letter" for d in h.lines)})
+    t.close()
 
 
 def _notepad_windows():
@@ -403,4 +606,4 @@ if __name__ == "__main__":
     st = sys.argv[1] if len(sys.argv) > 1 else "smoke"
     arg = [int(a) for a in sys.argv[2:]]
     {"machine": machine, "smoke": smoke, "sweep": sweep, "repeat": repeat, "flood": flood, "cbtime": cbtime,
-     "watchdog": watchdog, "elevated": elevated}[st](*arg)
+     "watchdog": watchdog, "elevated": elevated, "hand": hand}[st](*arg)

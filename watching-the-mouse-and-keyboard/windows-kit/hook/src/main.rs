@@ -45,6 +45,7 @@ static DELAY_MS: AtomicU32 = AtomicU32::new(0);
 static SLOW_LEFT: AtomicU32 = AtomicU32::new(0);
 static SLOW_COUNT: AtomicU32 = AtomicU32::new(1);
 static ARMED: AtomicBool = AtomicBool::new(false);
+static ARM_VK: AtomicU32 = AtomicU32::new(0x78); // F9; --arm-vk N changes it (F9 is a media key on some laptops)
 static LAST_MOUSE_Q: AtomicI64 = AtomicI64::new(0);
 static LAST_ANY_Q: AtomicI64 = AtomicI64::new(0);
 static PROBE_SEEN: AtomicU64 = AtomicU64::new(0);
@@ -129,7 +130,7 @@ unsafe extern "system" fn key_proc(code: i32, wp: WPARAM, lp: LPARAM) -> LRESULT
         let k = &*(lp as *const KBDLLHOOKSTRUCT);
         let down = matches!(wp as u32, WM_KEYDOWN | WM_SYSKEYDOWN);
         LAST_ANY_Q.store(t0, Relaxed);
-        if down && k.vkCode == 0x78 && DELAY_MS.load(Relaxed) > 0 {
+        if down && k.vkCode == ARM_VK.load(Relaxed) && DELAY_MS.load(Relaxed) > 0 {
             // F9 arms the slow click
             SLOW_LEFT.store(SLOW_COUNT.load(Relaxed), Relaxed);
             ARMED.store(true, Relaxed);
@@ -170,11 +171,15 @@ fn arg(a: &[String], name: &str) -> Option<String> {
 }
 
 fn send_probe(seq: usize) {
-    let inp = INPUT {
-        r#type: INPUT_MOUSE,
-        Anonymous: INPUT_0 { mi: MOUSEINPUT { dx: 0, dy: 0, mouseData: 0, dwFlags: MOUSEEVENTF_MOVE, time: 0, dwExtraInfo: PROBE_TAG | (seq & 0xFFFF) } },
-    };
-    unsafe { SendInput(1, &inp, std::mem::size_of::<INPUT>() as i32) };
+    // A zero move (dx = dy = 0) produces no hook event on Windows 11 (measured), so the probe is a
+    // 1-pixel move and the same move back, both tagged. (Changed on Windows, see NOTES.md.)
+    for dx in [1, -1] {
+        let inp = INPUT {
+            r#type: INPUT_MOUSE,
+            Anonymous: INPUT_0 { mi: MOUSEINPUT { dx, dy: 0, mouseData: 0, dwFlags: MOUSEEVENTF_MOVE, time: 0, dwExtraInfo: PROBE_TAG | (seq & 0xFFFF) } },
+        };
+        unsafe { SendInput(1, &inp, std::mem::size_of::<INPUT>() as i32) };
+    }
 }
 
 fn main() {
@@ -186,6 +191,9 @@ fn main() {
     let poll_ms: u64 = arg(&a, "--poll-ms").map(|s| s.parse().unwrap()).unwrap_or(0);
     let revive = a.iter().any(|x| x == "--revive");
     NO_MOVES.store(a.iter().any(|x| x == "--no-moves"), Relaxed);
+    if let Some(v) = arg(&a, "--arm-vk") {
+        ARM_VK.store(if let Some(h) = v.strip_prefix("0x") { u32::from_str_radix(h, 16).unwrap() } else { v.parse().unwrap() }, Relaxed);
+    }
     DELAY_MS.store(delay, Relaxed);
     SLOW_COUNT.store(slow_count, Relaxed);
 

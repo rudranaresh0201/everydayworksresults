@@ -1,0 +1,1 @@
+{"ver": "Microsoft Windows [Version 10.0.26200.9974]", "display_version": "25H2", "build": "26200.9974", "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel", "LowLevelHooksTimeout": {"present": false}, "python": "3.11.9", "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)", "qpf": 10000000, "stage": "machine", "when": "2026-12-10 05:38:54"}

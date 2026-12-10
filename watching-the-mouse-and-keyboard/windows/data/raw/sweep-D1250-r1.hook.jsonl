@@ -1,0 +1,37 @@
+{"ev": "ready", "q": 45079211904, "qpf": 10000000, "mouse_hook": true, "key_hook": true, "err": 0, "delay_ms": 1250, "slow_count": 1, "watchdog": "off", "revive": false, "q_read": 45079213596}
+{"ev": "kdown", "q": 45082231280, "inj": true, "cat": "function", "extra": 1000, "q_read": 45082233542}
+{"ev": "kup", "q": 45082237016, "inj": true, "cat": "function", "extra": 1000, "q_read": 45082238987}
+{"ev": "move", "q": 45084254412, "inj": true, "x": 461, "y": 428, "extra": 2000, "q_read": 45084256958}
+{"ev": "ldown", "q": 45084331377, "inj": true, "x": 461, "y": 428, "extra": 2000, "q_read": 45084335359}
+{"ev": "slow_begin", "q": 45084331511, "ms": 1250, "q_read": 45084336325}
+{"ev": "slow_end", "q": 45096838712, "q_read": 45096842675}
+{"ev": "lup", "q": 45096839984, "inj": true, "x": 461, "y": 428, "extra": 3001, "q_read": 45096845561}
+{"ev": "move", "q": 45097858724, "inj": true, "x": 461, "y": 428, "extra": 3002, "q_read": 45097861760}
+{"ev": "ldown", "q": 45097862430, "inj": true, "x": 461, "y": 428, "extra": 3002, "q_read": 45097863294}
+{"ev": "lup", "q": 45097866873, "inj": true, "x": 461, "y": 428, "extra": 3002, "q_read": 45097868239}
+{"ev": "move", "q": 45098879085, "inj": true, "x": 461, "y": 428, "extra": 3003, "q_read": 45098881441}
+{"ev": "ldown", "q": 45098882759, "inj": true, "x": 461, "y": 428, "extra": 3003, "q_read": 45098883674}
+{"ev": "lup", "q": 45098887823, "inj": true, "x": 461, "y": 428, "extra": 3003, "q_read": 45098889177}
+{"ev": "move", "q": 45099904456, "inj": true, "x": 461, "y": 428, "extra": 3004, "q_read": 45099907406}
+{"ev": "ldown", "q": 45099910847, "inj": true, "x": 461, "y": 428, "extra": 3004, "q_read": 45099911742}
+{"ev": "lup", "q": 45099916550, "inj": true, "x": 461, "y": 428, "extra": 3004, "q_read": 45099918054}
+{"ev": "move", "q": 45100933389, "inj": true, "x": 461, "y": 428, "extra": 3005, "q_read": 45100935336}
+{"ev": "ldown", "q": 45100937436, "inj": true, "x": 461, "y": 428, "extra": 3005, "q_read": 45100938351}
+{"ev": "lup", "q": 45100941818, "inj": true, "x": 461, "y": 428, "extra": 3005, "q_read": 45100943407}
+{"ev": "move", "q": 45129461570, "inj": true, "x": 461, "y": 428, "extra": 4001, "q_read": 45129463203}
+{"ev": "ldown", "q": 45129464469, "inj": true, "x": 461, "y": 428, "extra": 4001, "q_read": 45129465313}
+{"ev": "lup", "q": 45129468122, "inj": true, "x": 461, "y": 428, "extra": 4001, "q_read": 45129469256}
+{"ev": "move", "q": 45130484115, "inj": true, "x": 461, "y": 428, "extra": 4002, "q_read": 45130486377}
+{"ev": "ldown", "q": 45130487645, "inj": true, "x": 461, "y": 428, "extra": 4002, "q_read": 45130488524}
+{"ev": "lup", "q": 45130492742, "inj": true, "x": 461, "y": 428, "extra": 4002, "q_read": 45130494091}
+{"ev": "move", "q": 45131509038, "inj": true, "x": 461, "y": 428, "extra": 4003, "q_read": 45131511420}
+{"ev": "ldown", "q": 45131512781, "inj": true, "x": 461, "y": 428, "extra": 4003, "q_read": 45131517360}
+{"ev": "lup", "q": 45131516614, "inj": true, "x": 461, "y": 428, "extra": 4003, "q_read": 45131519211}
+{"ev": "move", "q": 45132526779, "inj": true, "x": 461, "y": 428, "extra": 4004, "q_read": 45132528502}
+{"ev": "ldown", "q": 45132529245, "inj": true, "x": 461, "y": 428, "extra": 4004, "q_read": 45132530212}
+{"ev": "lup", "q": 45132532264, "inj": true, "x": 461, "y": 428, "extra": 4004, "q_read": 45132533707}
+{"ev": "move", "q": 45133546439, "inj": true, "x": 461, "y": 428, "extra": 4005, "q_read": 45133548992}
+{"ev": "ldown", "q": 45133550126, "inj": true, "x": 461, "y": 428, "extra": 4005, "q_read": 45133551147}
+{"ev": "lup", "q": 45133554360, "inj": true, "x": 461, "y": 428, "extra": 4005, "q_read": 45133555993}
+{"ev": "unhook", "q": 45142598040, "mouse_ok": true, "mouse_err": 0, "key_ok": true, "key_err": 0, "q_read": 45142600724}
+{"ev": "cbstats", "n": 33, "median_us": 9.2, "p99_us": 31.3, "max_us": 31.3, "q_read": 45142601782}

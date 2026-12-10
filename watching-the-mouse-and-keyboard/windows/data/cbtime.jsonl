@@ -1,0 +1,1 @@
+{"keys_seen": 1000, "clicks_seen": 300, "cbstats": {"ev": "cbstats", "n": 2901, "median_us": 4.8, "p99_us": 23.2, "max_us": 271.3, "q_read": 23156209936}, "build": "release", "disturbed": 0, "note": "duration = callback entry to after the channel hand-off, QPC ticks; moves from the clicks' absolute moves are included", "stage": "cbtime", "when": "2026-12-10 06:09:41"}

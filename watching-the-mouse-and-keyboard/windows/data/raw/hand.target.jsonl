@@ -1,0 +1,25 @@
+{"ev": "target_ready", "hwnd": 853702, "rect": [200, 200, 722, 656], "pid": 33360, "q": 53057101779}
+{"ev": "app_down", "button": 1, "q": 53388421109}
+{"ev": "app_key", "cat": "letter", "q": 53395745073}
+{"ev": "app_key", "cat": "letter", "q": 53402352022}
+{"ev": "app_down", "button": 1, "q": 53409901179}
+{"ev": "app_down", "button": 1, "q": 53419627865}
+{"ev": "app_down", "button": 1, "q": 53430117401}
+{"ev": "app_down", "button": 1, "q": 53436895139}
+{"ev": "app_down", "button": 1, "q": 53440916279}
+{"ev": "app_down", "button": 1, "q": 53452895217}
+{"ev": "app_down", "button": 1, "q": 53461224522}
+{"ev": "app_down", "button": 1, "q": 53469017740}
+{"ev": "app_key", "cat": "letter", "q": 53473245420}
+{"ev": "app_down", "button": 1, "q": 53481062961}
+{"ev": "app_down", "button": 1, "q": 53493151755}
+{"ev": "app_down", "button": 1, "q": 53498073269}
+{"ev": "app_down", "button": 1, "q": 53498756702}
+{"ev": "app_down", "button": 1, "q": 53500035460}
+{"ev": "app_down", "button": 1, "q": 53501342590}
+{"ev": "app_down", "button": 1, "q": 53502621522}
+{"ev": "app_down", "button": 1, "q": 53505562246}
+{"ev": "app_down", "button": 1, "q": 53508920300}
+{"ev": "app_down", "button": 1, "q": 53512174008}
+{"ev": "app_down", "button": 1, "q": 53515620362}
+{"ev": "app_down", "button": 1, "q": 53518275996}

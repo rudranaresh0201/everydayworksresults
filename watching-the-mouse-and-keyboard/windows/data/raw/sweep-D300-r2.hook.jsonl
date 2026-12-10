@@ -1,0 +1,40 @@
+{"ev": "ready", "q": 31492127840, "qpf": 10000000, "mouse_hook": true, "key_hook": true, "err": 0, "delay_ms": 300, "slow_count": 1, "watchdog": "off", "revive": false, "q_read": 31492130389}
+{"ev": "kdown", "q": 31495154921, "inj": true, "cat": "function", "extra": 1000, "q_read": 31495159878}
+{"ev": "kup", "q": 31495170623, "inj": true, "cat": "function", "extra": 1000, "q_read": 31495183805}
+{"ev": "move", "q": 31497198268, "inj": true, "x": 450, "y": 400, "extra": 2000, "q_read": 31497201916}
+{"ev": "ldown", "q": 31497203820, "inj": true, "x": 450, "y": 400, "extra": 2000, "q_read": 31497206493}
+{"ev": "slow_begin", "q": 31497204071, "ms": 300, "q_read": 31497207226}
+{"ev": "slow_end", "q": 31500208965, "q_read": 31500213736}
+{"ev": "lup", "q": 31500219943, "inj": true, "x": 450, "y": 400, "extra": 2000, "q_read": 31500225664}
+{"ev": "move", "q": 31500234647, "inj": true, "x": 450, "y": 400, "extra": 3001, "q_read": 31500238168}
+{"ev": "ldown", "q": 31500268535, "inj": true, "x": 450, "y": 400, "extra": 3001, "q_read": 31500274484}
+{"ev": "lup", "q": 31500286772, "inj": true, "x": 450, "y": 400, "extra": 3001, "q_read": 31500307569}
+{"ev": "move", "q": 31501305007, "inj": true, "x": 450, "y": 400, "extra": 3002, "q_read": 31501308527}
+{"ev": "ldown", "q": 31501310427, "inj": true, "x": 450, "y": 400, "extra": 3002, "q_read": 31501312711}
+{"ev": "lup", "q": 31501320511, "inj": true, "x": 450, "y": 400, "extra": 3002, "q_read": 31501324401}
+{"ev": "move", "q": 31502348348, "inj": true, "x": 450, "y": 400, "extra": 3003, "q_read": 31502354757}
+{"ev": "ldown", "q": 31502356843, "inj": true, "x": 450, "y": 400, "extra": 3003, "q_read": 31502360632}
+{"ev": "lup", "q": 31502365441, "inj": true, "x": 450, "y": 400, "extra": 3003, "q_read": 31502408446}
+{"ev": "move", "q": 31503381657, "inj": true, "x": 450, "y": 400, "extra": 3004, "q_read": 31503385480}
+{"ev": "ldown", "q": 31503386952, "inj": true, "x": 450, "y": 400, "extra": 3004, "q_read": 31503388716}
+{"ev": "lup", "q": 31503396450, "inj": true, "x": 450, "y": 400, "extra": 3004, "q_read": 31503400136}
+{"ev": "move", "q": 31504420028, "inj": true, "x": 450, "y": 400, "extra": 3005, "q_read": 31504424148}
+{"ev": "ldown", "q": 31504425068, "inj": true, "x": 450, "y": 400, "extra": 3005, "q_read": 31504426662}
+{"ev": "lup", "q": 31504435114, "inj": true, "x": 450, "y": 400, "extra": 3005, "q_read": 31504439081}
+{"ev": "move", "q": 31530467002, "inj": true, "x": 450, "y": 400, "extra": 4001, "q_read": 31530470503}
+{"ev": "ldown", "q": 31530478418, "inj": true, "x": 450, "y": 400, "extra": 4001, "q_read": 31530482276}
+{"ev": "lup", "q": 31530496103, "inj": true, "x": 450, "y": 400, "extra": 4001, "q_read": 31530504141}
+{"ev": "move", "q": 31531529066, "inj": true, "x": 450, "y": 400, "extra": 4002, "q_read": 31531533309}
+{"ev": "ldown", "q": 31531534464, "inj": true, "x": 450, "y": 400, "extra": 4002, "q_read": 31531545018}
+{"ev": "lup", "q": 31531542654, "inj": true, "x": 450, "y": 400, "extra": 4002, "q_read": 31531551805}
+{"ev": "move", "q": 31532564216, "inj": true, "x": 450, "y": 400, "extra": 4003, "q_read": 31532567827}
+{"ev": "ldown", "q": 31532569716, "inj": true, "x": 450, "y": 400, "extra": 4003, "q_read": 31532572279}
+{"ev": "lup", "q": 31532580777, "inj": true, "x": 450, "y": 400, "extra": 4003, "q_read": 31532584892}
+{"ev": "move", "q": 31533601884, "inj": true, "x": 450, "y": 400, "extra": 4004, "q_read": 31533605688}
+{"ev": "ldown", "q": 31533607582, "inj": true, "x": 450, "y": 400, "extra": 4004, "q_read": 31533609683}
+{"ev": "lup", "q": 31533616492, "inj": true, "x": 450, "y": 400, "extra": 4004, "q_read": 31533619928}
+{"ev": "move", "q": 31534636634, "inj": true, "x": 450, "y": 400, "extra": 4005, "q_read": 31534640399}
+{"ev": "ldown", "q": 31534641887, "inj": true, "x": 450, "y": 400, "extra": 4005, "q_read": 31534643550}
+{"ev": "lup", "q": 31534649412, "inj": true, "x": 450, "y": 400, "extra": 4005, "q_read": 31534654489}
+{"ev": "unhook", "q": 31543674654, "mouse_ok": true, "mouse_err": 0, "key_ok": true, "key_err": 0, "q_read": 31543679451}
+{"ev": "cbstats", "n": 36, "median_us": 23.2, "p99_us": 40.6, "max_us": 40.6, "q_read": 31543681772}

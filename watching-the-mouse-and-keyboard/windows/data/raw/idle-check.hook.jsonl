@@ -1,0 +1,5 @@
+{"ev": "ready", "q": 6074812181, "qpf": 10000000, "mouse_hook": true, "key_hook": true, "err": 0, "delay_ms": 0, "slow_count": 1, "watchdog": "off", "revive": false, "q_read": 6074814890}
+{"ev": "ldown", "q": 6222650472, "inj": false, "x": 616, "y": 696, "extra": 0, "q_read": 6222654440}
+{"ev": "lup", "q": 6223290738, "inj": false, "x": 616, "y": 696, "extra": 0, "q_read": 6223293620}
+{"ev": "unhook", "q": 6224823100, "mouse_ok": true, "mouse_err": 0, "key_ok": true, "key_err": 0, "q_read": 6224824940}
+{"ev": "cbstats", "n": 76, "median_us": 0.2, "p99_us": 14.9, "max_us": 20.7, "q_read": 6224825908}

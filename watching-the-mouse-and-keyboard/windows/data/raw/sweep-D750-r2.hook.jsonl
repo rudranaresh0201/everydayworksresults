@@ -1,0 +1,39 @@
+{"ev": "ready", "q": 33482412211, "qpf": 10000000, "mouse_hook": true, "key_hook": true, "err": 0, "delay_ms": 750, "slow_count": 1, "watchdog": "off", "revive": false, "q_read": 33482413852}
+{"ev": "kdown", "q": 33485427955, "inj": true, "cat": "function", "extra": 1000, "q_read": 33485430836}
+{"ev": "kup", "q": 33485433160, "inj": true, "cat": "function", "extra": 1000, "q_read": 33485434658}
+{"ev": "move", "q": 33487449692, "inj": true, "x": 450, "y": 400, "extra": 2000, "q_read": 33487457115}
+{"ev": "ldown", "q": 33487454657, "inj": true, "x": 450, "y": 400, "extra": 2000, "q_read": 33487457793}
+{"ev": "slow_begin", "q": 33487454670, "ms": 750, "q_read": 33487457943}
+{"ev": "slow_end", "q": 33494961422, "q_read": 33494965314}
+{"ev": "move", "q": 33494962636, "inj": true, "x": 450, "y": 400, "extra": 3001, "q_read": 33494966109}
+{"ev": "ldown", "q": 33494967013, "inj": true, "x": 450, "y": 400, "extra": 3001, "q_read": 33494968223}
+{"ev": "lup", "q": 33494972148, "inj": true, "x": 450, "y": 400, "extra": 3001, "q_read": 33494973247}
+{"ev": "move", "q": 33495985797, "inj": true, "x": 450, "y": 400, "extra": 3002, "q_read": 33495988290}
+{"ev": "ldown", "q": 33495989234, "inj": true, "x": 450, "y": 400, "extra": 3002, "q_read": 33495990118}
+{"ev": "lup", "q": 33495993981, "inj": true, "x": 450, "y": 400, "extra": 3002, "q_read": 33495995075}
+{"ev": "move", "q": 33497006507, "inj": true, "x": 450, "y": 400, "extra": 3003, "q_read": 33497012286}
+{"ev": "ldown", "q": 33497010552, "inj": true, "x": 450, "y": 400, "extra": 3003, "q_read": 33497013262}
+{"ev": "lup", "q": 33497016241, "inj": true, "x": 450, "y": 400, "extra": 3003, "q_read": 33497019549}
+{"ev": "move", "q": 33498029978, "inj": true, "x": 450, "y": 400, "extra": 3004, "q_read": 33498032839}
+{"ev": "ldown", "q": 33498033189, "inj": true, "x": 450, "y": 400, "extra": 3004, "q_read": 33498034364}
+{"ev": "lup", "q": 33498037179, "inj": true, "x": 450, "y": 400, "extra": 3004, "q_read": 33498039542}
+{"ev": "move", "q": 33499051770, "inj": true, "x": 450, "y": 400, "extra": 3005, "q_read": 33499054274}
+{"ev": "ldown", "q": 33499055808, "inj": true, "x": 450, "y": 400, "extra": 3005, "q_read": 33499057156}
+{"ev": "lup", "q": 33499060617, "inj": true, "x": 450, "y": 400, "extra": 3005, "q_read": 33499061368}
+{"ev": "move", "q": 33525088268, "inj": true, "x": 450, "y": 400, "extra": 4001, "q_read": 33525092271}
+{"ev": "ldown", "q": 33525096406, "inj": true, "x": 450, "y": 400, "extra": 4001, "q_read": 33525099221}
+{"ev": "lup", "q": 33525106279, "inj": true, "x": 450, "y": 400, "extra": 4001, "q_read": 33525109718}
+{"ev": "move", "q": 33526131674, "inj": true, "x": 450, "y": 400, "extra": 4002, "q_read": 33526136516}
+{"ev": "ldown", "q": 33526138073, "inj": true, "x": 450, "y": 400, "extra": 4002, "q_read": 33526139852}
+{"ev": "lup", "q": 33526148298, "inj": true, "x": 450, "y": 400, "extra": 4002, "q_read": 33526151785}
+{"ev": "move", "q": 33527166266, "inj": true, "x": 450, "y": 400, "extra": 4003, "q_read": 33527168774}
+{"ev": "ldown", "q": 33527169929, "inj": true, "x": 450, "y": 400, "extra": 4003, "q_read": 33527170998}
+{"ev": "lup", "q": 33527175749, "inj": true, "x": 450, "y": 400, "extra": 4003, "q_read": 33527178392}
+{"ev": "move", "q": 33528190696, "inj": true, "x": 450, "y": 400, "extra": 4004, "q_read": 33528193537}
+{"ev": "ldown", "q": 33528194704, "inj": true, "x": 450, "y": 400, "extra": 4004, "q_read": 33528195952}
+{"ev": "lup", "q": 33528199878, "inj": true, "x": 450, "y": 400, "extra": 4004, "q_read": 33528200988}
+{"ev": "move", "q": 33529215334, "inj": true, "x": 450, "y": 400, "extra": 4005, "q_read": 33529217530}
+{"ev": "ldown", "q": 33529218757, "inj": true, "x": 450, "y": 400, "extra": 4005, "q_read": 33529220106}
+{"ev": "lup", "q": 33529224940, "inj": true, "x": 450, "y": 400, "extra": 4005, "q_read": 33529226133}
+{"ev": "unhook", "q": 33538242015, "mouse_ok": true, "mouse_err": 0, "key_ok": true, "key_err": 0, "q_read": 33538244846}
+{"ev": "cbstats", "n": 35, "median_us": 9.8, "p99_us": 31.1, "max_us": 31.1, "q_read": 33538245934}
