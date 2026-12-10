@@ -1,0 +1,11 @@
+{"action": "chrome-download", "rep": 0, "warmup": true, "t_act": 8429.6749233, "t_act_end": 8429.6758534, "inject_ms": 0.9, "events": [], "clip": []}
+{"action": "chrome-download", "rep": 1, "warmup": false, "t_act": 8433.7349651, "t_act_end": 8433.7364825, "inject_ms": 1.5, "events": [], "clip": []}
+{"action": "chrome-download", "rep": 2, "warmup": false, "t_act": 8437.8149311, "t_act_end": 8437.8165556, "inject_ms": 1.6, "events": [], "clip": []}
+{"action": "chrome-download", "rep": 3, "warmup": false, "t_act": 8441.8611114, "t_act_end": 8441.8639578, "inject_ms": 2.8, "events": [], "clip": []}
+{"action": "chrome-download", "rep": 4, "warmup": false, "t_act": 8445.9602428, "t_act_end": 8445.9628338, "inject_ms": 2.6, "events": [], "clip": []}
+{"action": "chrome-download", "rep": 5, "warmup": false, "t_act": 8450.0305328, "t_act_end": 8450.0321127, "inject_ms": 1.6, "events": [], "clip": []}
+{"action": "chrome-download", "rep": 6, "warmup": false, "t_act": 8454.1114047, "t_act_end": 8454.1129484, "inject_ms": 1.5, "events": [], "clip": []}
+{"action": "chrome-download", "rep": 7, "warmup": false, "t_act": 8458.1799839, "t_act_end": 8458.1825644, "inject_ms": 2.6, "events": [], "clip": []}
+{"action": "chrome-download", "rep": 8, "warmup": false, "t_act": 8462.2426493, "t_act_end": 8462.2450494, "inject_ms": 2.4, "events": [], "clip": []}
+{"action": "chrome-download", "rep": 9, "warmup": false, "t_act": 8466.3191017, "t_act_end": 8466.3209607, "inject_ms": 1.9, "events": [], "clip": []}
+{"action": "chrome-download", "rep": 10, "warmup": false, "t_act": 8470.3698379, "t_act_end": 8470.3706465, "inject_ms": 0.8, "events": [], "clip": []}

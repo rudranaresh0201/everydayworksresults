@@ -1,0 +1,860 @@
+{
+ "chrome-copy-text": {
+  "n": 10,
+  "key_to_clipboard_update_ms": {
+   "n": 10,
+   "median": 4.5,
+   "p10": 3.8,
+   "p90": 5.6,
+   "min": 3.2,
+   "max": 5.9
+  },
+  "owner_pid": {
+   "GetClipboardOwner pid right": 10
+  },
+  "format_lists": {
+   "HTML Format | CF_UNICODETEXT | Chromium internal source RFH token | Chromium internal source URL | CF_LOCALE | CF_TEXT | CF_OEMTEXT": 10
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 1.4,
+   "p10": 1.0,
+   "p90": 2.0,
+   "min": 1.0,
+   "max": 2.1
+  }
+ },
+ "chrome-download": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 38.1,
+   "p10": 33.2,
+   "p90": 46.7,
+   "min": 20.2,
+   "max": 48.0
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 209.8,
+   "p10": 169.7,
+   "p90": 237.1,
+   "min": 147.1,
+   "max": 241.8
+  },
+  "after_spec_rules": {
+   "exactly one meaningful change to the final file": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    37.5,
+    "create",
+    "f53055f9-2779-417b-8ea1-b8581c6266a5.tmp",
+    null
+   ],
+   [
+    39.6,
+    "modify",
+    "f53055f9-2779-417b-8ea1-b8581c6266a5.tmp",
+    null
+   ],
+   [
+    65.3,
+    "rename",
+    "f53055f9-2779-417b-8ea1-b8581c6266a5.tmp",
+    "Unconfirmed 714974.crdownload"
+   ],
+   [
+    115.3,
+    "rename",
+    "Unconfirmed 714974.crdownload",
+    "report (1).pdf"
+   ],
+   [
+    224.0,
+    "modify",
+    "report (1).pdf",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 7.0,
+   "p10": 7.0,
+   "p90": 7.0,
+   "min": 7,
+   "max": 7
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 10,
+   "median": 27.9,
+   "p10": 20.4,
+   "p90": 30.6,
+   "min": 17.4,
+   "max": 33.4
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 0.9,
+   "p10": 0.6,
+   "p90": 2.0,
+   "min": 0.4,
+   "max": 9.0
+  }
+ },
+ "edge-copy-text": {
+  "n": 10,
+  "key_to_clipboard_update_ms": {
+   "n": 10,
+   "median": 2.7,
+   "p10": 2.3,
+   "p90": 4.3,
+   "min": 1.9,
+   "max": 12.3
+  },
+  "owner_pid": {
+   "GetClipboardOwner pid right": 10
+  },
+  "format_lists": {
+   "HTML Format | CF_UNICODETEXT | Chromium internal source RFH token | Chromium internal source URL | CF_LOCALE | CF_TEXT | CF_OEMTEXT": 10
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 0.6,
+   "p10": 0.5,
+   "p90": 0.8,
+   "min": 0.3,
+   "max": 0.9
+  }
+ },
+ "edge-download": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 53.3,
+   "p10": 48.5,
+   "p90": 58.1,
+   "min": 46.5,
+   "max": 64.6
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 278.8,
+   "p10": 238.5,
+   "p90": 319.4,
+   "min": 235.3,
+   "max": 320.7
+  },
+  "after_spec_rules": {
+   "exactly one meaningful change to the final file": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    64.6,
+    "create",
+    "c89b6f3e-7d76-461f-aa27-7b4a7bb11fb6.tmp",
+    null
+   ],
+   [
+    66.1,
+    "modify",
+    "c89b6f3e-7d76-461f-aa27-7b4a7bb11fb6.tmp",
+    null
+   ],
+   [
+    108.9,
+    "rename",
+    "c89b6f3e-7d76-461f-aa27-7b4a7bb11fb6.tmp",
+    "report (12).pdf.crdownload"
+   ],
+   [
+    170.7,
+    "rename",
+    "report (12).pdf.crdownload",
+    "report (12).pdf"
+   ],
+   [
+    296.0,
+    "modify",
+    "report (12).pdf",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 7.0,
+   "p10": 7.0,
+   "p90": 7.0,
+   "min": 7,
+   "max": 7
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 10,
+   "median": 31.4,
+   "p10": 25.1,
+   "p90": 44.5,
+   "min": 24.1,
+   "max": 46.2
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 0.8,
+   "p10": 0.6,
+   "p90": 1.0,
+   "min": 0.4,
+   "max": 1.5
+  }
+ },
+ "history": {
+  "n": 1,
+  "inject_ms": {
+   "n": 0
+  }
+ },
+ "idle-10min": {
+  "n": 1,
+  "seconds": 0.0,
+  "events": 0,
+  "clip_events": 0,
+  "by_kind": {},
+  "inject_ms": {
+   "n": 1,
+   "median": 0.0,
+   "p10": 0.0,
+   "p90": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  }
+ },
+ "lo-copy-cell": {
+  "n": 10,
+  "key_to_clipboard_update_ms": {
+   "n": 10,
+   "median": 13.3,
+   "p10": 12.1,
+   "p90": 14.1,
+   "min": 12.0,
+   "max": 15.6
+  },
+  "owner_pid": {
+   "GetClipboardOwner pid right": 10
+  },
+  "format_lists": {
+   "DataObject | Star Embed Source (XML) | Star Object Descriptor (XML) | GDIMetaFile | CF_ENHMETAFILE | CF_METAFILEPICT | image/svg+xml | PNG | CF_DIB | Windows Bitmap | HTML (HyperText Markup Language) | HTML Format | #4 | Link | CF_DIF | CF_UNICODETEXT | CF_TEXT | Rich Text Format | Richtext Format | Flat XML format (EditEngine ODF) | Ole Private Data | CF_LOCALE | CF_OEMTEXT | CF_BITMAP | CF_DIBV5": 10
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 1.1,
+   "p10": 1.0,
+   "p90": 1.7,
+   "min": 0.8,
+   "max": 2.8
+  }
+ },
+ "lo-export-pdf": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 11.2,
+   "p10": 10.3,
+   "p90": 14.8,
+   "min": 9.3,
+   "max": 17.3
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 117.9,
+   "p10": 105.3,
+   "p90": 128.9,
+   "min": 101.3,
+   "max": 142.0
+  },
+  "after_spec_rules": {
+   "final file plus extra: changed .~lock.export-N.pdf#, changed fcs-test, deleted .~lock.export-N.pdf#": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    13.5,
+    "create",
+    "export-1.pdf",
+    null
+   ],
+   [
+    15.6,
+    "delete",
+    "export-1.pdf",
+    null
+   ],
+   [
+    16.7,
+    "modify",
+    "fcs-test",
+    null
+   ],
+   [
+    105.1,
+    "create",
+    ".~lock.export-1.pdf#",
+    null
+   ],
+   [
+    105.3,
+    "modify",
+    ".~lock.export-1.pdf#",
+    null
+   ],
+   [
+    105.4,
+    "modify",
+    "fcs-test",
+    null
+   ],
+   [
+    105.6,
+    "modify",
+    ".~lock.export-1.pdf#",
+    null
+   ],
+   [
+    106.9,
+    "create",
+    "lu498286rtrn.tmp",
+    null
+   ],
+   [
+    107.4,
+    "modify",
+    "fcs-test",
+    null
+   ],
+   [
+    124.9,
+    "modify",
+    "lu498286rtrn.tmp",
+    null
+   ],
+   [
+    127.2,
+    "create",
+    "export-1.pdf",
+    null
+   ],
+   [
+    127.5,
+    "modify",
+    "export-1.pdf",
+    null
+   ],
+   [
+    127.9,
+    "delete",
+    "lu498286rtrn.tmp",
+    null
+   ],
+   [
+    129.6,
+    "modify",
+    "fcs-test",
+    null
+   ],
+   [
+    133.4,
+    "delete",
+    ".~lock.export-1.pdf#",
+    null
+   ],
+   [
+    136.4,
+    "modify",
+    "fcs-test",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 16.0,
+   "p10": 16.0,
+   "p90": 16.0,
+   "min": 16,
+   "max": 16
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 0
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 0.6,
+   "p10": 0.6,
+   "p90": 1.0,
+   "min": 0.6,
+   "max": 1.2
+  }
+ },
+ "lo-save-xlsx": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 8.2,
+   "p10": 6.8,
+   "p90": 12.9,
+   "min": 6.4,
+   "max": 14.3
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 140.8,
+   "p10": 129.8,
+   "p90": 153.8,
+   "min": 125.6,
+   "max": 155.3
+  },
+  "after_spec_rules": {
+   "final file plus extra: changed .~lock.calc-N.xlsx#, changed fcs-test, deleted .~lock.calc-N.xlsx#": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    7.8,
+    "create",
+    "calc-1.xlsx",
+    null
+   ],
+   [
+    8.2,
+    "delete",
+    "calc-1.xlsx",
+    null
+   ],
+   [
+    8.8,
+    "modify",
+    "fcs-test",
+    null
+   ],
+   [
+    95.3,
+    "create",
+    ".~lock.calc-1.xlsx#",
+    null
+   ],
+   [
+    95.6,
+    "modify",
+    ".~lock.calc-1.xlsx#",
+    null
+   ],
+   [
+    95.8,
+    "modify",
+    "fcs-test",
+    null
+   ],
+   [
+    96.2,
+    "modify",
+    ".~lock.calc-1.xlsx#",
+    null
+   ],
+   [
+    97.8,
+    "create",
+    "lu498286rtr0.tmp",
+    null
+   ],
+   [
+    98.3,
+    "modify",
+    "fcs-test",
+    null
+   ],
+   [
+    125.8,
+    "modify",
+    "lu498286rtr0.tmp",
+    null
+   ],
+   [
+    129.8,
+    "create",
+    "calc-1.xlsx",
+    null
+   ],
+   [
+    130.3,
+    "modify",
+    "calc-1.xlsx",
+    null
+   ],
+   [
+    131.0,
+    "delete",
+    "lu498286rtr0.tmp",
+    null
+   ],
+   [
+    136.4,
+    "modify",
+    "fcs-test",
+    null
+   ],
+   [
+    139.9,
+    "delete",
+    ".~lock.calc-0.xlsx#",
+    null
+   ],
+   [
+    142.3,
+    "modify",
+    "fcs-test",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 16.0,
+   "p10": 16.0,
+   "p90": 16.0,
+   "min": 16,
+   "max": 16
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 0
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 0.5,
+   "p10": 0.5,
+   "p90": 0.9,
+   "min": 0.4,
+   "max": 1.9
+  }
+ },
+ "machine": {
+  "n": 3,
+  "inject_ms": {
+   "n": 0
+  }
+ },
+ "notepad-copy-text": {
+  "n": 10,
+  "key_to_clipboard_update_ms": {
+   "n": 10,
+   "median": 3.4,
+   "p10": 3.0,
+   "p90": 4.0,
+   "min": 2.9,
+   "max": 5.7
+  },
+  "owner_pid": {
+   "GetClipboardOwner pid right": 10
+  },
+  "format_lists": {
+   "DataObject | CF_TEXT | CF_UNICODETEXT | EnterpriseDataProtectionId | Ole Private Data | CF_LOCALE | CF_OEMTEXT": 10
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 1.6,
+   "p10": 1.3,
+   "p90": 3.1,
+   "min": 1.3,
+   "max": 5.5
+  }
+ },
+ "notepad-save-existing": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 4.4,
+   "p10": 4.0,
+   "p90": 6.0,
+   "min": 3.9,
+   "max": 7.7
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 4.4,
+   "p10": 4.0,
+   "p90": 6.0,
+   "min": 3.9,
+   "max": 7.7
+  },
+  "after_spec_rules": {
+   "exactly one meaningful change to the final file": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    4.1,
+    "modify",
+    "existing.txt",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 1.0,
+   "p10": 1.0,
+   "p90": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 0
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 1.4,
+   "p10": 1.3,
+   "p90": 3.4,
+   "min": 1.2,
+   "max": 4.0
+  }
+ },
+ "notepad-save-new": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 15.7,
+   "p10": 14.3,
+   "p90": 23.2,
+   "min": 11.5,
+   "max": 37.3
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 167.4,
+   "p10": 148.1,
+   "p90": 208.7,
+   "min": 132.5,
+   "max": 227.9
+  },
+  "after_spec_rules": {
+   "final file plus extra: changed fcs-test": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    15.0,
+    "create",
+    "new-1.txt",
+    null
+   ],
+   [
+    15.7,
+    "delete",
+    "new-1.txt",
+    null
+   ],
+   [
+    17.8,
+    "modify",
+    "fcs-test",
+    null
+   ],
+   [
+    227.0,
+    "create",
+    "new-1.txt",
+    null
+   ],
+   [
+    227.9,
+    "modify",
+    "new-1.txt",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 6.0,
+   "p10": 5.0,
+   "p90": 6.0,
+   "min": 5,
+   "max": 6
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 0
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 0.9,
+   "p10": 0.9,
+   "p90": 1.1,
+   "min": 0.9,
+   "max": 1.2
+  }
+ },
+ "print-to-pdf": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 16.5,
+   "p10": 15.0,
+   "p90": 18.4,
+   "min": 14.9,
+   "max": 18.6
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 1100.0,
+   "p10": 1072.3,
+   "p90": 1151.4,
+   "min": 1011.4,
+   "max": 1155.5
+  },
+  "after_spec_rules": {
+   "final file plus extra: changed fcs-test": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    14.9,
+    "create",
+    "print-1.pdf",
+    null
+   ],
+   [
+    15.7,
+    "delete",
+    "print-1.pdf",
+    null
+   ],
+   [
+    17.2,
+    "modify",
+    "fcs-test",
+    null
+   ],
+   [
+    185.9,
+    "create",
+    "print-1.pdf",
+    null
+   ],
+   [
+    727.3,
+    "modify",
+    "print-1.pdf",
+    null
+   ],
+   [
+    1155.5,
+    "modify",
+    "print-1.pdf",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 7.0,
+   "p10": 6.9,
+   "p90": 7.0,
+   "min": 6,
+   "max": 7
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 0
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 1.1,
+   "p10": 1.0,
+   "p90": 1.8,
+   "min": 0.9,
+   "max": 2.0
+  }
+ },
+ "screenshot": {
+  "n": 10,
+  "click_to_first_event_ms": {
+   "n": 10,
+   "median": 150.8,
+   "p10": 149.9,
+   "p90": 164.7,
+   "min": 145.3,
+   "max": 166.9
+  },
+  "click_to_final_complete_ms": {
+   "n": 10,
+   "median": 209.7,
+   "p10": 206.1,
+   "p90": 228.1,
+   "min": 203.9,
+   "max": 244.8
+  },
+  "after_spec_rules": {
+   "exactly one meaningful change to the final file": 10
+  },
+  "raw_sequence_rep1": [
+   [
+    164.4,
+    "create",
+    "Screenshot 2026-12-10 082156.png",
+    null
+   ],
+   [
+    244.8,
+    "modify",
+    "Screenshot 2026-12-10 082156.png",
+    null
+   ]
+  ],
+  "raw_events_per_rep": {
+   "n": 10,
+   "median": 2.0,
+   "p10": 2.0,
+   "p90": 2.0,
+   "min": 2,
+   "max": 2
+  },
+  "temp_file_lived_before_rename_ms": {
+   "n": 0
+  },
+  "key_to_clipboard_update_ms": {
+   "n": 10,
+   "median": 78.0,
+   "p10": 72.8,
+   "p90": 89.5,
+   "min": 72.5,
+   "max": 92.7
+  },
+  "owner_pid": {
+   "GetClipboardOwner pid WRONG: SnippingTool.exe": 9,
+   "2 changes for one copy": 10,
+   "GetClipboardOwner pid none (no owner window)": 1
+  },
+  "format_lists": {
+   "DataObject | CF_BITMAP | PNG | CanUploadToCloudClipboard | CanIncludeInClipboardHistory | Ole Private Data | CF_DIB | CF_DIBV5": 10
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 0.5,
+   "p10": 0.5,
+   "p90": 0.7,
+   "min": 0.4,
+   "max": 0.7
+  }
+ },
+ "terminal-clip-exe": {
+  "n": 10,
+  "key_to_clipboard_update_ms": {
+   "n": 10,
+   "median": 204.6,
+   "p10": 117.3,
+   "p90": 222.0,
+   "min": 105.1,
+   "max": 238.9
+  },
+  "owner_pid": {
+   "GetClipboardOwner pid none (no owner window)": 10
+  },
+  "format_lists": {
+   "CF_UNICODETEXT | CF_LOCALE | CF_TEXT | CF_OEMTEXT": 10
+  },
+  "inject_ms": {
+   "n": 10,
+   "median": 20.8,
+   "p10": 15.3,
+   "p90": 24.0,
+   "min": 10.5,
+   "max": 24.6
+  }
+ }
+}

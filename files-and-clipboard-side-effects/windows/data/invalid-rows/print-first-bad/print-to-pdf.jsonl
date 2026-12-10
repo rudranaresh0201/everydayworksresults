@@ -1,0 +1,11 @@
+{"action": "print-to-pdf", "rep": 0, "warmup": true, "t_act": 0, "t_act_end": 0, "inject_ms": 0, "events": [], "clip": [], "refused": true, "selected_printer_was_pdf": false}
+{"action": "print-to-pdf", "rep": 1, "warmup": false, "t_act": 0, "t_act_end": 0, "inject_ms": 0, "events": [], "clip": [], "refused": true, "selected_printer_was_pdf": false}
+{"action": "print-to-pdf", "rep": 2, "warmup": false, "t_act": 0, "t_act_end": 0, "inject_ms": 0, "events": [], "clip": [], "refused": true, "selected_printer_was_pdf": false}
+{"action": "print-to-pdf", "rep": 3, "warmup": false, "t_act": 0, "t_act_end": 0, "inject_ms": 0, "events": [], "clip": [], "refused": true, "selected_printer_was_pdf": false}
+{"action": "print-to-pdf", "rep": 4, "warmup": false, "t_act": 0, "t_act_end": 0, "inject_ms": 0, "events": [], "clip": [], "refused": true, "selected_printer_was_pdf": false}
+{"action": "print-to-pdf", "rep": 5, "warmup": false, "t_act": 0, "t_act_end": 0, "inject_ms": 0, "events": [], "clip": [], "refused": true, "selected_printer_was_pdf": false}
+{"action": "print-to-pdf", "rep": 6, "warmup": false, "t_act": 0, "t_act_end": 0, "inject_ms": 0, "events": [], "clip": [], "refused": true, "selected_printer_was_pdf": false}
+{"action": "print-to-pdf", "rep": 7, "warmup": false, "t_act": 0, "t_act_end": 0, "inject_ms": 0, "events": [], "clip": [], "refused": true, "selected_printer_was_pdf": false}
+{"action": "print-to-pdf", "rep": 8, "warmup": false, "t_act": 0, "t_act_end": 0, "inject_ms": 0, "events": [], "clip": [], "refused": true, "selected_printer_was_pdf": false}
+{"action": "print-to-pdf", "rep": 9, "warmup": false, "t_act": 0, "t_act_end": 0, "inject_ms": 0, "events": [], "clip": [], "refused": true, "selected_printer_was_pdf": false}
+{"action": "print-to-pdf", "rep": 10, "warmup": false, "t_act": 0, "t_act_end": 0, "inject_ms": 0, "events": [], "clip": [], "refused": true, "selected_printer_was_pdf": false}

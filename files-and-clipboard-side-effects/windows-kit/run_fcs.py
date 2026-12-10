@@ -20,6 +20,18 @@ Paths are stored with the home folder as ~, and every name that is not one of th
 files is replaced by a short hash, so the idle run does not keep the names of your own files.
 Build the watcher first:  cargo build --release --manifest-path fswatch/Cargo.toml
 """
+# Added on Windows: stop test browsers left running by an earlier run (private profiles in this folder only).
+# They would otherwise count as the person's own browsers for the safety guard in winput.py, which is
+# decided when winput is first imported.
+import psutil as _ps
+for _p in _ps.process_iter(["name", "cmdline"]):
+    try:
+        _c = " ".join(_p.info["cmdline"] or [])
+        if (_p.info["name"] or "").lower() in ("chrome.exe", "msedge.exe") and ("chrome-profile" in _c or "edge-profile" in _c):
+            _p.kill()
+    except Exception:  # noqa: BLE001
+        pass
+
 import hashlib
 import json
 import os
@@ -138,9 +150,14 @@ def chord(*names):
 
 
 def front(h):
-    if not A.force_foreground(h):
-        time.sleep(0.5)
-        A.force_foreground(h)
+    """Bring h to the front and WAIT for it (up to 2 min) instead of sending keys elsewhere. Added on Windows:
+    if the person's own window comes to the front, the run pauses until theirs is out of the way."""
+    end = time.time() + 120
+    while time.time() < end:
+        if A.force_foreground(h):
+            return
+        time.sleep(1)
+    raise SystemExit("the test window could not be brought to the front in 120 s; stopping before any key is sent")
 
 
 def guard(images):
@@ -150,8 +167,42 @@ def guard(images):
 
 # ---------------------------------------------------------------------------------- Notepad
 
+NOTEPAD_STATE = os.path.expandvars(r"%LOCALAPPDATA%\Packages\Microsoft.WindowsNotepad_8wekyb3d8bbwe\LocalState")
+
+
+class NotepadAside:
+    """Added on Windows. Win11 Notepad saves its tabs and reopens them after a forced quit, so the test
+    text would turn up in the person's Notepad. Move the saved state aside for the run, put it back after."""
+
+    def __enter__(self):
+        self.moved = []
+        for d in ("TabState", "WindowState"):
+            p = os.path.join(NOTEPAD_STATE, d)
+            if os.path.isdir(p + ".fcs-aside"):  # an aborted earlier run left the person's state parked: put it back first
+                shutil.rmtree(p, ignore_errors=True)
+                os.rename(p + ".fcs-aside", p)
+            if os.path.isdir(p):
+                os.rename(p, p + ".fcs-aside")
+                self.moved.append(p)
+        return self
+
+    def __exit__(self, *exc):
+        A.kill_tree(["notepad.exe"])
+        time.sleep(1)
+        for p in self.moved:
+            if os.path.isdir(p):
+                import shutil
+                shutil.rmtree(p, ignore_errors=True)
+            os.rename(p + ".fcs-aside", p)
+
+
 def a_notepad():
     guard(["notepad.exe"])
+    with NotepadAside():
+        _a_notepad()
+
+
+def _a_notepad():
     fw, cw = watchers()
     subprocess.Popen(["notepad.exe"])
     h = A.find_window("Notepad", ["notepad.exe"], 20)
@@ -263,11 +314,22 @@ def a_lo():
         time.sleep(0.5)
         fw.take(), cw.take()
         t = act(lambda: wi.key(VK["enter"]))
-        keep, _ = _wait(lambda: _new_dialog(before | {dlg}, ["soffice.bin"], r"keep|format"), 5)
+        # LibreOffice's "Keep current format?" window has an EMPTY title on Windows (class SALSUBFRAME), so match
+        # it by being a new soffice window, not by title (changed on Windows, see NOTES.md)
+        keep, _ = _wait(lambda: next((w for w in A.windows() if w not in before | {dlg, h} and A.image(A.pid_of(w)).lower() == "soffice.bin"), None), 5)
+        timed_from = "file dialog Enter"
         if keep:
-            wi.key(VK["enter"])  # "Use Excel 2007-365!" is the default button
+            # "Non-standard file format" box: buttons "Use ODF Format" and "Use Excel 2007 Format", no default;
+            # Enter alone does nothing. Two Tabs reach the Excel button (checked on a screenshot).
+            time.sleep(0.8)
+            wi.key(VK["tab"])
+            wi.key(VK["tab"])
+            time.sleep(0.4)
+            fw.take(), cw.take()
+            t = act(lambda: wi.key(VK["enter"]))
+            timed_from = "Enter on the Keep-format box"
         ev, clip = settle(fw, cw)
-        record("lo-save-xlsx", i, t, ev, clip, {"dialog_seen": bool(dlg), "type_chosen": typ, "keep_format_dialog": bool(keep)})
+        record("lo-save-xlsx", i, t, ev, clip, {"dialog_seen": bool(dlg), "type_chosen": typ, "keep_format_dialog": bool(keep), "timed_from": timed_from})
     for i in range(N + 1):
         front(h)
         before = set(A.windows())
@@ -276,9 +338,13 @@ def a_lo():
             ps = set(A.running(["soffice.bin"]))
             f, _ = uia.wait_find(ps, "MenuItem", "File", 5)
             uia.expand(f)
-            e, _ = uia.wait_find(ps, "MenuItem", "Export As", 5)
-            uia.expand(e)
-            p, _ = uia.wait_find(ps, "MenuItem", "Export as PDF", 5)
+            # LibreOffice 26.8 on Windows lists "Export as PDF..." directly under File; the older path
+            # File > Export As > Export as PDF is the fallback (changed on Windows, see NOTES.md)
+            p, _ = uia.wait_find(ps, "MenuItem", "Export as PDF", 3)
+            if p is None:
+                e, _ = uia.wait_find(ps, "MenuItem", "Export As", 5)
+                uia.expand(e)
+                p, _ = uia.wait_find(ps, "MenuItem", "Export as PDF", 5)
             uia.invoke(p)
             ok = True
         except Exception as x:  # noqa: BLE001
@@ -350,8 +416,16 @@ def a_browser(which="chrome"):
             time.sleep(2)
         front(h)
         wi.key(VK["esc"])
-        wi.key(VK["f6"])
-        wi.key(VK["f6"])
+        # put focus on the page itself through UI Automation. F6 twice (the kit's first idea) ended on a
+        # different element each repetition in Chrome and the copy was empty in 6 of 11 (changed on Windows)
+        import uia
+        docs = uia.all_of(uia.from_hwnd(h), "Document")
+        if docs:
+            docs[0].SetFocus()
+        else:
+            wi.key(VK["f6"])
+            wi.key(VK["f6"])
+        time.sleep(0.3)
         chord("ctrl", "a")
         time.sleep(0.4)
         fw.take(), cw.take()
@@ -360,7 +434,8 @@ def a_browser(which="chrome"):
         record(f"{which}-copy-text", i, t, ev, clip, {"app_pids": A.running([image])})
     srv.terminate()
     fw.stop(), cw.stop()
-    print(f"Close the test {which} window yourself, or: it is a private profile in {prof}")
+    A.close(h)  # added on Windows: close only the test window (private profile), never the person's browser
+    time.sleep(2)
 
 
 # ---------------------------------------------------------------------------------- terminal
@@ -381,6 +456,11 @@ def a_terminal():
 
 def a_print():
     guard(["notepad.exe"])
+    with NotepadAside():
+        _a_print()
+
+
+def _a_print():
     import uia
     fw, cw = watchers()
     ex = os.path.join(TEST, "print-me.txt")
@@ -397,8 +477,8 @@ def a_print():
         # the Windows 11 print dialog: a window titled Print; find the printer combo and read what it says
         dlg = None
         for w in A.windows():
-            if w not in before and A.title(w).lower().startswith("print"):
-                dlg = w
+            if w not in before and A.title(w).lower().endswith("print") and A.klass(w) == "ApplicationFrameWindow":
+                dlg = w  # Windows 11 titles it "Notepad - Print" and hosts it in ApplicationFrameHost (found on Windows)
         chosen = None
         if dlg:
             root = uia.from_hwnd(dlg)
@@ -427,7 +507,7 @@ def a_print():
             continue
         btn = uia.find(uia.from_hwnd(dlg), "Button", "Print", exact=True)
         uia.invoke(btn)
-        save, _ = _wait(lambda: _new_dialog(before | {dlg}, ["notepad.exe", "printdialog.exe", "splwow64.exe"], r"save print output|save"), 15)
+        save, _ = _wait(lambda: _new_dialog(before | {dlg}, ["notepad.exe", "printdialog.exe", "splwow64.exe", "explorer.exe", "applicationframehost.exe"], r"save print output|save"), 15)
         time.sleep(1.2)
         if save:
             front(save)
@@ -459,6 +539,9 @@ def a_screenshot():
     settle(fw, cw)
     for i in range(N + 1):
         root.update()
+        root.focus_force()
+        root.update()
+        front(A.owner_root(root.winfo_id()))  # wait until this grey window really is in front (added on Windows)
         chord("win", "shift", "s")
         time.sleep(2.5)
         wi.move_to(200, 200)

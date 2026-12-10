@@ -1,0 +1,11 @@
+{"action": "edge-download", "rep": 0, "warmup": true, "t_act": 8518.1136312, "t_act_end": 8518.1149416, "inject_ms": 1.3, "events": [], "clip": []}
+{"action": "edge-download", "rep": 1, "warmup": false, "t_act": 8522.1900133, "t_act_end": 8522.1915745, "inject_ms": 1.6, "events": [], "clip": []}
+{"action": "edge-download", "rep": 2, "warmup": false, "t_act": 8526.2416718, "t_act_end": 8526.2425772, "inject_ms": 0.9, "events": [], "clip": []}
+{"action": "edge-download", "rep": 3, "warmup": false, "t_act": 8530.2922553, "t_act_end": 8530.2929366, "inject_ms": 0.7, "events": [], "clip": []}
+{"action": "edge-download", "rep": 4, "warmup": false, "t_act": 8534.3483003, "t_act_end": 8534.3495509, "inject_ms": 1.3, "events": [], "clip": []}
+{"action": "edge-download", "rep": 5, "warmup": false, "t_act": 8538.4242224, "t_act_end": 8538.4260821, "inject_ms": 1.9, "events": [], "clip": []}
+{"action": "edge-download", "rep": 6, "warmup": false, "t_act": 8542.4951373, "t_act_end": 8542.4961383, "inject_ms": 1.0, "events": [], "clip": []}
+{"action": "edge-download", "rep": 7, "warmup": false, "t_act": 8546.5492716, "t_act_end": 8546.5505422, "inject_ms": 1.3, "events": [], "clip": []}
+{"action": "edge-download", "rep": 8, "warmup": false, "t_act": 8550.6241612, "t_act_end": 8550.6252534, "inject_ms": 1.1, "events": [], "clip": []}
+{"action": "edge-download", "rep": 9, "warmup": false, "t_act": 8554.70034, "t_act_end": 8554.7013132, "inject_ms": 1.0, "events": [], "clip": []}
+{"action": "edge-download", "rep": 10, "warmup": false, "t_act": 8558.7880799, "t_act_end": 8558.7890571, "inject_ms": 1.0, "events": [], "clip": []}
