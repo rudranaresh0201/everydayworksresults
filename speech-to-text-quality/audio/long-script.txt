@@ -1,0 +1,18 @@
+[Part 1: read short-script.txt twice]
+
+[Part 2]
+Alright, now let me show you another thing I do every week, which is preparing the attendance and marks summary for my class. I usually do this on Friday evening, because that's when all the teachers have finished uploading their numbers.
+
+So first I open Chrome and log in to the college portal. The login page is a bit slow, so I wait until the dashboard fully loads. On the left side there's a menu, and I click on "Academics", and then on "Attendance Reports". Here I have to choose the semester from a dropdown. This time it's semester five. Then I pick the date range, from the first of the month until today, and I press "Generate".
+
+It takes around ten to fifteen seconds. Sometimes it fails the first time and shows an error, and then I just press "Generate" again and it works. Once the table shows up, I click "Export", and choose Excel. The file goes into my Downloads folder, and it always has a long ugly name with numbers in it, so I rename it to "Attendance", then the month, for example "Attendance October".
+
+Next I open that file in Excel. Each row is one student, and there's a column for the total classes, the classes attended, and the percentage. I sort the sheet by the percentage column, smallest first. Anyone below seventy-five percent is a problem, because they won't be allowed to sit the exam. So I select all those rows and colour them light red. Usually it's about eight or nine students, but last month it was twelve.
+
+Then I open a second sheet in the same file and call it "Follow up". I copy only the red rows into it: the name, the roll number, and the percentage. I also add a column called "Reason", which I leave empty, because the class teacher fills that in later after talking to the students.
+
+After that I switch to Google Classroom. I open each of my three classrooms one by one: Data Structures, Operating Systems, and the Python lab. In each one I go to the "Classwork" tab, find the latest assignment, and check how many students have submitted. If someone hasn't submitted and they're also on the red list, I write their name in a note, because those are the students who really need help.
+
+Finally I open Gmail and write an email to the class teacher. The subject is "Weekly attendance and submissions", and I write a short message saying how many students are below seventy-five percent and how many have missing assignments. I attach the Excel file, double-check that it's the right one, because once I sent last month's file by mistake, and then I press send.
+
+And then I close everything. The whole thing takes me about twenty-five minutes every Friday, and honestly it's the same steps every single time, which is exactly why I'd love a tool that could just watch me do it once and then do it for me.
