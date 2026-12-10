@@ -30,7 +30,7 @@
 
 **Nothing happened by itself in 10 idle minutes:** 0 file events and 0 clipboard changes in the four watched folders, with OneDrive running (F8).
 
-**Windows' clipboard history left out the marked texts:** with the spec's exclusion markers, the 2 marked texts were not in the history and the 2 plain ones were (F9). Not confirmed by eye.
+**Windows' clipboard history left out the marked texts:** with the spec's exclusion markers, the 2 marked texts were not in the history and the 2 plain ones were (F9). Confirmed by eye in a second run.
 
 | # | Finding | Spec |
 |---|---|---|
@@ -133,7 +133,7 @@ For the LibreOffice Save As, the "Keep format" box (F7) appears once per documen
 ### F9 — With the spec's markers, Windows' clipboard history keeps the marked texts out · **Confirms**
 
 - **Measured (`history`, clipboard history on):** four texts put on the clipboard alternately without and with the spec's three exclusion formats. Read back through `Clipboard.GetHistoryItemsAsync`, the 2 plain texts were in the history and the 2 marked ones were not.
-- **Not confirmed:** the person was asked to look at Win+V for `fcs-plain-` and `fcs-marked-` items and did not report what they saw.
+- **Confirmed by eye:** the `history` stage was run a second time (API result the same: 2 plain present, 2 marked absent). The person then opened Win+V and saw only `fcs-plain-` items, no `fcs-marked-` ones.
 - **Data:** `data/history.jsonl`.
 
 ---
@@ -161,7 +161,6 @@ For the LibreOffice Save As, the "Keep format" box (F7) appears once per documen
 
 - Why does the file dialog probe the name (F2)? Is it the same for every program on this Windows build?
 - The two clipboard changes per screenshot (F6): the second is probably the image format conversion, not checked.
-- The Win+V check by eye (F9).
 
 ## How to re-run this
 

@@ -22,9 +22,12 @@ Finished 2026-12-10. Read `findings-windows.md` first. `code/` is the kit from `
 - LibreOffice `lo-second-nosave` and `lo-third-nosave`: no `.xlsx` was saved because the "Non-standard file format" box was never answered; the rows show a name probe only.
 - Print `print-first-bad`: 11 refused repetitions (dialog not found); screenshot `screenshot-first-bad`: stopped by the guard.
 
+## Done after the run
+
+- **Win+V by eye** (F9): done in a second run of the `history` stage; the person saw only `fcs-plain-` items. The history may still hold the test texts and screenshots; the person can clear it.
+
 ## Not done
 
-- **Win+V by eye** (F9): clipboard history was turned on by the person; the check through the API was done; the person did not report the eye check. The history still holds the test texts and screenshots; the person can clear it.
 - Firefox, macOS.
 - A second idle run, an idle run with real programs open.
 - The experiment's status row and the brief in the team repo were not edited. To make the PR, branch from main, copy `findings-windows.md` into `experiments/files-and-clipboard-side-effects/`, merge with the Linux round first.
