@@ -1,0 +1,1 @@
+{"app": "calc", "file_item": {"name": "File", "role": "MenuItem", "accel": "", "access": "\nF", "offscreen": false, "enabled": true, "framework": "", "class": "", "legacy_state": 1074790400, "legacy_default_action": "", "legacy_shortcut": "\nF", "patterns": ["ExpandCollapse", "LegacyIAccessible"]}, 

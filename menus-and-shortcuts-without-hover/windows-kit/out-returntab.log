@@ -1,0 +1,2 @@
+{"dialog": true, "buttons": [{"name": "&Help", "is_default": false, "legacy_default_action": "Press"}, {"name": "View Slider", "is_default": false, "legacy_default_action": "Press"}, {"name": "Organize", "is_default": false, "legacy_default_action": "Press"}, {"name": "New folder", "is_default": fal
+{"part": "tab", "focus_1": "Amount", "focus_2": "Category", "moved": true, "stage": "returntab", "when": "2026-12-10 07:27:29"}

@@ -97,7 +97,7 @@ def start_calc():
     h = A.find_window("msh.xlsx", ["soffice.bin"], 1)
     if not h:
         subprocess.Popen([lo, "--nologo", "--norestore", p])
-        h = A.find_window("msh.xlsx", ["soffice.bin"], 40)
+        h = A.find_window("msh.xlsx", ["soffice.bin"], 120)  # was 40 s: first start can be slow
     return h
 
 
@@ -130,7 +130,7 @@ def start_chrome(page, title):
 
 
 def start_vscode():
-    h = A.find_window("Visual Studio Code", ["code.exe"], 1)
+    h = A.find_window("recent.txt", ["code.exe"], 1)  # the test window only; the person's VS Code hosts the Claude terminal
     if h:
         return h
     data = os.path.join(HERE, "vscode-data")
@@ -138,17 +138,18 @@ def start_vscode():
     open(f, "w").write("recent\n")
     subprocess.Popen([A.vscode(), "--user-data-dir", os.path.join(data, "user"), "--extensions-dir", os.path.join(data, "ext"),
                       "--force-renderer-accessibility", "--disable-workspace-trust", "--new-window", f])
-    return A.find_window("Visual Studio Code", ["code.exe"], 40)
+    return A.find_window("recent.txt", ["code.exe"], 40)
 
 
 # ---------- the trials ---------------------------------------------------------------------------
 
-def menu_path(images, path, effect, cleanup):
-    """Open each level with ExpandCollapse (or Invoke), choose the last item, then check the effect."""
-    ps = pids(images)
+def menu_path(images, path, effect, cleanup, only=None):
+    """Open each level with ExpandCollapse (or Invoke), choose the last item, then check the effect.
+    only: restrict the search to these pids (the test instance), instead of every process of the image."""
+    ps = only or pids(images)
     r = {"path": path, "present_before": uia.present_before(ps, "MenuItem", path[-1]), "steps": []}
     for i, name in enumerate(path):
-        e, ms = uia.wait_find(ps | pids(images), "MenuItem", name, 5)
+        e, ms = uia.wait_find(ps if only else ps | pids(images), "MenuItem", name, 5)
         if e is None:
             r.update(opened=i > 0, chosen=False, failed_at=name)
             cleanup()
@@ -200,8 +201,9 @@ def t_calc_format_cells():
     return menu_path(["soffice.bin"], ["Format", "Cells"], effect, cleanup)
 
 
-def context_trial(images, target_role, target_name, item_name, effect, cleanup, root_h):
-    r = {"present_before": uia.present_before(pids(images), "MenuItem", item_name)}
+def context_trial(images, target_role, target_name, item_name, effect, cleanup, root_h, only=None):
+    ps = only or pids(images)
+    r = {"present_before": uia.present_before(ps, "MenuItem", item_name)}
     el = uia.find(uia.from_hwnd(root_h), target_role, target_name)
     if el is None:
         r.update(opened=False, chosen=False, failed_at="target element")
@@ -211,7 +213,7 @@ def context_trial(images, target_role, target_name, item_name, effect, cleanup, 
     r["open_how"], r["open_err"] = how, err
     item = None
     for role in ("MenuItem", "Button"):  # Windows 11's new Explorer menu draws Rename as a button
-        item, ms = uia.wait_find(pids(images), role, item_name, 3)
+        item, ms = uia.wait_find(ps if only else pids(images), role, item_name, 3)
         if item is not None:
             r["item_role"], r["appeared_ms"] = role, ms
             break
@@ -221,7 +223,13 @@ def context_trial(images, target_role, target_name, item_name, effect, cleanup, 
         return r
     r["opened"] = True
     r["menu_seen"] = True
+    try:  # what the opened menu holds (names only), for the findings
+        r["menu_items"] = [uia.info(e).get("name") for hh in A.windows() if A.klass(hh) in ("#32768", "Microsoft.UI.Content.PopupWindowSiteBridge") or A.pid_of(hh) in ps
+                           for e in uia.all_of(uia.from_hwnd(hh), "MenuItem")][:40]
+    except Exception:  # noqa: BLE001
+        pass
     try:
+        r["item_patterns"] = uia.patterns(item)
         r["choose_how"] = uia.invoke(item)
     except Exception as x:  # noqa: BLE001
         r.update(chosen=False, err=uia.hr(x))
@@ -247,10 +255,11 @@ def t_explorer_rename():
         return False
 
     def cleanup():
-        A.force_foreground(h)
-        wi.key(0x1B)  # Escape: leaves rename mode without renaming (setup, not part of the measurement)
+        A.key_to(h, 0x1B)  # Escape: leaves rename mode without renaming (setup, not part of the measurement)
         time.sleep(0.5)
-    return context_trial(["explorer.exe"], "ListItem", "rename-me.txt", "Rename", effect, cleanup, h) | {"explorer_pids": len(ps)}
+    # Explorer hides known extensions by default, so the list item is named "rename-me" (found on Windows)
+    r = context_trial(["explorer.exe"], "ListItem", "rename-me", "Rename", effect, cleanup, h) | {"explorer_pids": len(ps)}
+    return r
 
 
 def t_calc_cell_insert():
@@ -266,6 +275,11 @@ def t_calc_cell_insert():
         if found.get("d"):
             A.close(found["d"])
             A.window_gone(found["d"], 5)
+        else:
+            try:
+                A.key_to(h, 0x1B)  # close the context menu if it is still open (setup, not measured)
+            except A.NotInFront:
+                pass
     r = None
     for name in ("B2", "A1"):
         r = context_trial(["soffice.bin"], "DataItem", name, "Insert", effect, cleanup, h)
@@ -274,6 +288,12 @@ def t_calc_cell_insert():
             break
     if r.get("failed_at") == "target element":
         r = context_trial(["soffice.bin"], "Custom", "B2", "Insert", effect, cleanup, h)
+    if r.get("failed_at") == "target element":
+        # found on Windows: LibreOffice exposes the sheet as an empty Table, no cell elements at all;
+        # try the context menu of the sheet itself
+        r = context_trial(["soffice.bin"], "Table", "Sheet msh", "Insert", effect, cleanup, h)
+        r["cell"] = "whole sheet (cells are not in the tree)"
+        r["cells_in_tree"] = False
     return r
 
 
@@ -291,10 +311,10 @@ def t_vscode_recent():
         return False
 
     def cleanup():
-        A.force_foreground(h)
-        wi.key(0x1B)
+        A.key_to(h, 0x1B)
         time.sleep(0.4)
-    return menu_path(images, ["File", "Open Recent", "More"], effect, cleanup)
+    # only the test instance's window: the person's own VS Code (which hosts the Claude terminal) is never searched
+    return menu_path(images, ["File", "Open Recent", "More"], effect, cleanup, only={A.pid_of(h)})
 
 
 def t_settings_dropdown():
@@ -458,16 +478,14 @@ def t_chrome_context():
         return len(uia.all_of(uia.from_hwnd(h), "TabItem")) > 1
 
     def cleanup():
-        A.force_foreground(h)
-        wi.key(0x1B)
+        A.key_to(h, 0x1B)
         tabs = uia.all_of(uia.from_hwnd(h), "TabItem")
         if len(tabs) > 1:
-            A.force_foreground(h)
-            wi.chord([0x11, 0x09])  # Ctrl+Tab to the new tab
+            A.key_to(h, [0x11, 0x09], chord=True)  # Ctrl+Tab to the new tab
             time.sleep(0.3)
-            wi.chord([0x11, ord("W")])
+            A.key_to(h, [0x11, ord("W")], chord=True)
         time.sleep(0.5)
-    return context_trial(images, "Hyperlink", "About us", "Open link in new tab", effect, cleanup, h)
+    return context_trial(images, "Hyperlink", "About us", "Open link in new tab", effect, cleanup, h, only={A.pid_of(h)})
 
 
 TARGETS = {"notepad-saveas": t_notepad_saveas, "calc-format-cells": t_calc_format_cells, "explorer-rename": t_explorer_rename,
@@ -514,7 +532,7 @@ def inspect(name):
         uia.expand(f)
         time.sleep(1)
         for hh in A.windows():
-            if A.pid_of(hh) in pids(images) or A.klass(hh) == "#32768":
+            if A.pid_of(hh) == A.pid_of(h) or A.klass(hh) == "#32768":  # the test instance only
                 open_ += [uia.info(e) | {"window_class": A.klass(hh)} for e in uia.all_of(uia.from_hwnd(hh), "MenuItem")]
         uia.collapse(f)
     else:
@@ -596,8 +614,7 @@ def list_menus(images, h):
                     d["shown"] = shown_text(it)
                     items.append(d)
         uia.collapse(e)
-        A.force_foreground(h)
-        wi.key(0x1B)  # close anything left open
+        A.key_to(h, 0x1B)  # close anything left open
         time.sleep(0.3)
     # the same item can be seen twice (popup + main window); keep one per (menu, name)
     seen, uniq = set(), []
@@ -718,8 +735,56 @@ def machine():
                       "build": subprocess.run(["cmd", "/c", "ver"], capture_output=True, text=True).stdout.strip()})
 
 
+def close_test_chrome():
+    """Added on Windows: close the private-profile Chrome windows this run opened (a leftover one would be
+    treated as the person's own Chrome by the next run's safety guard)."""
+    import psutil
+    for p in psutil.process_iter(["name", "cmdline"]):
+        try:
+            if (p.info["name"] or "").lower() == "chrome.exe" and "chrome-profile" in " ".join(p.info["cmdline"] or []):
+                for h in A.windows():
+                    if A.pid_of(h) == p.pid and A.title(h):
+                        A.close(h)
+        except psutil.Error:
+            pass
+
+
+class NotepadAside:
+    """Added on Windows: Win11 Notepad reopens its saved tabs, so the test text would show up in the person's
+    Notepad. Move the saved state aside for the run and put it back after (and stop the test Notepad)."""
+    STATE = os.path.expandvars(r"%LOCALAPPDATA%\Packages\Microsoft.WindowsNotepad_8wekyb3d8bbwe\LocalState")
+
+    def __enter__(self):
+        self.moved = []
+        for d in ("TabState", "WindowState"):
+            p = os.path.join(self.STATE, d)
+            if os.path.isdir(p):
+                os.rename(p, p + ".msh-aside")
+                self.moved.append(p)
+        return self
+
+    def __exit__(self, *exc):
+        A.kill_tree(["notepad.exe"])
+        close_test_chrome()
+        time.sleep(1)
+        for p in self.moved:
+            if os.path.isdir(p):
+                shutil.rmtree(p, ignore_errors=True)
+            os.rename(p + ".msh-aside", p)
+
+
+def _guard_start():
+    if A.running(["notepad.exe", "soffice.bin"]):
+        raise SystemExit("close Notepad and LibreOffice first: this run force-quits them at the end")
+
+
 if __name__ == "__main__":
     st = sys.argv[1] if len(sys.argv) > 1 else "machine"
+    if st != "machine":
+        _guard_start()
+    _aside = NotepadAside().__enter__() if st != "machine" else None
+    import atexit
+    atexit.register(lambda: _aside.__exit__(None, None, None) if _aside else None)
     if st == "table":
         n = int(sys.argv[2]) if len(sys.argv) > 2 else 10
         table(n, *sys.argv[3:])

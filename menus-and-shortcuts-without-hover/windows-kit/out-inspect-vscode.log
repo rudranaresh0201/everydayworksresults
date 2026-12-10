@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Rudra\everydayworksresults\menus-and-shortcuts-without-hover\windows-kit\run_msh.py", line 792, in <module>
+    inspect(sys.argv[2])
+  File "C:\Users\Rudra\everydayworksresults\menus-and-shortcuts-without-hover\windows-kit\run_msh.py", line 526, in inspect
+    root = uia.from_hwnd(h)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Rudra\everydayworksresults\menus-and-shortcuts-without-hover\windows-kit\uia.py", line 42, in from_hwnd
+    return ua().ElementFromHandle(h)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+_ctypes.COMError: (-2147220991, 'An event was unable to invoke any of the subscribers', (None, None, None, 0, None))
