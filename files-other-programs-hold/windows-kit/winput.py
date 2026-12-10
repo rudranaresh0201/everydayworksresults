@@ -64,7 +64,62 @@ KEYUP = 0x2
 SM_XVIRTUALSCREEN, SM_YVIRTUALSCREEN, SM_CXVIRTUALSCREEN, SM_CYVIRTUALSCREEN = 76, 77, 78, 79
 
 
-def _send(*inputs):
+# ---- safety guard (added on Windows, see NOTES.md) ------------------------------------------------
+# The Claude terminal runs inside the person's own VS Code, and their own Chrome and Edge are open.
+# Every process of these images that exists when this module is first imported is PROTECTED: no key
+# is sent while one of them owns the foreground window, and no click lands on one of their windows.
+# Test instances started later (private Chrome/VS Code profiles) are new pids and are not protected.
+PROTECT_IMAGES = {"code.exe", "windowsterminal.exe", "openconsole.exe", "conhost.exe", "cmd.exe", "powershell.exe",
+                  "pwsh.exe", "claude.exe", "chrome.exe", "msedge.exe", "bash.exe", "mintty.exe"}
+
+
+def _snapshot():
+    try:
+        import psutil
+        return {p.pid for p in psutil.process_iter(["name"]) if (p.info["name"] or "").lower() in PROTECT_IMAGES}
+    except Exception:  # noqa: BLE001
+        import csv
+        import io
+        import subprocess
+        out = subprocess.run(["tasklist", "/fo", "csv", "/nh"], capture_output=True, text=True).stdout
+        return {int(r[1]) for r in csv.reader(io.StringIO(out)) if len(r) > 1 and r[0].lower() in PROTECT_IMAGES}
+
+
+PROTECTED = _snapshot()
+SAFE_VK = {0xE8}  # unassigned key used only as the foreground-lock workaround
+
+
+class Guarded(RuntimeError):
+    pass
+
+
+def _pid_at(x, y):
+    u32.WindowFromPoint.argtypes = [W.POINT]
+    u32.WindowFromPoint.restype = W.HWND
+    u32.GetAncestor.argtypes = [W.HWND, W.UINT]
+    u32.GetAncestor.restype = W.HWND
+    h = u32.GetAncestor(u32.WindowFromPoint(W.POINT(x, y)), 2)  # GA_ROOT
+    pid = W.DWORD()
+    u32.GetWindowThreadProcessId(h, ctypes.byref(pid))
+    return pid.value
+
+
+def _guard(inputs, at=None):
+    keys = [i for i in inputs if i.type == 1 and i.u.ki.wVk not in SAFE_VK]
+    if keys:
+        fg = foreground_pid()
+        if fg in PROTECTED:
+            raise Guarded(f"refused: {len(keys)} key event(s) while a protected process (pid {fg}) is in front")
+    buttons = [i for i in inputs if i.type == 0 and i.u.mi.dwFlags & (LDOWN | LUP | RDOWN | RUP)]
+    if buttons:
+        x, y = at if at else cursor()
+        pid = _pid_at(x, y)
+        if pid in PROTECTED:
+            raise Guarded(f"refused: click at {x},{y} would land on a protected process (pid {pid})")
+
+
+def _send(*inputs, at=None):
+    _guard(inputs, at)
     arr = (INPUT * len(inputs))(*inputs)
     q0 = qpc()
     n = u32.SendInput(len(inputs), arr, ctypes.sizeof(INPUT))
@@ -97,7 +152,7 @@ def click(x, y, tag=0, right=False):
     """Move there, press and release. One SendInput call, so nothing can come in between."""
     ax, ay = _abs(x, y)
     d, u = (RDOWN, RUP) if right else (LDOWN, LUP)
-    return _send(mouse(MOVE | ABSOLUTE | VIRTUALDESK, ax, ay, tag), mouse(d, tag=tag), mouse(u, tag=tag))
+    return _send(mouse(MOVE | ABSOLUTE | VIRTUALDESK, ax, ay, tag), mouse(d, tag=tag), mouse(u, tag=tag), at=(x, y))
 
 
 def key(vk, tag=0, up=True):

@@ -62,7 +62,8 @@ def probe(path, share=True):
 def apps_available():
     have = {"libreoffice": A.libreoffice(), "notepad": shutil.which("notepad.exe"), "vscode": A.vscode(),
             "excel": A.app_path("excel.exe"), "word": A.app_path("winword.exe")}
-    return {k: v for k, v in have.items() if v}
+    skip = set(filter(None, os.environ.get("FHOLD_SKIP", "").split(",")))  # e.g. FHOLD_SKIP=vscode (added on Windows)
+    return {k: v for k, v in have.items() if v and k not in skip}
 
 
 # which files each app opens (brief's Task 3 table)
@@ -79,15 +80,34 @@ def launch(app, exe, path):
     return subprocess.Popen([exe, path])
 
 
+def kill_app(app):
+    """Forced quit of the test copy. For VS Code: only processes that did not exist at start."""
+    if app == "vscode":
+        out = []
+        for p in A.running(APP_IMAGES["vscode"]):
+            if p not in PERSON_VSCODE:
+                try:
+                    psutil.Process(p).kill()
+                    out.append(p)
+                except psutil.Error:
+                    pass
+        return out
+    return A.kill_tree(APP_IMAGES[app])
+
+
 def window_for(app, path, timeout=40):
     return A.find_window(os.path.basename(path), APP_IMAGES[app] + (["notepad.exe"] if app == "notepad" else []), timeout)
 
 
+PERSON_VSCODE = set(A.running(["code.exe"]))  # added on Windows: the Claude terminal lives in the person's own VS Code
+
+
 def guard():
-    busy = {a: A.running(i) for a, i in APP_IMAGES.items()}
+    busy = {a: A.running(i) for a, i in APP_IMAGES.items() if a != "vscode"}
     busy = {a: p for a, p in busy.items() if p}
     if busy:
         raise SystemExit(f"close these first (they are force-quit by name during the run): {sorted(busy)}")
+    print(f"VS Code: {len(PERSON_VSCODE)} existing process(es) are left alone; only the test copy's own processes are closed")
 
 
 class NotepadAside:
@@ -97,6 +117,9 @@ class NotepadAside:
         self.moved = []
         for d in ("TabState", "WindowState"):
             p = os.path.join(NOTEPAD_STATE, d)
+            if os.path.isdir(p + ".fhold-aside"):  # an aborted earlier run left the person's state parked: put it back first
+                shutil.rmtree(p, ignore_errors=True)
+                os.rename(p + ".fhold-aside", p)
             if os.path.isdir(p):
                 os.rename(p, p + ".fhold-aside")
                 self.moved.append(p)
@@ -182,17 +205,17 @@ def apps(reps=3):
                             row["closed_window_gone"] = A.window_gone(h, 20)
                         time.sleep(3)
                         row["after_clean_close"] = probe(path)
-                        row["still_running_after_close"] = A.running(APP_IMAGES[app])
+                        row["still_running_after_close"] = [p for p in A.running(APP_IMAGES[app]) if not (app == "vscode" and p in PERSON_VSCODE)]
                         launch(app, have[app], path)
                         h = window_for(app, path)
                         time.sleep(4)
                         row["reopened"] = probe(path)
-                        row["killed_pids"] = A.kill_tree(APP_IMAGES[app])
+                        row["killed_pids"] = kill_app(app)
                         time.sleep(3)
                         row["after_forced_quit"] = probe(path)
                         row["stale_markers_removed"] = clear_markers(path)
                         write("apps", row)
-                        A.kill_tree(APP_IMAGES[app])
+                        kill_app(app)
                         time.sleep(2)
 
 
@@ -222,7 +245,12 @@ def do_save(app, h, change):
     fg = wi.u32.GetForegroundWindow()
     dialog = None
     if fg != h and A.pid_of(fg) in [A.pid_of(h)] + A.running(APP_IMAGES[app]):
-        dialog = A.title(fg)  # LibreOffice: "Keep current format?" -> Enter keeps .xlsx
+        dialog = A.title(fg)  # LibreOffice: "Non-standard file format" box (empty title). It has no default
+        if app == "libreoffice":  # button: Enter does nothing, Tab twice reaches "Use Excel 2007 Format" (found on Windows)
+            time.sleep(0.5)
+            wi.key(0x09)
+            wi.key(0x09)
+            time.sleep(0.3)
         wi.key(VK_RETURN)
         time.sleep(1.5)
     return {"q": q, "dialog": dialog}
@@ -254,7 +282,7 @@ def saves():
                                 "new_file_index": before["file_index"] != after["file_index"]})
             A.close(h)
             time.sleep(3)
-            A.kill_tree(APP_IMAGES[app])
+            kill_app(app)
             clear_markers(path)
             time.sleep(2)
 

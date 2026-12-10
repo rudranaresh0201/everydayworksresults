@@ -1,0 +1,3 @@
+{"n": 200, "median_us": 9834, "p10_us": 9262, "p90_us": 11229, "max_us": 15034, "processes": 292, "target": "natural", "stage": "cost", "when": "2026-12-10 08:54:09"}
+{"n": 200, "median_us": 9837, "p10_us": 9106, "p90_us": 11039, "max_us": 13984, "processes": 302, "target": 300, "stage": "cost", "when": "2026-12-10 08:54:14"}
+{"n": 200, "median_us": 11782, "p10_us": 11040, "p90_us": 13028, "max_us": 17075, "processes": 602, "target": 600, "stage": "cost", "when": "2026-12-10 08:54:21"}

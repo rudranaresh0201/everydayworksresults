@@ -1,0 +1,1 @@
+{"writes": 2000, "distinct_mtimes": 241, "smallest_step_ns": 239800, "median_step_ns": 1019700, "note": "open-append-close each time; st_mtime_ns comes from the NTFS 100 ns FILETIME", "stage": "granularity", "when": "2026-12-10 08:52:53"}

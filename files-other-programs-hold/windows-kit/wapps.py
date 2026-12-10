@@ -23,6 +23,9 @@ u32.SetForegroundWindow.argtypes = [W.HWND]
 u32.ShowWindow.argtypes = [W.HWND, ctypes.c_int]
 u32.GetWindow.argtypes = [W.HWND, W.UINT]
 u32.GetWindow.restype = W.HWND
+u32.GetAncestor.argtypes = [W.HWND, W.UINT]
+u32.GetAncestor.restype = W.HWND
+u32.IsIconic.argtypes = [W.HWND]
 WM_CLOSE = 0x0010
 
 
@@ -86,11 +89,33 @@ def window_gone(h, timeout=20.0):
 def force_foreground(h):
     """SetForegroundWindow only works for the process that got the last input, so press and release
     Alt first (the usual workaround), then ask. Returns True if h is the foreground window after."""
-    u32.ShowWindow(h, 9)  # SW_RESTORE
-    wi.key(0x12)  # Alt
+    if u32.IsIconic(h):
+        u32.ShowWindow(h, 9)  # SW_RESTORE
+    wi.key(0xE8)  # an unassigned key: counts as input (foreground-lock workaround) and does nothing, unlike Alt
     u32.SetForegroundWindow(h)
     time.sleep(0.4)
     return u32.GetForegroundWindow() == h
+
+
+class NotInFront(RuntimeError):
+    pass
+
+
+def owner_root(h):
+    return u32.GetAncestor(h, 3) if h else h  # GA_ROOTOWNER
+
+
+def key_to(h, vks, chord=False):
+    """Send a key (or chord) only if the foreground window belongs to h's process. Added on Windows:
+    the Claude terminal runs inside the person's VS Code, and a stray Escape or Ctrl+W there is harmful.
+    Raises NotInFront instead of sending anywhere else."""
+    pid = pid_of(h)
+    for _ in range(3):
+        fg = u32.GetForegroundWindow()
+        if fg and pid_of(fg) == pid:
+            return wi.chord(vks) if chord else wi.key(vks)
+        force_foreground(h)
+    raise NotInFront(f"foreground is {image(pid_of(u32.GetForegroundWindow()))}, not {image(pid)}; key not sent")
 
 
 def close(h):

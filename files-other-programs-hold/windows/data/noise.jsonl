@@ -1,0 +1,1 @@
+{"idle_minutes": 10, "idle": {"probes": 600, "holders": [], "rm_us_median": 14740, "rm_us_max": 35029, "rm_errors": []}, "after_write": {"probes": 1505, "holders": [], "rm_us_median": 10580, "rm_us_max": 200056, "rm_errors": []}, "onedrive_running": true, "documents": "~\\Documents", "stage": "noise", "when": "2026-12-10 09:04:59"}
